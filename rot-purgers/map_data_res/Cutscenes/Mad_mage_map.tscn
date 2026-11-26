@@ -504,6 +504,18 @@ tracks/42/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/43/type = "value"
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/path = NodePath("Evelyn/MeshInstance3D:material_override:shader_parameter/edge_position")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.999999977648]
+}
 
 [sub_resource type="Animation" id="Animation_kft4o"]
 resource_name = "end"
@@ -1147,6 +1159,18 @@ tracks/24/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [false]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("Evelyn/MeshInstance3D:material_override:shader_parameter/edge_position")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.999999977648]
 }
 
 [sub_resource type="Animation" id="Animation_1jje5"]
@@ -2588,6 +2612,18 @@ tracks/15/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [false, true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Evelyn/MeshInstance3D:material_override:shader_parameter/edge_position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.999999977648, 0.999999977648, 0.2]
 }
 
 [sub_resource type="Animation" id="Animation_uvyb4"]
@@ -5683,7 +5719,6 @@ filter_enabled = true
 filters = ["Armature/Skeleton3D:Arm.R", "Armature/Skeleton3D:Hand.R", "Armature/Skeleton3D:Upper_Arm.R"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yo0s1"]
-graph_offset = Vector2(-564.2545, 64.11456)
 nodes/Blend2/node = SubResource("AnimationNodeBlend2_ern5q")
 nodes/Blend2/position = Vector2(60, 140)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_uvyb4")
@@ -5691,6 +5726,151 @@ nodes/Animation/position = Vector2(-220, 80)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_mbw6q")
 "nodes/Animation 2/position" = Vector2(-220, 280)
 node_connections = [&"output", 0, &"Blend2", &"Blend2", 0, &"Animation", &"Blend2", 1, &"Animation 2"]
+
+[sub_resource type="Shader" id="Shader_ern5q"]
+code = "shader_type spatial;
+render_mode unshaded, blend_mix;
+
+group_uniforms Color;
+uniform vec3 primary_color : source_color;
+uniform vec3 secondary_color : source_color;
+uniform float emission = 4.0;
+uniform float color_curve : hint_range(0.05, 32.0, 0.01) = 1.0;
+
+group_uniforms Shape;
+uniform sampler2D noise_texture;
+uniform vec2 noise_scale = vec2(1.0);
+uniform vec2 noise_scroll = vec2(0.0, 1.0);
+uniform float flame_density : hint_range(0.0, 1.0, 0.01) = 0.5;
+uniform vec3 flame_direction = vec3(0.0, 1.0, 0.0);
+
+group_uniforms Wobble;
+uniform float wobble_amount = 1.0;
+uniform float wobble_frequency = 12.0;
+uniform float wobble_scroll = 4.0;
+
+group_uniforms Alpha;
+uniform float edge_hardness : hint_range(0.0, 1.0, 0.01) = 0.9;
+uniform float edge_position : hint_range(0.0, 1.0, 0.01) = 0.2;
+uniform bool proximity_fade = false;
+uniform float proximity_fade_distance : hint_range(0.0, 4096.0, 0.01);
+uniform sampler2D depth_texture : hint_depth_texture, repeat_disable, filter_nearest;
+
+group_uniforms Animation;
+uniform float effect_amount : hint_range(0.0, 1.0, 0.01) = 1.0;
+uniform float speed_scale = 1.0;
+
+varying vec3 world_pos;
+varying vec3 world_normal;
+
+float overlay(float base, float blend){
+	float limit = step(0.5, base);
+	return mix(2.0 * base * blend, 1.0 - 2.0 * (1.0 - base) * (1.0 - blend), limit);
+}
+
+void vertex() {
+	world_normal = (MODEL_MATRIX * vec4(NORMAL, 1.0)).xyz;
+	
+	// Billboard Mode: Enabled
+	mat4 billboard = mat4(
+			MAIN_CAM_INV_VIEW_MATRIX[0],
+			MAIN_CAM_INV_VIEW_MATRIX[1],
+			MAIN_CAM_INV_VIEW_MATRIX[2],
+			MODEL_MATRIX[3]);
+	
+	MODELVIEW_MATRIX = VIEW_MATRIX * billboard;
+	
+	world_pos = (billboard * vec4(VERTEX, 1.0)).xyz;
+}
+
+void fragment() {
+	float wobble = sin(world_pos.y * wobble_frequency - (TIME * wobble_scroll * speed_scale)) * (wobble_amount * 0.1);
+	
+	vec2 scroll = noise_scroll * TIME * speed_scale;
+	
+	vec2 world_xy_uv = ((world_pos.xy * noise_scale) + vec2(wobble, 0.0) - vec2(NORMAL.x * 0.3, 0.0)) * vec2(-sign(NORMAL.z), 1.0);
+	vec2 world_zy_uv = ((world_pos.zy * noise_scale) + vec2(wobble, 0.0) + vec2(NORMAL.z * 0.3, 0.0)) * vec2(-sign(NORMAL.x), 1.0);
+	
+	float noise_xy_offset = texture(noise_texture, world_xy_uv * 0.5).r * 0.1;
+	float noise_zy_offset = texture(noise_texture, world_zy_uv * 0.5).r * 0.1;
+	
+	float noise_xy = texture(noise_texture, world_xy_uv + vec2(0.0, noise_xy_offset) - scroll).r;
+	float noise_zy = texture(noise_texture, world_zy_uv + vec2(0.0, noise_zy_offset) - scroll).r;
+	
+	float noise_mix = abs(NORMAL.x);
+	float noise = mix(noise_xy, noise_zy, noise_mix);
+	
+	float mask = max((1.0 - length(UV * 2.0 - 1.0)) - (1.0 - COLOR.a), 0.0);
+	float value = noise * mask;
+	value += pow(mask, (1.0 - flame_density) * 8.0) * pow(COLOR.a, 8.0);
+	
+	value -= (1.0 - effect_amount);
+	value = clamp(value, 0.0, 1.0);
+	
+	if(proximity_fade){
+		float proximity_depth_tex = textureLod(depth_texture, SCREEN_UV, 0.0).r;
+		vec4 ndc = OUTPUT_IS_SRGB ? vec4(vec3(SCREEN_UV, proximity_depth_tex) * 2.0 - 1.0, 1.0) : vec4(SCREEN_UV * 2.0 - 1.0, proximity_depth_tex, 1.0);
+		vec4 proximity_view_pos = INV_PROJECTION_MATRIX * ndc;
+		proximity_view_pos.xyz /= proximity_view_pos.w;
+		value *= clamp(1.0 - smoothstep(proximity_view_pos.z + proximity_fade_distance, proximity_view_pos.z, VERTEX.z), 0.0, 1.0);
+	}
+	
+	float r_edge = mix(1.0, edge_position + 0.01, edge_hardness);
+	value = smoothstep(edge_position, r_edge, value);
+	
+	vec3 vert = VERTEX;
+	
+	vec3 color = mix(primary_color, secondary_color, vert.y + 0.5);
+	
+	ALBEDO = color * emission;
+	//ALBEDO = primary_color * secondary_color * emission;
+	
+	ALPHA = value;
+}
+
+//void light() {
+//	// Called for every pixel for every light affecting the material.
+//	// Uncomment to replace the default light processing function with this one.
+//}
+"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wbfbh"]
+noise_type = 2
+frequency = 0.006
+fractal_octaves = 3
+domain_warp_type = 1
+domain_warp_amplitude = 60.0
+domain_warp_frequency = 0.01
+domain_warp_fractal_octaves = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_blc7y"]
+noise = SubResource("FastNoiseLite_wbfbh")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ydrwk"]
+render_priority = 0
+shader = SubResource("Shader_ern5q")
+shader_parameter/primary_color = Color(0.43529412, 0.14901961, 0.6509804, 1)
+shader_parameter/secondary_color = Color(0.96862745, 0.5882353, 0.09019608, 1)
+shader_parameter/emission = 2.5
+shader_parameter/color_curve = 1.0
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_blc7y")
+shader_parameter/noise_scale = Vector2(1, 1)
+shader_parameter/noise_scroll = Vector2(0, 1)
+shader_parameter/flame_density = 0.75
+shader_parameter/flame_direction = Vector3(0, 1, 0)
+shader_parameter/wobble_amount = 0.5
+shader_parameter/wobble_frequency = 12.0
+shader_parameter/wobble_scroll = 4.0
+shader_parameter/edge_hardness = 0.9
+shader_parameter/edge_position = 0.999999977648
+shader_parameter/proximity_fade = true
+shader_parameter/proximity_fade_distance = 1.499999966472
+shader_parameter/effect_amount = 0.999999977648
+shader_parameter/speed_scale = 1.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_h0aqh"]
+size = Vector2(1, 2)
 
 [node name="Map_generator" type="Node3D" unique_id=230936383 node_paths=PackedStringArray("player", "chars", "cameras")]
 script = ExtResource("1_ee0fi")
@@ -6648,7 +6828,7 @@ transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 11.0
 script = ExtResource("8_r54y2")
 start_anim = "Idle"
 
-[node name="Skeleton3D" parent="Zaar/Armature" parent_id_path=PackedInt32Array(1546463438, 689606978) index="0" unique_id=932142755]
+[node name="Skeleton3D" parent="Zaar/Armature" parent_id_path=PackedInt32Array(1546463438, 2116781044) index="0" unique_id=1561252215]
 bones/0/position = Vector3(0.0115407705, 1.2384212, -0.15237302)
 bones/1/position = Vector3(-0.7523758, 1.5201623, 0.2341529)
 bones/2/position = Vector3(0.12264625, 0.3856348, -0.15507606)
@@ -6691,7 +6871,7 @@ bones/38/scale = Vector3(1.0000007, 1.0000017, 0.99998873)
 bones/39/position = Vector3(-0.8657327, 1.4994681, 0.19019127)
 bones/39/rotation = Quaternion(0.07282224, 0.6427385, 0.76257783, -0.0076893866)
 
-[node name="Sword_2" parent="Zaar/Armature/Skeleton3D" index="0" unique_id=1476654305]
+[node name="Sword_2" parent="Zaar/Armature/Skeleton3D" index="0" unique_id=1327768396]
 transform = Transform3D(-0.9892756, 0.105338834, 0.101180725, 0.08188381, -0.1736561, 0.9813962, 0.12094978, 0.9791564, 0.16316819, -0.8657327, 1.4994681, 0.19019127)
 
 [node name="AnimationTree" type="AnimationTree" parent="Zaar" unique_id=2038678192]
@@ -6701,7 +6881,7 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/stand_up/blend_amount = 0.0
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=936282732]
-transform = Transform3D(0.9999619, 0.00072268595, -0.0086972015, 0, 0.99656546, 0.082808584, 0.008727181, -0.082805485, 0.9965269, 12.0852785, 4.7405396, 27.798355)
+transform = Transform3D(0.99996185, 0.0007226859, -0.008697201, 0, 0.9965654, 0.08280857, 0.00872718, -0.08280548, 0.9965267, 12.0852785, 4.7405396, 27.798355)
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=708150231]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, -2.9802322e-08, 5.9604645e-08, 1, 0.03564155, -0.08756387, -0.1681788)
@@ -6794,6 +6974,11 @@ active = false
 tree_root = SubResource("AnimationNodeBlendTree_yo0s1")
 anim_player = NodePath("../AnimationPlayer")
 parameters/Blend2/blend_amount = 0.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Evelyn" unique_id=1599327417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.10851288)
+material_override = SubResource("ShaderMaterial_ydrwk")
+mesh = SubResource("QuadMesh_h0aqh")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1731534241]
 transform = Transform3D(1, 3.5527137e-15, -1.4210855e-14, 8.881784e-16, 1.0000001, -8.5744664e-16, 0, -8.5744695e-16, 1.0000001, 0, 0.0011763573, 0.011632919)

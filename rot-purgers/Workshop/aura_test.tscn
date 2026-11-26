@@ -1,0 +1,114 @@
+[gd_scene format=4 uid="uid://bllpwwftp2nwd"]
+
+[ext_resource type="Texture2D" uid="uid://bflm3yxpg74wi" path="res://blender_models/Objects/Coffin_Coffin_Diffuse_256x256.png" id="1_5hb3x"]
+[ext_resource type="Shader" uid="uid://qopm4an55fi2" path="res://Workshop/aura_test.gdshader" id="2_eiasa"]
+[ext_resource type="Texture2D" uid="uid://cddiq0yjin7m8" path="res://assets/gradients/Rounded_Square_1-128x128.png" id="3_4cwev"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3x8gy"]
+resource_name = "coffin.003"
+cull_mode = 2
+albedo_texture = ExtResource("1_5hb3x")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2u3tm"]
+_surfaces = [{
+"aabb": AABB(-0.95001, -6.9998596e-06, -0.3658572, 1.90002, 0.48999718, 0.7317144),
+"format": 34896613377,
+"index_count": 84,
+"index_data": PackedByteArray("CQAFAAoACQAKAAgACgAHAAgACQAIAAYABwAGAAgABwAEAAYAAgAJAAYAAgAGAAQACwAEAAcACwACAAQACgALAAcAAgADAAkACQADAAUACwABAAIAAgABAAMACgAAAAsACgAFAAAACwAAAAEAAwAMAAUAAAANAAEAAQAOAAMAAwAOAAwAAQANAA4ABQAMAA8ABQAPAAAADwAMAA4AAAAPAA0ADwAOAA0A"),
+"lods": [1.3800234, PackedByteArray("AAABAAIAAgABAAMAAAADAAEAAAACAAQAAAAFAAMAAgAGAAQAAgADAAYAAAAEAAcABQAAAAcABwAEAAYAAwAFAAgABQAHAAgAAwAIAAYABwAGAAgA")],
+"name": "coffin.003",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("KxD//0bhAADT7///RuEAAP///////wAA0+///7geAAD//wAA//8AACsQ//+4HgAA//8AAAAAAAAAAAAA/v8AAAAAAAAAAAAA/////wAAAAAAAP//AAAAAAAA///+/wAAKxDjK7geAADT7+MrRuEAANPv4yu4HgAAKxDjK0bhAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lfkj6"]
+resource_name = "Coffin_coffin_002"
+_surfaces = [{
+"aabb": AABB(-0.95001, -6.9998596e-06, -0.3658572, 1.90002, 0.48999718, 0.7317144),
+"attribute_data": PackedByteArray("fwBWpNE5BWsaQgVrRlowg6sYy8S9Gn//fwBB5TM7U+fOfLilcnIFa/mULcaoW3//+ZRDhbt6BWvdj1wunu1rfy+svptM0QkS+ZTkvV5Tf/8HI3//fwD33H8AoKz5lIyNL6xcLkzRa38vrGt/TNG+m92Pa39M0Vwunu1cLi+sCRI="),
+"format": 34896613399,
+"index_count": 84,
+"index_data": PackedByteArray("EgALABMAEgAKAAsAEgATAAcAEgAHAAgABAAIAAcAFAAEAAcAFAAVAAQAFAAGABUAFAAFAAYABAADAAgAFgADAAQACQAIAAMAFgACAAMAFgABAAIAFgAAAAEACQAXAAgACQAMABcACQANAAwAGAAZABoAEAAaABkAEAAZABsADgAYABoADgAaABwAGAAdABkADwAZAB0ADwAdAB4AEQAdABgAEQAYAB8A"),
+"lods": [1.3800234, PackedByteArray("AAABAAIAAAACAAMAAAADAAQABQAGAAQABQAEAAcABAADAAgABAAIAAcACQAIAAMACgAHAAgACgALAAcACQAMAAgACQANAAwADgAPABAADgARAA8A")],
+"material": SubResource("StandardMaterial3D_3x8gy"),
+"name": "coffin.003",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("KxD//0bhz9PT7///RuHrzP///////4Kx//8AAP//WKcAAAAA/v91vCsQ//+4Hi7jKxD//0bhMegAAAAAAAAi5///AAAAAN3Z////////lcnT7///uB5utSsQ//+4Hnu90+///7getvPT7///RuEh+isQ//9G4b7N0+///7geMsHT7///RuE/4ysQ//+4HtzF/////wAAHOsAAP//AABF3AAA//8AAHv/AAD///7/Z/0AAP///v//qf////8AAArmKxDjK0bhJNrT7+MruB4B2NPv4ytG4Zb30+///7ge+dfT7///RuEU9isQ4yu4Ho+6KxD//7ge2t0rEP//RuFA123SnY9R0aam1LnxZxpKj0E1SPOK3cmiBnS6LQ21KJZ5/S9tR1w1uwA4xaCmuMooiaDWFhfdx60aetXMSPXx5UJl2iw0qtAbIs7N44+R31exzFF/r+tlBJzTpz+8dVo9A2O3dS3i9fwr6tueORnieyn6yvYe5sflDPvKIAsSxwUp")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_2u3tm")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_eiasa"]
+render_priority = 0
+shader = ExtResource("2_eiasa")
+shader_parameter/_NoiseTex = ExtResource("3_4cwev")
+shader_parameter/_Scale = 0.05
+shader_parameter/_Opacity = 10.0
+shader_parameter/_Edge = 0.1
+shader_parameter/_ColorAura = Vector4(1, 0, 0, 1)
+shader_parameter/_ColorRim = Vector4(0, 0, 1, 1)
+shader_parameter/_Brightness = 1.00000002375
+shader_parameter/_SpeedX = 0.0
+shader_parameter/_SpeedY = 3.0
+shader_parameter/_OffsetFade = 1.0
+shader_parameter/_GlowBrightness = 3.0
+shader_parameter/_OutlineFixed = 2.0
+shader_parameter/_RimPower2 = 6.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x36d5"]
+resource_name = "coffin.004"
+cull_mode = 2
+albedo_texture = ExtResource("1_5hb3x")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_kykwy"]
+_surfaces = [{
+"aabb": AABB(-1.0164448, -0.0060206354, -0.41446754, 2.0328896, 0.21000287, 0.8289351),
+"format": 34896613377,
+"index_count": 132,
+"index_data": PackedByteArray("AAABAAIADQACAAEACgAAAAIAAAAIAAEADgAIAAAADgAAAAkACQAAAAoABAAIAA4ABAAOAAkABAAJAA8ACQAKAA8ADwAQAAQABAAQAAgADwAKABAACAAGAAEACAAQAAYAEAAKAAcAEAAHAAYACgACAAcAEQABAAYAEQANAAEAEgAGAAcAEgARAAYAEwAHAAIAEwASAAcADQATAAIADAARABIACwANABEACwARAAwAAwANAAsAAwATAA0ADAAUAAsABQASABMADAASAAUABQATAAMADAAVABQABQAVAAwACwAUABYACwAWAAMAFQAWABQAAwAXAAUABQAXABUAAwAWABcAFQAXABYA"),
+"lods": [0.557613, PackedByteArray("AAABAAIAAAAIAAEACAAAAAkACAAGAAEACQAAAAoACgAAAAIABAAIAAkABAAJAAoACAAEAAYABAAKAAcACgACAAcABAAHAAYACwACAAEABgALAAEAAwACAAsACwAGAAwADAADAAsABQAGAAcADAAGAAUAAgAFAAcADAAFAAMABQACAAMA"), 1.6923535, PackedByteArray("AAABAAIAAwACAAEABAABAAAABQACAAMABQADAAEAAQAEAAYAAQAGAAUABAAAAAcABwAAAAIABAAHAAYAAgAFAAcABQAGAAcA")],
+"name": "coffin.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("ehdWB93VAAAAAAAAAAAAAAAAAAD+/wAAXQgUdfvwAAAE1JeZ6k4AAKH3FHX78AAA//8AAAAAAAD//wAA//8AAHoXVgchKgAA+iuXmRSxAACE6FYH3dUAAF0IFHUDDwAAofcUdQMPAAAAABR1AAAAAPorl5nqTgAABNSXmRSxAACE6FYHISoAAP//FHUAAAAA//8Udf//AAAAABR1/v8AAN0c///MMwAAIeP//8wzAADdHP//MswAACHj//8yzAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vquya"]
+resource_name = "Coffin_coffin lid_001"
+_surfaces = [{
+"aabb": AABB(-1.0164448, -0.0060206354, -0.41446754, 2.0328896, 0.21000287, 0.8289351),
+"attribute_data": PackedByteArray("dZ6szViV5PtYlZLEKevW6vKYfv83/H7/N/z3wA2iFMrymPfA0v+SxNL/5Ptqat9fVwqUXGQKgh6obYIeZQDSX2UAgChkCtFpqG3RaaIN31+1bZRcp3eAKKd30l91nsnyDaJh9gCqoNUc8xTKtPaszWpqdCiiDXQoVwq/K7VtvysAqtbqHPNh9inroNW09snylRWyM6htNSVkCjUld2KyM5UVoVQZB4AoGQfSX3dioVRkCh1j83DSX6htHWPzcIAo"),
+"format": 34896613399,
+"index_count": 132,
+"index_data": PackedByteArray("AAABAAIAAAAXAAEAIAAXAAAAIAAAABkAAwAgABkAAwAYACAAAwAhABgAGAAhAAUAGAAFAAQAAwAZACIAIgAjAAMAGQAaACIAIgAbACMAIwAbAAkAIwAJAAoAGQAHABoAGgAHAAgAGgAIAAYAHAAkAB0AHQAlABwAHQAmACUAJQAmAA0AJQANAA4AHAAnACQAJwAoACQAHgAkACgAHgAoAAwADAApAB4ADAAqACkAKQAqAA8AKQAPABAAJwArACgAEwAoACsAFAArACcAEwArAAsAFAAnAB8ACwAsABMAHwAtABQACwAuACwALAAuABIALAASABEAHwAvAC0ALQAvABUALQAVABYA"),
+"lods": [0.557613, PackedByteArray("AAABAAIAAAAXAAEAGAAAABkAGAAFAAQAGAADAAUAAwAYABkAAwAZABoAGQAHABoAGgAHAAgAGgAIAAYAAwAJAAoAAwAbAAkAHAAMAB0AHQAOABwADgAdAA0AHAALAAwAEQALABIACwARABMADAAPAB4AHgAPABAAFAAVABYAHwAVABQA"), 1.6923535, PackedByteArray("AAABAAIAAwAEAAAABAADAAUAAwAAAAYABgAHAAgAAwAJAAoACwAMAA0ADQAOAAsADAAPABAAEQALABIACwARABMAFAAVABYA")],
+"material": SubResource("StandardMaterial3D_x36d5"),
+"name": "coffin.004",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("ehdWB93VlMQAAAAAAACM4QAAAAD+/yWoBNSXmepO67MAAAAAAAA14f//AAAAADXh//8AAP//aKh6F1YH3dWixAAAAAD+/2io//8AAP//Jaj//wAAAACM4aH3FHX78Hi8XQgUdfvwgrwAAAAAAAA24f//AAAAADXhAAAAAP7/odEAAAAAAABh+wAAAAD+/2io//8AAP//aKhdCBR1+/B4vKH3FHX78IK8//8AAAAAYPv//wAA//+i0XoXVgchKq27ehdWByEqnbv6K5eZFLFezYToVgfd1aLEhOhWB93VlMSh9xR1Aw+1w10IFHUDD7XDXQgUdQMPrcOh9xR1Aw+tw/orl5nqTuuzhOhWByEqnbsE1JeZFLFezYToVgchKq273Rz//8wz58z//xR1AACR4QAAFHUAAJDhIeP//8wz58zdHP//MsxFtAAAFHUAAEjbAAAUdf7/8rQh4///MsxFtAAAFHX+/z+o//8Udf//87T//xR1//9AqP//FHUAAEnbOAehcwMnforPQRqwQR20jI4nr4uwC3BYiS7xPcUFxnMOQoiuGjAvPn8K/FhU9Od57fq+i48nr4uwC3BY7c8N+vnKeNcOQoiuiy7uPef5qos/9O16h6j6SvCF7U+tBVhyIQd9csoMYmk5DMWFXgw4hz313Hrb+sCK1fnWiij11nm1DL1igg0gh50WyYymDa2FqfPalU7YXnRd9LGnJOqqc8LzFpxV2sWzq+znxujjwnPn0JnCF7mrbGS96FA5zFZa")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_kykwy")
+
+[node name="Node3D" type="Node3D" unique_id=1553494761]
+
+[node name="Coffin" type="Node3D" parent="." unique_id=1376107188]
+
+[node name="coffin" type="MeshInstance3D" parent="Coffin" unique_id=740087362]
+mesh = SubResource("ArrayMesh_lfkj6")
+surface_material_override/0 = SubResource("ShaderMaterial_eiasa")
+
+[node name="coffin lid" type="MeshInstance3D" parent="Coffin" unique_id=595324894]
+visible = false
+mesh = SubResource("ArrayMesh_vquya")
