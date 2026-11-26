@@ -36,14 +36,16 @@ to do:
 1.0 must:
 	- music
 	+ tutorial
-	- balance
+	+ balance
 	+- skills
 	+- skills description
-	- level maps
+	+ level maps
 	+- cutscenes
-	- fix double hit
+	- fix double hit!
 	- шейдер для фона (rot stage)
 	- перевод
+	- добавить Нейро прыжок из ямы
+	- Rot spread on hit
 
 1.1 hard:
 	- better AI:
@@ -60,7 +62,8 @@ secret:
 rot shader tile:
 	разделить рамку на 4 стороны и выключать те где есть соседи
 
-
+silly mode:
+	использовать плохой перевод для русской версии
 
 
 

@@ -1,3 +1,15 @@
+~ pre_01
+Alastor : What are these? I have not seen such creatures in my life.
+Elliot : Remnants of the ancient war.
+Alastor : ?
+Alastor : No! That cannot be! You, of all mages, believe in those myths?
+Elliot : When you get as old as me, you will be able to believe even the most outrageous claims. Especially when the one saying them is the Archchancellor.
+Alastor : …
+Elliot : Also, this is a perfect place for them to hide. The place that no fool would be able to leave to tell the tale and no wise men would enter.
+Alastor : Heh. Good thing that we are neither. 
+Elliot : Hm. Let's wipe them out.
+=> END
+
 ~ map_001
 Zaar: So… These are the creatures that infest this cavern. They look… artificial. Like they were created with a purpose.
 Aven: You have a good pair of eyes on you. These are without a doubt the servants of the Empress.
@@ -128,9 +140,6 @@ Evelyn: And completely mindless to boot. Just a bunch of automatons with no conc
 
 ~ evelyn_03
 Evelyn: Almost there. What was it, two hours? Too slow. Seems I got a bit rusty with all the sleep.
-
-Takes out a knife.
-
 Evelyn: I wonder, what would you do? Heh. [i]Do not choose a path among the ones that are laid down before you by somebody else, carve your own.[/i] Hmm. 
 #$> ObjectLink.map_camera.move_target = Vector3(30.0, 1.5, 32.0)
 Evelyn: I think that spot will do. Time to make a new path.

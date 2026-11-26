@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://7m0xdfuygtn5"]
+[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://bg6y8y51sfogr"]
 
 [ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_7owhy"]
 [ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="2_7rlnu"]
@@ -27,89 +27,10 @@ char_class = "Eosinophil"
 sprite = ExtResource("3_fglaj")
 max_health = 180
 max_magic = 0
-strength = 70
+strength = 95
 defence = 80
 accuracy = 70
-speed = 90
-move_speed = 5
-jump_height = 10
-attack_distance = 4
-node_UID = "uid://ckmkqe73jj58e"
-start_dir = 2
-AI_type = 5
-start_height = 40
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_d0qoo"]
-script = ExtResource("1_7owhy")
-name = "Observer"
-char_class = "Eosinophil"
-sprite = ExtResource("3_fglaj")
-max_health = 180
-max_magic = 0
-strength = 70
-defence = 80
-accuracy = 70
-speed = 90
-move_speed = 5
-jump_height = 10
-attack_distance = 4
-node_UID = "uid://ckmkqe73jj58e"
-start_dir = 2
-AI_type = 5
-start_height = 40
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_xaa03"]
-script = ExtResource("1_7owhy")
-name = "Crystal"
-char_class = "Neutrophil"
-age = 468
-sprite = ExtResource("5_xw8wd")
-max_health = 300
-strength = 50
-defence = 80
-accuracy = 50
-speed = 10
-attack_distance = 5
-attack_height = 30
-node_UID = "uid://c7bbx7glxoob8"
-start_dir = 2
-AI_type = 0
-potential_skills = Array[ExtResource("2_7rlnu")]([ExtResource("4_u7tnb")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_7r72f"]
-script = ExtResource("1_7owhy")
-name = "Observer"
-char_class = "Eosinophil"
-sprite = ExtResource("3_fglaj")
-max_health = 180
-max_magic = 0
-strength = 70
-defence = 80
-accuracy = 70
-speed = 90
-move_speed = 5
-jump_height = 10
-attack_distance = 4
-node_UID = "uid://ckmkqe73jj58e"
-start_dir = 2
-AI_type = 5
-start_height = 40
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_5prkr"]
-script = ExtResource("1_7owhy")
-name = "Observer"
-char_class = "Eosinophil"
-sprite = ExtResource("3_fglaj")
-max_health = 180
-max_magic = 0
-strength = 70
-defence = 80
-accuracy = 70
-speed = 90
+speed = 80
 move_speed = 5
 jump_height = 10
 attack_distance = 4
@@ -126,10 +47,89 @@ char_class = "Eosinophil"
 sprite = ExtResource("3_fglaj")
 max_health = 180
 max_magic = 0
-strength = 70
+strength = 95
 defence = 80
 accuracy = 70
+speed = 80
+move_speed = 5
+jump_height = 10
+attack_distance = 4
+node_UID = "uid://ckmkqe73jj58e"
+start_dir = 2
+AI_type = 5
+start_height = 40
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_xaa03"]
+script = ExtResource("1_7owhy")
+name = "Crystal"
+char_class = "Neutrophil"
+age = 468
+sprite = ExtResource("5_xw8wd")
+max_health = 300
+strength = 80
+defence = 70
+accuracy = 90
 speed = 90
+attack_distance = 10
+attack_height = 30
+node_UID = "uid://c7bbx7glxoob8"
+start_dir = 2
+AI_type = 0
+potential_skills = Array[ExtResource("2_7rlnu")]([ExtResource("4_u7tnb")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_7r72f"]
+script = ExtResource("1_7owhy")
+name = "Observer"
+char_class = "Eosinophil"
+sprite = ExtResource("3_fglaj")
+max_health = 180
+max_magic = 0
+strength = 95
+defence = 80
+accuracy = 70
+speed = 80
+move_speed = 5
+jump_height = 10
+attack_distance = 4
+node_UID = "uid://ckmkqe73jj58e"
+start_dir = 2
+AI_type = 5
+start_height = 40
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_5prkr"]
+script = ExtResource("1_7owhy")
+name = "Observer"
+char_class = "Eosinophil"
+sprite = ExtResource("3_fglaj")
+max_health = 180
+max_magic = 0
+strength = 95
+defence = 80
+accuracy = 70
+speed = 80
+move_speed = 5
+jump_height = 10
+attack_distance = 4
+node_UID = "uid://ckmkqe73jj58e"
+start_dir = 2
+AI_type = 5
+start_height = 40
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_d0qoo"]
+script = ExtResource("1_7owhy")
+name = "Observer"
+char_class = "Eosinophil"
+sprite = ExtResource("3_fglaj")
+max_health = 180
+max_magic = 0
+strength = 95
+defence = 80
+accuracy = 70
+speed = 80
 move_speed = 5
 jump_height = 10
 attack_distance = 4
@@ -838,11 +838,11 @@ Vector2i(7, 19): SubResource("Resource_jnipg")
 })
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_7owhy")]({
 Vector2i(3, 6): SubResource("Resource_433xo"),
-Vector2i(3, 15): SubResource("Resource_d0qoo"),
+Vector2i(3, 15): SubResource("Resource_c1rjv"),
 Vector2i(7, 5): SubResource("Resource_xaa03"),
 Vector2i(7, 10): SubResource("Resource_7r72f"),
 Vector2i(11, 6): SubResource("Resource_5prkr"),
-Vector2i(11, 15): SubResource("Resource_c1rjv")
+Vector2i(11, 15): SubResource("Resource_d0qoo")
 })
 magic_cost_adjustment = 1.8
 text_data = ExtResource("18_fnpjt")
@@ -850,4 +850,4 @@ text_cue = "map_006"
 next_map_path = "uid://c65qqtxalpma"
 cutscene_cue = "choose"
 player_chars = Array[ExtResource("1_7owhy")]([ExtResource("9_3usr4"), ExtResource("10_fnpjt"), ExtResource("11_vjpvs"), ExtResource("12_d0qoo")])
-enviroment = ExtResource("6_vjpvs")
+environment = ExtResource("6_vjpvs")

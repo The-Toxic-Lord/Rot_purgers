@@ -2,14 +2,22 @@
 
 [ext_resource type="Script" uid="uid://d205e5ysnrxov" path="res://sound/sound_handler.gd" id="1_dbx84"]
 [ext_resource type="AudioStream" uid="uid://cumdvk255psmc" path="res://sound/SFX/Hit3.ogg" id="2_bq2ro"]
-[ext_resource type="AudioStream" uid="uid://dki2gptcubi6f" path="res://sound/Dark Procession OGG.ogg" id="2_psjqt"]
-[ext_resource type="AudioStream" uid="uid://dc516g15tuvgw" path="res://sound/Spellbound MP3.mp3" id="3_psjqt"]
 [ext_resource type="AudioStream" uid="uid://b6ic3vpt0q1iy" path="res://sound/SFX/Error Triplet-5.wav" id="4_upq1o"]
 
 [node name="Sound_handler" type="Node" unique_id=1527645248]
 script = ExtResource("1_dbx84")
-menu_music = ExtResource("2_psjqt")
-tutor_music = ExtResource("3_psjqt")
+music_to_db = Dictionary[String, int]({
+"res://sound/Music/Dark Procession OGG.ogg": -18,
+"res://sound/Music/Eric the Funny Baron/Dark Lord.ogg": -18,
+"res://sound/Music/Eric the Funny Baron/Echoes of the Past.ogg": -6,
+"res://sound/Music/Eric the Funny Baron/Neculai's Shadows.ogg": -12,
+"res://sound/Music/Inside The Tomb OGG.ogg": -6,
+"res://sound/Music/Into Oblivion OGG.ogg": -12,
+"res://sound/Music/Of Far Different Nature - Windfish (CC-BY 4.0).ogg": -12,
+"res://sound/Music/Spellbound MP3.mp3": -12,
+"res://sound/Music/koichi miruta/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg": -6,
+"res://sound/Music/koichi miruta/[8B2ICq791OI]【魔王魂公式】フリーBGM素材 廃墟を探索 サイバー19.ogg": -12
+})
 error_sfx = ExtResource("4_upq1o")
 
 [node name="Damage" type="AudioStreamPlayer" parent="." unique_id=783939045]
@@ -23,17 +31,5 @@ bus = &"Music"
 
 [node name="Sfx" type="AudioStreamPlayer" parent="." unique_id=1670465385]
 unique_name_in_owner = true
-max_polyphony = 5
-bus = &"Sfx"
-
-[node name="Sfx_m12" type="AudioStreamPlayer" parent="." unique_id=1949798716]
-unique_name_in_owner = true
-volume_db = -12.0
-max_polyphony = 5
-bus = &"Sfx"
-
-[node name="Sfx_m24" type="AudioStreamPlayer" parent="." unique_id=1047130327]
-unique_name_in_owner = true
-volume_db = -24.0
 max_polyphony = 5
 bus = &"Sfx"

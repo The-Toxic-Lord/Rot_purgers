@@ -439,6 +439,7 @@ theme = ExtResource("2_lduah")
 theme_override_constants/separation = 10
 
 [node name="easy_bt" type="Button" parent="Difficuly_menu" unique_id=1815551521]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
 text = "Easy"
@@ -450,6 +451,7 @@ layout_mode = 2
 text = "Normal"
 
 [node name="hard_bt" type="Button" parent="Difficuly_menu" unique_id=1455677211]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
 text = "Hard"
@@ -467,3 +469,6 @@ text = "Hard"
 [connection signal="pressed" from="Tutorial_menu/Tutorial_01" to="." method="_on_tutorial_bt_pressed" flags=18]
 [connection signal="pressed" from="Tutorial_menu/Tutorial_02" to="." method="_on_tutorial_bt_pressed" flags=18]
 [connection signal="pressed" from="Tutorial_menu/Tutorial_03" to="." method="_on_tutorial_bt_pressed" flags=18]
+[connection signal="pressed" from="Difficuly_menu/easy_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
+[connection signal="pressed" from="Difficuly_menu/normal_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
+[connection signal="pressed" from="Difficuly_menu/hard_bt" to="." method="_on_difficulty_bt_pressed" flags=18]

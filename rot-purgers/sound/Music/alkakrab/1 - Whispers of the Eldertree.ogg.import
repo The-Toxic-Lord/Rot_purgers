@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://djn1st6s4o0vv"
+path="res://.godot/imported/1 - Whispers of the Eldertree.ogg-8e1432b0b1d2e22dcce33f7afcee4b8a.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/alkakrab/1 - Whispers of the Eldertree.ogg"
+dest_files=["res://.godot/imported/1 - Whispers of the Eldertree.ogg-8e1432b0b1d2e22dcce33f7afcee4b8a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

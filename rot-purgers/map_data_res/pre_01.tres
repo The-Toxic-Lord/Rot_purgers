@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Map_data" format=3]
+[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://cmeirknlbcfjy"]
 
 [ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_x43mk"]
 [ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="2_h0gql"]
@@ -13,7 +13,7 @@
 [ext_resource type="Material" uid="uid://cfvfk3hl011jv" path="res://3d_map/map_cell_materials/cave_floor.tres" id="7_hrdc2"]
 [ext_resource type="Texture2D" uid="uid://cwk436mbjhriv" path="res://aseprite_stuff/terrain_cave.png" id="8_dds0y"]
 [ext_resource type="Resource" uid="uid://dg6k5myc0u1ir" path="res://data/Player_chars_data/Elliot.tres" id="8_ieois"]
-[ext_resource type="Resource" uid="uid://dckl53pt7ylx" path="res://dialogue/texts/test3.dialogue" id="13_ieois"]
+[ext_resource type="Resource" uid="uid://bljae404ietm2" path="res://dialogue/texts/map_dialogues.dialogue" id="13_ieois"]
 
 [sub_resource type="Resource" id="Resource_vr4gf"]
 script = ExtResource("1_x43mk")
@@ -35,41 +35,87 @@ start_dir = 2
 AI_type = 0
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_jbol8"]
+[sub_resource type="Resource" id="Resource_qxb0h"]
 script = ExtResource("1_x43mk")
 name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
+max_health = 40
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
-speed = 60
+strength = 80
+defence = 80
+accuracy = 35
+speed = 80
+counter = 0
+node_UID = "uid://dunq80ub3v1jk"
+start_dir = 1
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_pvlcl"]
+script = ExtResource("1_x43mk")
+name = "Crawler"
+char_class = "Servant"
+age = 3
+sprite = ExtResource("3_8fd3w")
+max_health = 40
+max_magic = 0
+strength = 80
+defence = 80
+accuracy = 35
+speed = 80
+counter = 0
+node_UID = "uid://dunq80ub3v1jk"
+start_dir = 1
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_n2pym"]
+script = ExtResource("1_x43mk")
+name = "Crawler"
+char_class = "Servant"
+age = 3
+sprite = ExtResource("3_8fd3w")
+max_health = 40
+max_magic = 0
+strength = 80
+defence = 80
+accuracy = 35
+speed = 80
+counter = 0
+node_UID = "uid://dunq80ub3v1jk"
+start_dir = 1
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_4yau4"]
+script = ExtResource("1_x43mk")
+name = "Crawler"
+char_class = "Servant"
+age = 3
+sprite = ExtResource("3_8fd3w")
+max_magic = 0
+strength = 75
+defence = 30
+accuracy = 40
+speed = 40
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
 start_dir = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_6a4h0"]
+[sub_resource type="Resource" id="Resource_0rbwg"]
 script = ExtResource("1_x43mk")
 name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 130
-max_magic = 1
-strength = 80
-defence = 50
-accuracy = 65
-speed = 90
-move_speed = 3
-jump_height = 30
+max_magic = 0
+strength = 75
+defence = 30
+accuracy = 40
+speed = 40
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
-start_dir = 3
-AI_type = 2
+start_dir = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
 [sub_resource type="Resource" id="Resource_5xe02"]
@@ -78,11 +124,11 @@ name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
+max_health = 65
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
+strength = 60
+defence = 55
+accuracy = 60
 speed = 60
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
@@ -95,79 +141,28 @@ name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
+max_health = 65
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
+strength = 60
+defence = 55
+accuracy = 60
 speed = 60
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
 start_dir = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_n2pym"]
+[sub_resource type="Resource" id="Resource_jbol8"]
 script = ExtResource("1_x43mk")
 name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
+max_health = 65
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
-speed = 60
-counter = 0
-node_UID = "uid://dunq80ub3v1jk"
-start_dir = 1
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_qxb0h"]
-script = ExtResource("1_x43mk")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("3_8fd3w")
-max_health = 70
-max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
-speed = 60
-counter = 0
-node_UID = "uid://dunq80ub3v1jk"
-start_dir = 1
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_pvlcl"]
-script = ExtResource("1_x43mk")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("3_8fd3w")
-max_health = 70
-max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
-speed = 60
-counter = 0
-node_UID = "uid://dunq80ub3v1jk"
-start_dir = 1
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_0rbwg"]
-script = ExtResource("1_x43mk")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("3_8fd3w")
-max_health = 70
-max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
+strength = 60
+defence = 55
+accuracy = 60
 speed = 60
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
@@ -180,32 +175,34 @@ name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
-speed = 60
+strength = 75
+defence = 30
+accuracy = 40
+speed = 40
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
 start_dir = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_4yau4"]
+[sub_resource type="Resource" id="Resource_6a4h0"]
 script = ExtResource("1_x43mk")
 name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 70
+max_health = 180
 max_magic = 0
-strength = 55
-defence = 40
-accuracy = 45
+strength = 80
+defence = 60
+accuracy = 65
 speed = 60
+move_speed = 3
+jump_height = 30
 counter = 0
 node_UID = "uid://dunq80ub3v1jk"
-start_dir = 2
+start_dir = 3
+AI_type = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
 [sub_resource type="Resource" id="Resource_vhu2f"]
@@ -214,12 +211,12 @@ name = "Crawler"
 char_class = "Servant"
 age = 3
 sprite = ExtResource("3_8fd3w")
-max_health = 130
-max_magic = 1
+max_health = 180
+max_magic = 0
 strength = 80
-defence = 50
+defence = 60
 accuracy = 65
-speed = 90
+speed = 60
 move_speed = 3
 jump_height = 30
 counter = 0
@@ -1107,6 +1104,7 @@ Vector2i(16, 8): SubResource("Resource_6a4h0"),
 Vector2i(17, 9): SubResource("Resource_vhu2f")
 })
 text_data = ExtResource("13_ieois")
+text_cue = "pre_01"
 next_map_path = "res://map_data_res/pre_02.tres"
 player_chars = Array[ExtResource("1_x43mk")]([ExtResource("7_1gudc"), ExtResource("8_ieois")])
-enviroment = ExtResource("4_jbol8")
+environment = ExtResource("4_jbol8")

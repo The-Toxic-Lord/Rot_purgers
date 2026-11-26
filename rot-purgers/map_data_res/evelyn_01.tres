@@ -1209,4 +1209,4 @@ text_data = ExtResource("10_s1r2t")
 text_cue = "evelyn_01"
 next_map_path = "uid://dnj8j3btud0lf"
 player_chars = Array[ExtResource("1_3euue")]([ExtResource("5_3euue")])
-enviroment = ExtResource("5_vhdqq")
+environment = ExtResource("5_vhdqq")

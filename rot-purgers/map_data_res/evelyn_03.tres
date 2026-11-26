@@ -468,4 +468,4 @@ text_cue = "evelyn_03"
 next_map_path = "uid://rppfsqmhy6x1"
 cutscene_cue = "evelyn_mad_mage"
 player_chars = Array[ExtResource("1_lmo18")]([ExtResource("4_mwxnt")])
-enviroment = ExtResource("2_mwxnt")
+environment = ExtResource("2_mwxnt")

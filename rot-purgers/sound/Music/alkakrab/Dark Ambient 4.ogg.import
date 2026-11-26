@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ddyyxkysd323q"
+path="res://.godot/imported/Dark Ambient 4.ogg-6073731b26e9f91646863e2818fa61ea.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/alkakrab/Dark Ambient 4.ogg"
+dest_files=["res://.godot/imported/Dark Ambient 4.ogg-6073731b26e9f91646863e2818fa61ea.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

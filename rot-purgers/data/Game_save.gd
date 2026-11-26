@@ -73,6 +73,7 @@ func make_screen():
 @export_storage var objects_position : Array[Vector3] = []
 @export_storage var objects_rotation : Array[Quaternion] = []
 @export_storage var objects_visibility : Array[bool] = []
+@export_storage var music_id : int = 0
 
 func save_global_data():
 	dead_chars = GlobalData.dead_chars
@@ -100,6 +101,8 @@ func make_dialogue_save():
 		objects_position.append(ch.position)
 		objects_rotation.append(ch.quaternion)
 		objects_visibility.append(ch.visible)
+	
+	music_id = ObjectLink.cutscene.current_music_id
 	
 	await save_global_data()
 	

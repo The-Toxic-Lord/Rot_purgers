@@ -157,7 +157,7 @@ _data = {
 script = ExtResource("1_tdlk6")
 text_data = ExtResource("2_d4brp")
 player = NodePath("AnimationPlayer")
-next_map_path = "uid://xuek2728s2v3"
+next_map_path = "res://map_data_res/001.tres"
 
 [node name="Backglound" type="MeshInstance3D" parent="." unique_id=961171160]
 mesh = SubResource("ArrayMesh_fneqh")

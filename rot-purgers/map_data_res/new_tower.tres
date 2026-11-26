@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://bmkvi4n2ae0j"]
+[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://rkrdtufctd7v"]
 
 [ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_4vewh"]
 [ext_resource type="Script" uid="uid://m48jo33kjka0" path="res://Map_editor/map_object.gd" id="2_2ab1q"]
@@ -18,11 +18,13 @@
 [ext_resource type="Material" uid="uid://dkma81f54rlrp" path="res://3d_map/map_cell_materials/tile_wall.tres" id="8_vjq6o"]
 [ext_resource type="Resource" uid="uid://bdy6yy4aten05" path="res://Skills/Skill_res/enemy_skills/Push.tres" id="9_7djmx"]
 [ext_resource type="Texture2D" uid="uid://cas0frcomecel" path="res://aseprite_stuff/Crawler_cap.png" id="10_onvuo"]
+[ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="11_6ha1x"]
 [ext_resource type="Texture2D" uid="uid://dvwbobehs3rei" path="res://aseprite_stuff/rot_tile_sprite.png" id="12_473e2"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="12_nclqm"]
 [ext_resource type="Resource" uid="uid://c8uo7wqbb15qk" path="res://data/Player_chars_data/Aven.tres" id="13_473e2"]
 [ext_resource type="Resource" uid="uid://dg6k5myc0u1ir" path="res://data/Player_chars_data/Elliot.tres" id="14_gy2u6"]
 [ext_resource type="Resource" uid="uid://c5xtfota7ng1v" path="res://data/Player_chars_data/Zaar.tres" id="15_7djmx"]
+[ext_resource type="Resource" uid="uid://bljae404ietm2" path="res://dialogue/texts/map_dialogues.dialogue" id="24_onvuo"]
 
 [sub_resource type="Resource" id="Resource_ymi76"]
 script = ExtResource("1_4vewh")
@@ -30,54 +32,13 @@ name = "Crystal"
 char_class = "Neutrophil"
 age = 468
 sprite = ExtResource("4_q2jkj")
-max_health = 115
+max_health = 150
 max_magic = 0
-strength = 60
+strength = 85
 defence = 60
-accuracy = 65
-speed = 65
-move_speed = 8
-attack_distance = 8
-attack_height = 30
-node_UID = "uid://c7bbx7glxoob8"
-start_dir = 2
-potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("3_gypqx")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_6trlu"]
-script = ExtResource("1_4vewh")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("6_wne1x")
-max_health = 135
-max_magic = 0
-strength = 70
-defence = 70
-accuracy = 80
-speed = 80
-move_speed = 5
-jump_height = 10
-counter = 0
-trigger_distance = 10
-node_UID = "uid://dunq80ub3v1jk"
-start_dir = 2
-potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("5_q2jkj")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_fqheq"]
-script = ExtResource("1_4vewh")
-name = "Crystal"
-char_class = "Neutrophil"
-age = 468
-sprite = ExtResource("4_q2jkj")
-max_health = 115
-max_magic = 0
-strength = 60
-defence = 60
-accuracy = 65
-speed = 65
-move_speed = 8
+accuracy = 90
+speed = 100
+move_speed = 3
 attack_distance = 8
 attack_height = 30
 node_UID = "uid://c7bbx7glxoob8"
@@ -97,7 +58,46 @@ strength = 70
 defence = 70
 accuracy = 80
 speed = 80
-move_speed = 5
+jump_height = 10
+counter = 0
+trigger_distance = 10
+node_UID = "uid://dunq80ub3v1jk"
+start_dir = 2
+potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("5_q2jkj")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_exnoe"]
+script = ExtResource("1_4vewh")
+name = "Crystal"
+char_class = "Neutrophil"
+age = 468
+sprite = ExtResource("4_q2jkj")
+max_health = 150
+max_magic = 0
+strength = 85
+defence = 60
+accuracy = 90
+speed = 100
+move_speed = 3
+attack_distance = 8
+attack_height = 30
+node_UID = "uid://c7bbx7glxoob8"
+start_dir = 2
+potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("3_gypqx")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_6trlu"]
+script = ExtResource("1_4vewh")
+name = "Crawler"
+char_class = "Servant"
+age = 3
+sprite = ExtResource("6_wne1x")
+max_health = 135
+max_magic = 0
+strength = 70
+defence = 70
+accuracy = 80
+speed = 80
 jump_height = 10
 counter = 0
 trigger_distance = 10
@@ -146,19 +146,19 @@ AI_type = 5
 start_height = 50
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_ldetp"]
+[sub_resource type="Resource" id="Resource_7acai"]
 script = ExtResource("1_4vewh")
 name = "Crystal"
 char_class = "Neutrophil"
 age = 468
 sprite = ExtResource("4_q2jkj")
-max_health = 115
+max_health = 150
 max_magic = 0
-strength = 60
+strength = 85
 defence = 60
-accuracy = 65
-speed = 65
-move_speed = 8
+accuracy = 90
+speed = 100
+move_speed = 3
 attack_distance = 8
 attack_height = 30
 node_UID = "uid://c7bbx7glxoob8"
@@ -178,7 +178,6 @@ strength = 70
 defence = 70
 accuracy = 80
 speed = 80
-move_speed = 5
 jump_height = 10
 counter = 0
 trigger_distance = 10
@@ -818,7 +817,7 @@ age = 3
 sprite = ExtResource("6_wne1x")
 max_health = 80
 max_magic = 0
-strength = 50
+strength = 60
 defence = 50
 accuracy = 50
 speed = 50
@@ -831,7 +830,7 @@ start_dir = 1
 potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("5_q2jkj")])
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_exnoe"]
+[sub_resource type="Resource" id="Resource_ldetp"]
 script = ExtResource("1_4vewh")
 name = "Crawler"
 char_class = "Servant"
@@ -839,7 +838,7 @@ age = 3
 sprite = ExtResource("6_wne1x")
 max_health = 80
 max_magic = 0
-strength = 50
+strength = 60
 defence = 50
 accuracy = 50
 speed = 50
@@ -852,7 +851,7 @@ start_dir = 1
 potential_skills = Array[ExtResource("2_drdfs")]([ExtResource("5_q2jkj")])
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_7acai"]
+[sub_resource type="Resource" id="Resource_fqheq"]
 script = ExtResource("1_4vewh")
 name = "Crawler"
 char_class = "Servant"
@@ -860,7 +859,7 @@ age = 3
 sprite = ExtResource("6_wne1x")
 max_health = 80
 max_magic = 0
-strength = 50
+strength = 60
 defence = 50
 accuracy = 50
 speed = 50
@@ -10666,12 +10665,12 @@ Vector2i(37, 21): SubResource("Resource_poaok")
 })
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_4vewh")]({
 Vector2i(3, 19): SubResource("Resource_ymi76"),
-Vector2i(3, 20): SubResource("Resource_6trlu"),
-Vector2i(4, 20): SubResource("Resource_fqheq"),
-Vector2i(4, 21): SubResource("Resource_f8vkf"),
+Vector2i(3, 20): SubResource("Resource_f8vkf"),
+Vector2i(4, 20): SubResource("Resource_exnoe"),
+Vector2i(4, 21): SubResource("Resource_6trlu"),
 Vector2i(4, 33): SubResource("Resource_nhkou"),
 Vector2i(5, 7): SubResource("Resource_mf23f"),
-Vector2i(5, 19): SubResource("Resource_ldetp"),
+Vector2i(5, 19): SubResource("Resource_7acai"),
 Vector2i(5, 20): SubResource("Resource_ahxkh"),
 Vector2i(7, 23): SubResource("Resource_hq46h"),
 Vector2i(9, 20): SubResource("Resource_qn4f6"),
@@ -10705,8 +10704,8 @@ Vector2i(21, 37): SubResource("Resource_0qw5q"),
 Vector2i(22, 15): SubResource("Resource_o6xhl"),
 Vector2i(22, 18): SubResource("Resource_ygelw"),
 Vector2i(22, 35): SubResource("Resource_g2yje"),
-Vector2i(22, 36): SubResource("Resource_exnoe"),
-Vector2i(22, 37): SubResource("Resource_7acai"),
+Vector2i(22, 36): SubResource("Resource_ldetp"),
+Vector2i(22, 37): SubResource("Resource_fqheq"),
 Vector2i(23, 22): SubResource("Resource_r4d0a"),
 Vector2i(24, 17): SubResource("Resource_fwm4b"),
 Vector2i(24, 20): SubResource("Resource_eydax"),
@@ -10721,5 +10720,9 @@ Vector2i(33, 21): SubResource("Resource_0tkm7"),
 Vector2i(34, 19): SubResource("Resource_d0kmi")
 })
 magic_cost_adjustment = 2.0
+text_data = ExtResource("24_onvuo")
+text_cue = "tower"
 next_map_path = "uid://c65qqtxalpma"
+cutscene_cue = "final_push"
 player_chars = Array[ExtResource("1_4vewh")]([ExtResource("12_nclqm"), ExtResource("13_473e2"), ExtResource("14_gy2u6"), ExtResource("15_7djmx")])
+environment = ExtResource("11_6ha1x")

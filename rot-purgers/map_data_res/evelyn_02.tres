@@ -545,4 +545,4 @@ text_data = ExtResource("13_x3cg1")
 text_cue = "evelyn_02"
 next_map_path = "uid://b38vlimyh61w5"
 player_chars = Array[ExtResource("1_nu1ln")]([ExtResource("7_06y5y")])
-enviroment = ExtResource("5_5gtol")
+environment = ExtResource("5_5gtol")

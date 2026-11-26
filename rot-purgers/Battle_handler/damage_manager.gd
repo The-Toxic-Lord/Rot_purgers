@@ -222,10 +222,14 @@ func skill_damage(target : Character_node, attacker : Character_node, skill : Sk
 			var damage := 0.0
 			damage += float(skill.get_attack_stat_used(attacker.stats))
 			damage *= skill.damage
-			if target.is_defending:
-				damage -= float(skill.get_defence_stat_used(target.stats))
-			else:
+			if skill.defence_stat == Character_stats.stats.defence:
+				if target.is_defending:
+					damage -= float(skill.get_defence_stat_used(target.stats))
+				else:
+					damage -= float(skill.get_defence_stat_used(target.stats)) / 2
+			elif skill.defence_stat == Character_stats.stats.magic_strength:
 				damage -= float(skill.get_defence_stat_used(target.stats)) / 2
+				damage *= 1 - target.stats.magic_resist
 			if damage < 0.0:
 				damage = 0.0
 			return damage

@@ -36,15 +36,15 @@ match GlobalData.read_dialogues.size()
 	when 2
 		do ObjectLink.cutscene.next_scene("res://map_data_res/003.tres")
 	when 3
-		do ObjectLink.cutscene.next_scene("uid://5j2rtim3avlh")
+		do ObjectLink.cutscene.next_scene("res://map_data_res/004.tres")
 	when 4
-		do ObjectLink.cutscene.next_scene("uid://dn2j3l6xkbk17")
+		do ObjectLink.cutscene.next_scene("res://map_data_res/005.tres")
 	when 5
-		do ObjectLink.cutscene.next_scene("uid://7m0xdfuygtn5")
+		do ObjectLink.cutscene.next_scene("res://map_data_res/006.tres")
 	when 6
-		do ObjectLink.cutscene.next_scene("uid://cysm1hdmsd00l")
+		do ObjectLink.cutscene.next_scene("res://map_data_res/007.tres")
 	when 7
-		do ObjectLink.cutscene.next_scene("uid://bp0i1x7u3x3hk")
+		do ObjectLink.cutscene.next_scene("res://map_data_res/new_tower.tres")
 => END!
 
 ~ camp_1
@@ -66,7 +66,7 @@ Alastor: He may be a good fighter, High Chancellor, but as a mage he still has a
 
 Elliot: Then why don't you give him a few lessons?
 
-Zaar: As if there is something he can teach me. I would rather you or the archchancellor share your knowledge.
+Zaar: As if there is something he can teach me. I would rather you or the Archchancellor share your knowledge.
 
 Elliot: Now, now, there is no need for skepticism. Alastor is a first-class mage. Better than me, probably. If I left, he would be the one to take my place, no doubt.
 
@@ -310,6 +310,25 @@ Alastor: Considering how strongly the Rot affects creatures here, I agree.
 Elliot: Steel yourselves.
 
 Zaar: Don't fall behind.
-do ObjectLink.cutscene.next_scene("uid://rppfsqmhy6x1")
+do ObjectLink.cutscene.next_scene("res://map_data_res/Cutscenes/Mad_mage_map.tscn")
 => END
 
+~ what_is_rot
+Zaar: I was wondering, but what exactly is the Rot?
+
+Elliot: It is what it seems, some kind of plague. Magic variety.
+
+Alastor: Oh, I will have to disagree with you there, High Chancellor. If that was the case, we would easily be able to get rid of it. Yet we can only Heal ourselves of it. And only ourselves.
+
+Elliot: Then what is it?
+
+Alastor: I don't know.
+
+Elliot: What say you, Archchancellor?
+
+Aven: It's a fundamental change in the world's nature. Someone is tampering with the laws of reality.
+
+Zaar: And who might it be?
+
+Aven: There is a very small number of people who are capable of such a deed. But I find such speculations meaningless. We will find the answer at the end of this journey.
+=> choose

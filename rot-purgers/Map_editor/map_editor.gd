@@ -50,6 +50,7 @@ var enemy_map_data : Dictionary[Vector2i, Character_stats] = {}
 var cell_to_enemy_node : Dictionary[Vector2i, Node2D] = {}
 
 var grid_lines : Array[Node2D] = []
+var environment : Environment
 
 func _ready() -> void:
 	set_process(false)
@@ -352,6 +353,7 @@ func save_map_data(file_path : String):
 	save_data.magic_cost_adjustment = map_editor_ui.magic_cost
 	save_data.next_map_path = map_editor_ui.next_map_path
 	save_data.player_chars = map_editor_ui.char_add_to_char.values()
+	save_data.environment = environment
 	ResourceSaver.save(save_data, file_path)
 
 func load_map_data(file_path : String):
@@ -380,6 +382,7 @@ func load_map_data(file_path : String):
 	object_map_data = save_data.object_map_data
 	enemy_map_data = save_data.enemy_map_data
 	map_size = save_data.map_size
+	environment = save_data.environment
 	
 	await update_map_size()
 	%Map_Editor_UI.load_data(save_data)

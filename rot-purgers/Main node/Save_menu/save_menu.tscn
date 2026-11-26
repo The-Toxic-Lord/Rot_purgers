@@ -191,6 +191,7 @@ size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
 text = "Ok"
 
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/Saves_box/Add_save_bt" to="." method="_on_add_save_bt_pressed"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Back_bt" to="." method="_on_back_bt_pressed"]
 [connection signal="text_submitted" from="MarginContainer/Save_name_box/MarginContainer2/MarginContainer/VBoxContainer/Name_edit" to="." method="name_submited"]

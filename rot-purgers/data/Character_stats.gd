@@ -23,6 +23,7 @@ defence, magic_strength, accuracy, speed, jump_height, move_speed }
 @export var speed : int = 5
 @export var attack_stat : stats = stats.strength
 @export var defender_stat : stats = stats.defence
+@export var magic_resist := 0.0
 
 func get_stat(stat : stats) -> int:
 	return get(stats.keys()[stat])

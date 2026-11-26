@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c2hd250kce25a" path="res://map_data_res/Cutscenes/first_map_export.tscn" id="1_pi40k"]
 [ext_resource type="Script" uid="uid://dlik2dowo2312" path="res://dialogue/old/Line_data.gd" id="2_2cvle"]
-[ext_resource type="AudioStream" uid="uid://dsn7qxqwnbl63" path="res://sound/Into Oblivion OGG.ogg" id="3_rtsx7"]
+[ext_resource type="AudioStream" uid="uid://dsn7qxqwnbl63" path="res://sound/Music/Into Oblivion OGG.ogg" id="3_rtsx7"]
 [ext_resource type="Script" uid="uid://w5upts0exhjv" path="res://dialogue/old/text_data.gd" id="4_4m20c"]
 
 [sub_resource type="Resource" id="Resource_4r1gm"]

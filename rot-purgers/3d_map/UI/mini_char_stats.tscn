@@ -106,6 +106,20 @@ step = 1.0
 value = 100.0
 show_percentage = false
 
+[node name="Rot_bar" type="ProgressBar" parent="MarginContainer/HBoxContainer/CenterContainer2/VBoxContainer/HBoxContainer4/VBoxContainer2/Health_bar" unique_id=1502428339]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 20)
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 20.0
+size_flags_horizontal = 3
+theme_override_styles/background = SubResource("StyleBoxEmpty_xfbt5")
+theme_override_styles/fill = SubResource("StyleBoxFlat_xfbt5")
+step = 1.0
+value = 10.0
+fill_mode = 1
+show_percentage = false
+
 [node name="Health" type="Label" parent="MarginContainer/HBoxContainer/CenterContainer2/VBoxContainer/HBoxContainer4/VBoxContainer2/Health_bar" unique_id=586947081]
 unique_name_in_owner = true
 layout_mode = 1
@@ -127,18 +141,6 @@ theme_override_font_sizes/font_size = 36
 text = "500"
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[node name="Rot_bar" type="ProgressBar" parent="MarginContainer/HBoxContainer/CenterContainer2/VBoxContainer/HBoxContainer4/VBoxContainer2/Health_bar" unique_id=1502428339]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(300, 20)
-layout_mode = 0
-size_flags_horizontal = 3
-theme_override_styles/background = SubResource("StyleBoxEmpty_xfbt5")
-theme_override_styles/fill = SubResource("StyleBoxFlat_xfbt5")
-step = 1.0
-value = 10.0
-fill_mode = 1
-show_percentage = false
 
 [node name="Panel" type="Panel" parent="MarginContainer/HBoxContainer/CenterContainer2/VBoxContainer/HBoxContainer4/VBoxContainer2" unique_id=478402994]
 custom_minimum_size = Vector2(0, 18)

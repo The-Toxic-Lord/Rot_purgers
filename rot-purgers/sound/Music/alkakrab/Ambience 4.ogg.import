@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://tqqrw3byy4iy"
+path="res://.godot/imported/Ambience 4.ogg-e7948bccbd7dabdf685aad2b5de5da3f.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/alkakrab/Ambience 4.ogg"
+dest_files=["res://.godot/imported/Ambience 4.ogg-e7948bccbd7dabdf685aad2b5de5da3f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

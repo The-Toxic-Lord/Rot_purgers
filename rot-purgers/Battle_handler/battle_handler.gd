@@ -34,12 +34,14 @@ func new_battle_start():
 	working = false
 
 func add_attack(attacker : Character_node, target : Character_node):
+	print("Order added by " + attacker.stats.name)
 	var order_data := Order_data.new()
 	order_data.make(attacker, target)
 	order_array.append(order_data)
 
 func add_skill(attacker : Character_node, skill : Skill_base, 
 damage_cells : Array[Vector2i], move_cells : Array[Vector2i], selected_cell : Vector2i):
+	print("Order added by " + attacker.stats.name)
 	var order := Order_skill_data.new()
 	order.make_skill(attacker, skill, damage_cells, move_cells, selected_cell)
 	order_array.append(order)

@@ -84,7 +84,10 @@ func overwrite_save(save_name : String):
 	name_submited(save_name)
 	saves_box.move_child(save_name_to_slot[save_name], 1)
 
+var in_save_menu := false
 func _input(event: InputEvent) -> void:
+	if !in_save_menu:
+		return
 	if event.is_action_pressed("menu_back"):
 		if %Save_name_box.visible:
 			%Save_name_box.hide()
@@ -111,7 +114,11 @@ func focus(save_bt := true):
 	else:
 		%Back_bt.grab_focus()
 
-
+func _on_visibility_changed() -> void:
+	if visible:
+		in_save_menu = true
+	else:
+		in_save_menu = false
 
 
 

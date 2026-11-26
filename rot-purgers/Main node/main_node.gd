@@ -66,7 +66,11 @@ func load_save(save_name : String):
 func remove_background():
 	background.queue_free()
 
+var working := false
 func load_scene_path(path : String, extra_data = null):
+	if working:
+		return
+	working = true
 	await transition_start()
 	SoundHandler.stop_music()
 	%Main_menu.hide_menu()
@@ -105,6 +109,7 @@ func load_scene_path(path : String, extra_data = null):
 		await cutscene.load_finished
 		cutscene.show()
 		await transition_end()
+	working = false
 
 func load_background():
 	background = load("uid://cc2fywiyu0mah").instantiate()

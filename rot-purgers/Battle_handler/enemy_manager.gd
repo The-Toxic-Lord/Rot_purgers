@@ -738,7 +738,7 @@ func handle_Neiro(enemy : Character_node):
 	var skill_possibilities : Array[Skill_able_data] = []
 	for cell in move_cells:
 		skill_possibilities.append_array(can_use_skills_in_position(enemy, cell))
-	
+	temp = skill_possibilities
 	var best_possibilities : Array[Skill_able_data] = []
 	var rot_added := 0
 	if !skill_possibilities.is_empty():

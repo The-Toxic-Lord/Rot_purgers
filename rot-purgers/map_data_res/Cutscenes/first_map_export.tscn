@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://c2hd250kce25a"]
 
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_8fycp"]
-[ext_resource type="Resource" uid="uid://bhj75sl17uhsm" path="res://dialogue/texts/test.dialogue" id="2_r8xqd"]
+[ext_resource type="Resource" uid="uid://dsbe0eog177ex" path="res://dialogue/texts/custcenes_small.dialogue" id="2_lbvty"]
 [ext_resource type="Environment" uid="uid://rvsb56j2quva" path="res://Workshop/Enviroments/cervise.tres" id="7_mr5n3"]
 [ext_resource type="PackedScene" uid="uid://5wbdacpqkmuy" path="res://blender_models/Chars/Alastor.glb" id="8_hpgd1"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="9_n50xo"]
@@ -125,7 +125,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "values": [{
-"args": ["cutscene"],
+"args": ["first_cutscene"],
 "method": &"start_dialogue"
 }]
 }
@@ -137,7 +137,7 @@ _data = {
 
 [node name="First_map" type="Node3D" unique_id=964775134 node_paths=PackedStringArray("player")]
 script = ExtResource("1_8fycp")
-text_data = ExtResource("2_r8xqd")
+text_data = ExtResource("2_lbvty")
 player = NodePath("AnimationPlayer")
 next_map_path = "uid://wjt5k3krqruv"
 

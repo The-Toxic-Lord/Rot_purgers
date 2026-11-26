@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bhw232e4ayqvu"
+path="res://.godot/imported/[8B2ICq791OI]【魔王魂公式】フリーBGM素材 廃墟を探索 サイバー19.ogg-d362601833ee0f0de0e15d8c660648d7.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/koichi miruta/[8B2ICq791OI]【魔王魂公式】フリーBGM素材 廃墟を探索 サイバー19.ogg"
+dest_files=["res://.godot/imported/[8B2ICq791OI]【魔王魂公式】フリーBGM素材 廃墟を探索 サイバー19.ogg-d362601833ee0f0de0e15d8c660648d7.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

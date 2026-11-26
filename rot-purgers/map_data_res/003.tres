@@ -1,23 +1,23 @@
-[gd_resource type="Resource" script_class="Map_data" format=3]
+[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://cpvcq1x8yxe2b"]
 
-[ext_resource type="Script" path="res://data/Character_stats.gd" id="1_71xa6"]
-[ext_resource type="Script" path="res://Skills/skill_base.gd" id="2_1cujh"]
-[ext_resource type="Resource" path="res://Skills/Skill_res/enemy_skills/Power_shot.tres" id="3_imnmn"]
-[ext_resource type="Texture2D" path="res://aseprite_stuff/Crystal.png" id="4_ukldb"]
-[ext_resource type="Script" path="res://Map_editor/map_object.gd" id="5_e4n2n"]
-[ext_resource type="Environment" path="res://Workshop/Enviroments/cave.tres" id="5_eeog0"]
-[ext_resource type="Texture2D" path="res://import/check_button_2.png" id="6_wm0hp"]
-[ext_resource type="Resource" path="res://data/Player_chars_data/Alastor.tres" id="7_e4n2n"]
-[ext_resource type="Script" path="res://map_data_res/map_data.gd" id="7_eeog0"]
-[ext_resource type="Texture2D" path="res://aseprite_stuff/rot_tile_sprite.png" id="8_827vp"]
-[ext_resource type="Script" path="res://data/terrain_data.gd" id="8_fyjf2"]
-[ext_resource type="Resource" path="res://data/Player_chars_data/Aven.tres" id="8_wm0hp"]
-[ext_resource type="Material" path="res://3d_map/map_cell_materials/cave_floor_2.tres" id="9_827vp"]
-[ext_resource type="Resource" path="res://data/Player_chars_data/Elliot.tres" id="9_eeog0"]
-[ext_resource type="Texture2D" path="res://3d_map/map_cell_materials/material_textures/Horror_Stone_01-128x128.png" id="10_cgyoq"]
-[ext_resource type="Resource" path="res://data/Player_chars_data/Zaar.tres" id="10_fyjf2"]
-[ext_resource type="Material" path="res://3d_map/map_cell_materials/cave_wall_2.tres" id="11_v7l6h"]
-[ext_resource type="Resource" path="res://dialogue/texts/map_dialogues.dialogue" id="16_wm0hp"]
+[ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_71xa6"]
+[ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="2_1cujh"]
+[ext_resource type="Resource" uid="uid://bq3s1qjaw05vw" path="res://Skills/Skill_res/enemy_skills/Power_shot.tres" id="3_imnmn"]
+[ext_resource type="Texture2D" uid="uid://bhn8cse4urgec" path="res://aseprite_stuff/Crystal.png" id="4_ukldb"]
+[ext_resource type="Script" uid="uid://m48jo33kjka0" path="res://Map_editor/map_object.gd" id="5_e4n2n"]
+[ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="5_fyjf2"]
+[ext_resource type="Texture2D" uid="uid://dr71juhuy77tu" path="res://import/check_button_2.png" id="6_wm0hp"]
+[ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="7_e4n2n"]
+[ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="7_eeog0"]
+[ext_resource type="Texture2D" uid="uid://dvwbobehs3rei" path="res://aseprite_stuff/rot_tile_sprite.png" id="8_827vp"]
+[ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="8_fyjf2"]
+[ext_resource type="Resource" uid="uid://c8uo7wqbb15qk" path="res://data/Player_chars_data/Aven.tres" id="8_wm0hp"]
+[ext_resource type="Material" uid="uid://co6ojt5md8bdi" path="res://3d_map/map_cell_materials/cave_floor_2.tres" id="9_827vp"]
+[ext_resource type="Resource" uid="uid://dg6k5myc0u1ir" path="res://data/Player_chars_data/Elliot.tres" id="9_eeog0"]
+[ext_resource type="Texture2D" uid="uid://cmb2kme6vv828" path="res://3d_map/map_cell_materials/material_textures/Horror_Stone_01-128x128.png" id="10_cgyoq"]
+[ext_resource type="Resource" uid="uid://c5xtfota7ng1v" path="res://data/Player_chars_data/Zaar.tres" id="10_fyjf2"]
+[ext_resource type="Material" uid="uid://b7sno5fgweyh6" path="res://3d_map/map_cell_materials/cave_wall_2.tres" id="11_v7l6h"]
+[ext_resource type="Resource" uid="uid://bljae404ietm2" path="res://dialogue/texts/map_dialogues.dialogue" id="16_wm0hp"]
 
 [sub_resource type="Resource" id="Resource_t1o4w"]
 script = ExtResource("1_71xa6")
@@ -25,12 +25,12 @@ name = "Crystal"
 char_class = "Granulocyte"
 age = 468
 sprite = ExtResource("4_ukldb")
-max_health = 150
+max_health = 200
 max_magic = 0
-strength = 50
-defence = 40
-accuracy = 50
-speed = 55
+strength = 70
+defence = 50
+accuracy = 70
+speed = 60
 jump_height = 10
 attack_distance = 4
 attack_height = 30
@@ -47,77 +47,11 @@ name = "Crystal"
 char_class = "Granulocyte"
 age = 468
 sprite = ExtResource("4_ukldb")
-max_health = 300
+max_health = 250
 max_magic = 0
-strength = 60
+strength = 90
 defence = 60
-accuracy = 60
-speed = 60
-move_speed = 2
-jump_height = 10
-attack_distance = 15
-attack_height = 30
-rot_stage = 1
-node_UID = "uid://c7bbx7glxoob8"
-start_dir = 2
-AI_type = 0
-potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_panik"]
-script = ExtResource("1_71xa6")
-name = "Crystal"
-char_class = "Granulocyte"
-age = 468
-sprite = ExtResource("4_ukldb")
-max_health = 150
-max_magic = 0
-strength = 50
-defence = 40
-accuracy = 50
-speed = 55
-jump_height = 10
-attack_distance = 4
-attack_height = 30
-node_UID = "uid://c7bbx7glxoob8"
-start_dir = 2
-AI_type = 2
-potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_71xa6"]
-script = ExtResource("1_71xa6")
-name = "Crystal"
-char_class = "Granulocyte"
-age = 468
-sprite = ExtResource("4_ukldb")
-max_health = 300
-max_magic = 0
-strength = 60
-defence = 60
-accuracy = 60
-speed = 60
-move_speed = 2
-jump_height = 10
-attack_distance = 15
-attack_height = 30
-node_UID = "uid://c7bbx7glxoob8"
-start_dir = 2
-AI_type = 0
-potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_dvwg2"]
-script = ExtResource("1_71xa6")
-name = "Crystal"
-char_class = "Granulocyte"
-age = 468
-sprite = ExtResource("4_ukldb")
-max_health = 300
-max_magic = 0
-strength = 60
-defence = 60
-accuracy = 60
+accuracy = 80
 speed = 60
 move_speed = 2
 jump_height = 10
@@ -136,12 +70,78 @@ name = "Crystal"
 char_class = "Granulocyte"
 age = 468
 sprite = ExtResource("4_ukldb")
-max_health = 150
+max_health = 200
 max_magic = 0
-strength = 50
-defence = 40
-accuracy = 50
-speed = 55
+strength = 70
+defence = 50
+accuracy = 70
+speed = 60
+jump_height = 10
+attack_distance = 4
+attack_height = 30
+node_UID = "uid://c7bbx7glxoob8"
+start_dir = 2
+AI_type = 2
+potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_71xa6"]
+script = ExtResource("1_71xa6")
+name = "Crystal"
+char_class = "Granulocyte"
+age = 468
+sprite = ExtResource("4_ukldb")
+max_health = 250
+max_magic = 0
+strength = 90
+defence = 60
+accuracy = 80
+speed = 60
+move_speed = 2
+jump_height = 10
+attack_distance = 15
+attack_height = 30
+node_UID = "uid://c7bbx7glxoob8"
+start_dir = 2
+AI_type = 0
+potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_dvwg2"]
+script = ExtResource("1_71xa6")
+name = "Crystal"
+char_class = "Granulocyte"
+age = 468
+sprite = ExtResource("4_ukldb")
+max_health = 250
+max_magic = 0
+strength = 90
+defence = 60
+accuracy = 80
+speed = 60
+move_speed = 2
+jump_height = 10
+attack_distance = 15
+attack_height = 30
+rot_stage = 1
+node_UID = "uid://c7bbx7glxoob8"
+start_dir = 2
+AI_type = 0
+potential_skills = Array[ExtResource("2_1cujh")]([ExtResource("3_imnmn")])
+metadata/_custom_type_script = "uid://by1rq468n504l"
+
+[sub_resource type="Resource" id="Resource_panik"]
+script = ExtResource("1_71xa6")
+name = "Crystal"
+char_class = "Granulocyte"
+age = 468
+sprite = ExtResource("4_ukldb")
+max_health = 200
+max_magic = 0
+strength = 70
+defence = 50
+accuracy = 70
+speed = 60
 jump_height = 10
 attack_distance = 4
 attack_height = 30
@@ -1167,14 +1167,14 @@ Vector2i(17, 10): SubResource("Resource_f2x6v")
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_71xa6")]({
 Vector2i(11, 10): SubResource("Resource_t1o4w"),
 Vector2i(12, 9): SubResource("Resource_60t6d"),
-Vector2i(14, 9): SubResource("Resource_panik"),
+Vector2i(14, 9): SubResource("Resource_mk821"),
 Vector2i(14, 12): SubResource("Resource_71xa6"),
 Vector2i(16, 9): SubResource("Resource_dvwg2"),
-Vector2i(17, 11): SubResource("Resource_mk821")
+Vector2i(17, 11): SubResource("Resource_panik")
 })
 magic_cost_adjustment = 1.4
 text_data = ExtResource("16_wm0hp")
 text_cue = "map_003"
 next_map_path = "uid://du5wjwaa46sn"
 player_chars = Array[ExtResource("1_71xa6")]([ExtResource("7_e4n2n"), ExtResource("8_wm0hp"), ExtResource("9_eeog0"), ExtResource("10_fyjf2")])
-enviroment = ExtResource("5_eeog0")
+environment = ExtResource("5_fyjf2")

@@ -54,6 +54,7 @@ var selected_enemy_data : Character_stats
 func _ready() -> void:
 	load_object_data()
 	load_terrain()
+	load_AI_types()
 	await get_tree().process_frame
 	var pop : PopupMenu = %Terrain_selector.get_popup()
 	pop.add_theme_constant_override("icon_max_width", 32)
@@ -69,6 +70,11 @@ func _ready() -> void:
 	for type in Map_object.types.keys():
 		%Object_type.add_item(type)
 
+
+func load_AI_types():
+	var ai_type: OptionButton = %AI_type
+	for type in Character_stats.AI_types.keys():
+		ai_type.add_item(type)
 
 #region TERRAIN
 
@@ -176,12 +182,8 @@ func _on_stat_text_changed(new_text: String, source: LineEdit) -> void:
 	source.text = str(selected_enemy_data.get(id_to_stat[id]))
 
 func _on_ai_type_item_selected(index: int) -> void:
-	match index:
-		6:
-			selected_enemy_data.AI_type = Character_stats.AI_types.NEIRO
-		_:
-			@warning_ignore("int_as_enum_without_cast")
-			selected_enemy_data.AI_type = index
+	@warning_ignore("int_as_enum_without_cast")
+	selected_enemy_data.AI_type = index
 
 var dir_arr : Array[Map_generator.directions] = [Map_generator.directions.N, Map_generator.directions.E, 
 Map_generator.directions.S, Map_generator.directions.W]

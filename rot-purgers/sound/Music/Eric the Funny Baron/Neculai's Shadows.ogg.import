@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bjjatx0cilbbb"
+path="res://.godot/imported/Neculai's Shadows.ogg-a48e276151d880306b7d32e0acfb5498.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/Eric the Funny Baron/Neculai's Shadows.ogg"
+dest_files=["res://.godot/imported/Neculai's Shadows.ogg-a48e276151d880306b7d32e0acfb5498.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

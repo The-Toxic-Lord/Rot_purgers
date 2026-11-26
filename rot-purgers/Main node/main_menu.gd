@@ -15,6 +15,7 @@ func _ready() -> void:
 	await load_user_save()
 
 func _on_map_editor_pressed() -> void:
+	in_main_menu = false
 	%Menu.hide()
 	main._on_map_editor_pressed()
 
@@ -46,6 +47,7 @@ func settings_exit():
 	%Settings_button.grab_focus()
 
 func show_menu():
+	in_main_menu = true
 	%Menu.show()
 	%New_game.grab_focus()
 	if ResourceLoader.exists("user://save.tres"):
@@ -91,6 +93,7 @@ func show_tutorial():
 	%Tutorial_menu.show()
 
 func _on_tutorial_bt_pressed(sourse : BaseButton) -> void:
+	in_main_menu = false
 	%Menu.hide()
 	%Tutorial_menu.hide()
 	main.load_scene_path(tutorial_btsns[sourse], "tutorial")
@@ -128,6 +131,7 @@ func _on_credit_back_pressed() -> void:
 	#ObjectLink.main.load_save(save_name)
 
 func _on_save_menu_load_save(save_name: String) -> void:
+	in_main_menu = false
 	DialogueBalloon.is_working = false
 	%Save_menu.hide()
 	ObjectLink.main.load_save(save_name)
@@ -173,6 +177,18 @@ func close_all():
 
 func focus(node : Control = %New_game):
 	node.grab_focus()
+
+@onready var diff_bts : Array[BaseButton] = [
+	%easy_bt, %normal_bt, %hard_bt
+]
+func _on_difficulty_bt_pressed(source: BaseButton) -> void:
+	var id : int = diff_bts.find(source)
+	@warning_ignore("int_as_enum_without_cast")
+	GlobalData.difficulty = id
+	main.load_scene_path(GlobalData.map_data_path[0])
+	await get_tree().create_timer(1).timeout
+	%Difficuly_menu.hide()
+
 
 
 

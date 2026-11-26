@@ -2,6 +2,24 @@
 do ObjectLink.cutscene.next_scene()
 => END!
 
+~ first_cutscene
+Alastor : Oh! Good afternoon, High Chancellor. Were you perhaps waiting for me?
+Elliot : Quite so. It would seem that our investigations have led us to the same place.
+Alastor : Have you already been down there?
+Elliot : No. I sensed your presence approaching and decided to wait.
+Alastor : Thank you! It is always a pleasure to see a master at work!
+Elliot : Hmm. As time goes by, your attitude still doesn't change. Follow me.
+=> next
+
+~ second_cutscene
+Alastor : Ambient magic seems more powerful here. 
+Elliot : Too powerful.
+Alastor : I fail to see the harm.
+Elliot : The deeper we descend, the more uncontrollable spells become. At best they collapse. At worst, they amplify. I was with a team here long before. We had to retreat after one fool smashed his head on the ceiling, trying to fly.
+Alastor : I begin to see how this place can be the source of the Rot.
+Elliot : We will find our answer deeper.
+=> next
+
 ~ repultion
 Aven: Very interesting.
 

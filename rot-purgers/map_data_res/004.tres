@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://5j2rtim3avlh"]
+[gd_resource type="Resource" script_class="Map_data" format=3 uid="uid://ttta1pqymoy6"]
 
 [ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_fqnh8"]
 [ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="2_574v3"]
@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://cwk436mbjhriv" path="res://aseprite_stuff/terrain_cave.png" id="6_574v3"]
 [ext_resource type="Texture2D" uid="uid://cas0frcomecel" path="res://aseprite_stuff/Crawler_cap.png" id="6_j4ma5"]
 [ext_resource type="Material" uid="uid://cq3hrppxee3p4" path="res://3d_map/map_cell_materials/lava_floor_test.tres" id="7_m0xds"]
+[ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="7_ub6j5"]
 [ext_resource type="Texture2D" uid="uid://bm02bsmgrkna4" path="res://3d_map/map_cell_materials/material_textures/Elements_09-128x128.png" id="8_1gyjt"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="9_7elpe"]
 [ext_resource type="Resource" uid="uid://c8uo7wqbb15qk" path="res://data/Player_chars_data/Aven.tres" id="10_j17rj"]
@@ -20,18 +21,19 @@
 [ext_resource type="Resource" uid="uid://c5xtfota7ng1v" path="res://data/Player_chars_data/Zaar.tres" id="12_c5a7s"]
 [ext_resource type="Resource" uid="uid://bljae404ietm2" path="res://dialogue/texts/map_dialogues.dialogue" id="19_j17rj"]
 
-[sub_resource type="Resource" id="Resource_obwef"]
+[sub_resource type="Resource" id="Resource_8yg1q"]
 script = ExtResource("1_fqnh8")
 name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 200
 max_magic = 0
-strength = 60
-defence = 60
-accuracy = 80
-speed = 80
+strength = 80
+defence = 50
+accuracy = 60
+speed = 60
+jump_height = 35
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 1
@@ -47,12 +49,13 @@ name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 200
 max_magic = 0
-strength = 60
-defence = 60
-accuracy = 80
-speed = 80
+strength = 80
+defence = 50
+accuracy = 60
+speed = 60
+jump_height = 35
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 1
@@ -68,12 +71,13 @@ name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 200
 max_magic = 0
-strength = 60
+strength = 70
 defence = 60
 accuracy = 80
 speed = 80
+jump_height = 50
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 2
@@ -98,18 +102,19 @@ AI_type = 4
 spawn_node_UUID = "res://data/Enemy_data/004-spawn.tres"
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_7elpe"]
+[sub_resource type="Resource" id="Resource_j17rj"]
 script = ExtResource("1_fqnh8")
 name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 200
 max_magic = 0
-strength = 60
+strength = 70
 defence = 60
 accuracy = 80
 speed = 80
+jump_height = 50
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 2
@@ -119,18 +124,19 @@ potential_skills = Array[ExtResource("2_574v3")]([ExtResource("4_xit38"), ExtRes
 number_of_pc = 2
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
-[sub_resource type="Resource" id="Resource_8yg1q"]
+[sub_resource type="Resource" id="Resource_obwef"]
 script = ExtResource("1_fqnh8")
 name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 350
 max_magic = 0
-strength = 60
-defence = 60
-accuracy = 80
-speed = 80
+strength = 100
+defence = 40
+accuracy = 40
+speed = 40
+jump_height = 70
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 3
@@ -146,12 +152,13 @@ name = "Crawler"
 char_class = "Captain"
 age = 10
 sprite = ExtResource("6_j4ma5")
-max_health = 300
+max_health = 350
 max_magic = 0
-strength = 60
-defence = 60
-accuracy = 80
-speed = 80
+strength = 100
+defence = 40
+accuracy = 40
+speed = 40
+jump_height = 70
 trigger_distance = 8
 node_UID = "uid://b6n303wyg5i5g"
 start_dir = 3
@@ -874,12 +881,12 @@ object_map_data = Dictionary[Vector2i, ExtResource("2_peabw")]({
 Vector2i(15, 25): SubResource("Resource_ijutv")
 })
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_fqnh8")]({
-Vector2i(12, 15): SubResource("Resource_obwef"),
+Vector2i(12, 15): SubResource("Resource_8yg1q"),
 Vector2i(12, 17): SubResource("Resource_c5a7s"),
 Vector2i(14, 13): SubResource("Resource_ub6j5"),
 Vector2i(15, 16): SubResource("Resource_xit38"),
-Vector2i(16, 13): SubResource("Resource_7elpe"),
-Vector2i(18, 15): SubResource("Resource_8yg1q"),
+Vector2i(16, 13): SubResource("Resource_j17rj"),
+Vector2i(18, 15): SubResource("Resource_obwef"),
 Vector2i(18, 17): SubResource("Resource_2o5b1")
 })
 magic_cost_adjustment = 1.5
@@ -888,3 +895,4 @@ text_cue = "map_004"
 next_map_path = "uid://cn0yh7eofq5xa"
 cutscene_cue = "the_sleeper"
 player_chars = Array[ExtResource("1_fqnh8")]([ExtResource("9_7elpe"), ExtResource("10_j17rj"), ExtResource("11_ub6j5"), ExtResource("12_c5a7s")])
+environment = ExtResource("7_ub6j5")

@@ -54,13 +54,19 @@ Zaar: I am…
 
 Aven: Lost. For all that I learned in my life, I know that there is a lot that I don't know. I cannot tell what will happen when I or someone else dies, but surely you must recognize that what he is doing is wrong.
 
-Zaar: I… agree. Let's end his crusade of madness and return home.
+Neiro: HA-HA-HA! You dare say THAT to ME. YOU! The one who, in his fear, turned this whole world backwards. Do your fellow chancellors know that at one point in time an average person of this world was capable of similar feats as an average mage? And that they were not stopping and were creating new things every single day? That they one day would surpass even someone like the great Archchancellor?
 
-Elliot: Good thinking. I am already fed up with this place.
+Neiro: One day they could have even overcome the limitations of our mortal coils. But poor Aven was afraid of them. And so, to achieve his vision of "peace", he did everything in his power to stifle, stop and ultimately reverse all their efforts. You say that I am killing people by the thousands, but the power that you got rid of could have saved millions!
 
-Alastor: I concur.
+Neiro: Even me being here is a consequence of your actions! If I still had hope, I would not be here.
 
-Neiro: WHY?! Why can't you understand?! Why must you stand in my way? No matter. If you wish to perish, I will gladly be the one to send you off.
+Aven: …
+
+Alastor: Perhaps, Archchancellor is in the wrong, but that does not excuse your wrongdoings!
+
+Elliot: Exactly! We will not allow this madness to continue!
+
+Neiro: So be it.
 do ObjectLink.cutscene.next_scene("res://map_data_res/mad_mage_map.tres")
 => END
 
@@ -70,7 +76,7 @@ do ObjectLink.cutscene.next_scene("uid://cofltnaea86y5")
 => END
 
 ~ mad_mage_loss
-Neiro: NO! Why? Why can't you see? Why are you all so stupid?
+Neiro: NO! You bunch of hypocrites! Why can't you see?
 
 Zaar: You are the only blind one here.
 do ObjectLink.cutscene_player.play("mad_mage_loss_kill")
@@ -84,12 +90,6 @@ Alastor: Should we do something about this?
 Aven: No. It will heal on its own.
 
 Elliot: Then let's leave. I am sick of this place.
-
-Zaar: Shall we race to the exit?
-
-Elliot: Hahaha! You are on!
-
-Aven: Too slow!
 do ObjectLink.cutscene_player.play("end_a")
 => END
 
