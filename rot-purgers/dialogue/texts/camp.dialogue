@@ -157,6 +157,9 @@ do GlobalData.mod_char("Zaar", null, "can_rearange_stats", true)
 ~ lesson_Alastor_2
 Alastor: And this is how you can change the shape of the surrounding terrain. Use this knowledge wisely.
 
+[i]Zaar gained [b]Modify terrain[/b] skill.[/i]
+do GlobalData.mod_char("Zaar", load("res://Skills/Skill_res/Modify_terrain.tres"))
+
 Zaar: I wanted to ask you one more thing.
 
 Alastor: Go ahead.
@@ -165,13 +168,13 @@ Zaar: Why did you agree to teach me?
 
 Alastor: You are young and foolish. But it would be a great loss to simply dismiss someone like you. Mages like you should be properly taught and cared for by their betters. Otherwise it can spell disaster.
 
-Zaar: I think I heard a sense of regret. What did one of your students follow the path of Mage of Pride?
+Zaar: I think I heard a sense of regret. What, did one of your students follow the path of Mage of Pride?
 
 Alastor: Hmm. Can you remind me that story?
 
 Zaar: Don't you know it yourself? This story is told to every young mage so that they would fear the council.
 
-Alastor: Humor me, please.
+Alastor: Stories change over decades, what to say about centuries? Humor me, please.
 
 Zaar: Fine. It goes like this. There was once a very powerful and foolish mage. His master was a chancellor and taught him magic from a young age. But it was the only thing that he did. He didn't teach him when he should and shouldn't use his power.
 
