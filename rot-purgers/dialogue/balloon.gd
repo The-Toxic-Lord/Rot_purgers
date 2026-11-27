@@ -239,9 +239,9 @@ var current_char_name : String = ""
 
 
 func load_picture():
-	if current_char_name == character_label.text:
+	if current_char_name == dialogue_line.character:
 		return
-	current_char_name = character_label.text
+	current_char_name = dialogue_line.character
 	if GlobalData.char_pictures.has(current_char_name):
 		char_picture.texture = GlobalData.char_pictures[current_char_name]
 		return

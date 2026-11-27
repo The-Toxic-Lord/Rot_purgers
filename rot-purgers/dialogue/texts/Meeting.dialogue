@@ -1,51 +1,51 @@
 ~ cutscene
-Elliot: We have arrived, Archchancellor, and I see that we have a lot to discuss.
+Elliot: We have arrived, Archchancellor, and I see that we have a lot to discuss. [ID:bunhk0h4hjmp1_41170c]
 do ObjectLink.cutscene_player.play("fade")
 => END
 
 ~ part_1
-Elliot: Am I right to assume that this is our new chancellor?
-Zaar: I am. Name is Zaar. I hope you can remember it.
-Alastor: Not only do you speak out of turn, but you show no respect to your betters! Why did chancellor Maverik resign and choose him as his heir?
-Aven: He didn't.
-Alastor: What?
-Aven: Maverik lost his title and his life in a duel with Zaar. It was quite an impressive display of magic.
-Alastor: But that's barbarity!
-Elliot: Hehe. It is an old tradition. Chancellors must not only be wise and crafty; they must also have the power to hold their positions. It would seem that this long era of peace has mellowed down even the council.
-Alastor: But…
-Aven: That's enough on this topic for now. Tell me what your investigation revealed.
+Elliot: Am I right to assume that this is our new chancellor? [ID:bunhk0h4hjmp1_151307]
+Zaar: I am. Name is Zaar. I hope you can remember it. [ID:bunhk0h4hjmp1_5ad4cc]
+Alastor: Not only do you speak out of turn, but you show no respect to your betters! Why did chancellor Maverik resign and choose him as his heir? [ID:bunhk0h4hjmp1_ca7430]
+Aven: He didn't. [ID:bunhk0h4hjmp1_1ed407]
+Alastor: What? [ID:bunhk0h4hjmp1_a09335]
+Aven: Maverik lost his title and his life in a duel with Zaar. It was quite an impressive display of magic. [ID:bunhk0h4hjmp1_9bc354]
+Alastor: But that's barbarity! [ID:bunhk0h4hjmp1_5f1047]
+Elliot: Hehe. It is an old tradition. Chancellors must not only be wise and crafty; they must also have the power to hold their positions. It would seem that this long era of peace has mellowed down even the council. [ID:bunhk0h4hjmp1_90d480]
+Alastor: But… [ID:bunhk0h4hjmp1_15d4d1]
+Aven: That's enough on this topic for now. Tell me what your investigation revealed. [ID:bunhk0h4hjmp1_2fa626]
 do ObjectLink.cutscene_player.play("fade_2")
 => END
 
 ~ part_2
-Aven: Thank you for the report. This warrants further and immediate investigation. Especially in the light of recent events.
-Elliot: What happened?
-Aven: The presence of rot was spotted in Arland.
-Alastor: Is this correct? How was it able to cross the ocean?
-Aven: High Chancellor Marcus reported it. Current theory is that it traveled along cracks between tectonic plates.
-Zaar: What cracks?
-Alastor: Very deep underground places. Unreachable to us.
-Elliot: So, did you already decide who will go? And when?
-Aven: The four of us. Now.
-Zaar: Huh? What's the rush?
-Aven: Unfortunately, the rot appeared too close to the domain of the Sleeper. High chancellor Marcus and chancellor Virgil will do everything in their power to stifle its spread, but we cannot waste time. Prepare at once. We leave in two hours.
-Zaar: Hahahaha. And I thought that mages were wise and knowledgeable. Yet here you are, believing in ancient myths and legends. First the creatures from ancient myth and now a regional superstition.
-Aven: Then you have nothing to worry about, young prince. If it's as you say, I am sure you will be able to dispatch these old tales with swiftness unmatched by other members of the council.
+Aven: Thank you for the report. This warrants further and immediate investigation. Especially in the light of recent events. [ID:bunhk0h4hjmp1_f52c57]
+Elliot: What happened? [ID:bunhk0h4hjmp1_b64077]
+Aven: The presence of rot was spotted in Arland. [ID:bunhk0h4hjmp1_438e81]
+Alastor: Is this correct? How was it able to cross the ocean? [ID:bunhk0h4hjmp1_b9597d]
+Aven: High Chancellor Marcus reported it. Current theory is that it traveled along cracks between tectonic plates. [ID:bunhk0h4hjmp1_409cc6]
+Zaar: What cracks? [ID:bunhk0h4hjmp1_144da6]
+Alastor: Very deep underground places. Unreachable to us. [ID:bunhk0h4hjmp1_853342]
+Elliot: So, did you already decide who will go? And when? [ID:bunhk0h4hjmp1_966177]
+Aven: The four of us. Now. [ID:bunhk0h4hjmp1_be11fa]
+Zaar: Huh? What's the rush? [ID:bunhk0h4hjmp1_054840]
+Aven: Unfortunately, the rot appeared too close to the domain of the Sleeper. High chancellor Marcus and chancellor Virgil will do everything in their power to stifle its spread, but we cannot waste time. Prepare at once. We leave in two hours. [ID:bunhk0h4hjmp1_0e94d9]
+Zaar: Hahahaha. And I thought that mages were wise and knowledgeable. Yet here you are, believing in ancient myths and legends. First the creatures from ancient myth and now a regional superstition. [ID:bunhk0h4hjmp1_e38c12]
+Aven: Then you have nothing to worry about, young prince. If it's as you say, I am sure you will be able to dispatch these old tales with swiftness unmatched by other members of the council. [ID:bunhk0h4hjmp1_c4cf41]
 do ObjectLink.cutscene.next_scene()
 => END
 
 ~ crevise
-Zaar: So this is the place? Just a hole?
-Alastor: Surely you can feel that magic feels different in this place.
+Zaar: So this is the place? Just a hole? [ID:bunhk0h4hjmp1_914337]
+Alastor: Surely you can feel that magic feels different in this place. [ID:bunhk0h4hjmp1_5d4dfe]
 do ObjectLink.cutscene_player.play("turn_zaar_1")
-Zaar: I can. At least that part of your report was accurate.
-Alastor: You don't trust your fellow chancellors?
-Zaar: I only trust what I have experienced. And I especially distrust words of other mages.
-Alastor: Then why did you decide to become a chancellor?
-Zaar: That is none of your concern. Not like I expect you to trust me either.
-Aven: Every member of this team will trust each other with their lives. That is an order.
-Elliot: I second that. We don't have the luxury of bickering amongst us over insignificant issues.
-Alastor: As you wish.
-Zaar: Hmg.
+Zaar: I can. At least that part of your report was accurate. [ID:bunhk0h4hjmp1_b37ba0]
+Alastor: You don't trust your fellow chancellors? [ID:bunhk0h4hjmp1_8946ca]
+Zaar: I only trust what I have experienced. And I especially distrust words of other mages. [ID:bunhk0h4hjmp1_9c0519]
+Alastor: Then why did you decide to become a chancellor? [ID:bunhk0h4hjmp1_fdf917]
+Zaar: That is none of your concern. Not like I expect you to trust me either. [ID:bunhk0h4hjmp1_6fcfea]
+Aven: Every member of this team will trust each other with their lives. That is an order. [ID:bunhk0h4hjmp1_3961d3]
+Elliot: I second that. We don't have the luxury of bickering amongst us over insignificant issues. [ID:bunhk0h4hjmp1_4b3174]
+Alastor: As you wish. [ID:bunhk0h4hjmp1_710fab]
+Zaar: Hmg. [ID:bunhk0h4hjmp1_1e252d]
 do ObjectLink.cutscene.next_scene()
 => END

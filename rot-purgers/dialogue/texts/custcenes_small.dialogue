@@ -3,76 +3,76 @@ do ObjectLink.cutscene.next_scene()
 => END!
 
 ~ first_cutscene
-Alastor : Oh! Good afternoon, High Chancellor. Were you perhaps waiting for me?
-Elliot : Quite so. It would seem that our investigations have led us to the same place.
-Alastor : Have you already been down there?
-Elliot : No. I sensed your presence approaching and decided to wait.
-Alastor : Thank you! It is always a pleasure to see a master at work!
-Elliot : Hmm. As time goes by, your attitude still doesn't change. Follow me.
+Alastor : Oh! Good afternoon, High Chancellor. Were you perhaps waiting for me? [ID:dsbe0eog177ex_a24e3b]
+Elliot : Quite so. It would seem that our investigations have led us to the same place. [ID:dsbe0eog177ex_afe49c]
+Alastor : Have you already been down there? [ID:dsbe0eog177ex_17444f]
+Elliot : No. I sensed your presence approaching and decided to wait. [ID:dsbe0eog177ex_02257c]
+Alastor : Thank you! It is always a pleasure to see a master at work! [ID:dsbe0eog177ex_b0cc71]
+Elliot : Hmm. As time goes by, your attitude still doesn't change. Follow me. [ID:dsbe0eog177ex_5eaf51]
 => next
 
 ~ second_cutscene
-Alastor : Ambient magic seems more powerful here. 
-Elliot : Too powerful.
-Alastor : I fail to see the harm.
-Elliot : The deeper we descend, the more uncontrollable spells become. At best they collapse. At worst, they amplify. I was with a team here long before. We had to retreat after one fool smashed his head on the ceiling, trying to fly.
-Alastor : I begin to see how this place can be the source of the Rot.
-Elliot : We will find our answer deeper.
+Alastor : Ambient magic seems more powerful here. [ID:dsbe0eog177ex_43ad4e] 
+Elliot : Too powerful. [ID:dsbe0eog177ex_564eba]
+Alastor : I fail to see the harm. [ID:dsbe0eog177ex_f02937]
+Elliot : The deeper we descend, the more uncontrollable spells become. At best they collapse. At worst, they amplify. I was with a team here long before. We had to retreat after one fool smashed his head on the ceiling, trying to fly. [ID:dsbe0eog177ex_e1dd03]
+Alastor : I begin to see how this place can be the source of the Rot. [ID:dsbe0eog177ex_540dda]
+Elliot : We will find our answer deeper. [ID:dsbe0eog177ex_af30ec]
 => next
 
 ~ repultion
-Aven: Very interesting.
+Aven: Very interesting. [ID:dsbe0eog177ex_e75702]
 
-Alastor: I didn't expect that you would be affected too.
+Alastor: I didn't expect that you would be affected too. [ID:dsbe0eog177ex_7b07e6]
 
-Aven: It was no magic that affected us, but our instincts as living beings.
+Aven: It was no magic that affected us, but our instincts as living beings. [ID:dsbe0eog177ex_06dd5b]
 
-Elliot: Why weren't we affected this time?
+Elliot: Why weren't we affected this time? [ID:dsbe0eog177ex_6635a3]
 
-Aven: Probably because of your previous encounter. It has built up your tolerance.
+Aven: Probably because of your previous encounter. It has built up your tolerance. [ID:dsbe0eog177ex_8bdfb1]
 
-Zaar: These things do not belong in our world. We must get rid of them!
+Zaar: These things do not belong in our world. We must get rid of them! [ID:dsbe0eog177ex_9a46c4]
 
-Aven: I concur. We will stop this.
+Aven: I concur. We will stop this. [ID:dsbe0eog177ex_04f2d8]
 do ObjectLink.cutscene.next_scene("uid://cn0yh7eofq5xa", "start_lesson")
 => END
 
 ~ return
-Alastor : So … What now?
-Elliot : We should go back and inform Archchancellor. The two of us are not enough to deal with whatever is going on here.
-Alastor : Right. With his help we surely will get to the bottom of this!
+Alastor : So … What now? [ID:dsbe0eog177ex_f2665d]
+Elliot : We should go back and inform Archchancellor. The two of us are not enough to deal with whatever is going on here. [ID:dsbe0eog177ex_6a2cff]
+Alastor : Right. With his help we surely will get to the bottom of this! [ID:dsbe0eog177ex_68ef8d]
 => next
 
 ~ evelyn_wakes_up
-We must not disturb the Sleepers rest!
+We must not disturb the Sleepers rest! [ID:dsbe0eog177ex_e03b09]
 
-The Rot with wake him up anyway.
+The Rot with wake him up anyway. [ID:dsbe0eog177ex_d83b0f]
 
-You don't know that! We will get cursed, I tell you!
+You don't know that! We will get cursed, I tell you! [ID:dsbe0eog177ex_e964b4]
 
-We will be dead if we do nothing!
+We will be dead if we do nothing! [ID:dsbe0eog177ex_f4f0df]
 
 do ObjectLink.cutscene_player.play("Rise")
 $> wait(16)
 
-Evelyn: You are so noisy, you just might wake up the dead.
+Evelyn: You are so noisy, you just might wake up the dead. [ID:dsbe0eog177ex_43e0e2]
 
-This is the Sleeper?
+This is the Sleeper? [ID:dsbe0eog177ex_36ed7f]
 
-Evelyn: Watch your tongue unless you want to lose it.
+Evelyn: Watch your tongue unless you want to lose it. [ID:dsbe0eog177ex_449eb8]
 
-Evelyn: It will take me a few hours to take care of this minor business. And when I get back, I expect to see a table breaking under the weight of food stacked on it. I suggest you get to it.
+Evelyn: It will take me a few hours to take care of this minor business. And when I get back, I expect to see a table breaking under the weight of food stacked on it. I suggest you get to it. [ID:dsbe0eog177ex_c8b797]
 
 do ObjectLink.cutscene_player.play("Lean")
 $> wait(10)
 
-Evelyn: Sigh. Maybe I should just abandon this world after all.
+Evelyn: Sigh. Maybe I should just abandon this world after all. [ID:dsbe0eog177ex_cc659a]
 
-Evelyn: No. That would mean that our work and sacrifice were for nothing. I cannot allow that.
+Evelyn: No. That would mean that our work and sacrifice were for nothing. I cannot allow that. [ID:dsbe0eog177ex_87beb3]
 
-Evelyn: All I wanted was some sleep, but once again, I have to play some tiresome role.
+Evelyn: All I wanted was some sleep, but once again, I have to play some tiresome role. [ID:dsbe0eog177ex_0bfe17]
 => next
 
 ~ evelyn_fissure
-Evelyn: So this is the place. Well, no time to waste. Down we go.
+Evelyn: So this is the place. Well, no time to waste. Down we go. [ID:dsbe0eog177ex_258cb5]
 => next

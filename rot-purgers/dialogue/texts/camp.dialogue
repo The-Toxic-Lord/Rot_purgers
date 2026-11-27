@@ -1,8 +1,8 @@
 ~ choose
-Who should Zaar take lesson from?
-- Elliot [if !GlobalData.has_dialogue(["lesson_Elliot_1", "lesson_Elliot_2"]) /] => Elliot_choose
-- Alastor [if !GlobalData.has_dialogue(["lesson_Alastor_1", "lesson_Alastor_2"]) /] => Alastor_choose
-- Aven [if GlobalData.has_dialogue(["lesson_Alastor_1", "lesson_Alastor_2", "lesson_Elliot_1", "lesson_Elliot_2"]) /] => Aven_choose
+Who should Zaar take lesson from? [ID:34aejkmspc04_f56799]
+- Elliot [if !GlobalData.has_dialogue(["lesson_Elliot_1", "lesson_Elliot_2"]) /] [ID:34aejkmspc04_21b6df] => Elliot_choose
+- Alastor [if !GlobalData.has_dialogue(["lesson_Alastor_1", "lesson_Alastor_2"]) /] [ID:34aejkmspc04_189971] => Alastor_choose
+- Aven [if GlobalData.has_dialogue(["lesson_Alastor_1", "lesson_Alastor_2", "lesson_Elliot_1", "lesson_Elliot_2"]) /] [ID:34aejkmspc04_2b26c4] => Aven_choose
 => END
 
 ~ camp_choose
@@ -48,290 +48,290 @@ match GlobalData.read_dialogues.size()
 => END!
 
 ~ camp_1
-Elliot: I must say, that was some impressive skill you have shown there.
+Elliot: I must say, that was some impressive skill you have shown there. [ID:34aejkmspc04_a036c3]
 
-Zaar: You mean it?
+Zaar: You mean it? [ID:34aejkmspc04_8d7bfa]
 
-Elliot: Of course! You still have room for growth, of course. But in due time you will be a better fighter than me. Mark my words!
+Elliot: Of course! You still have room for growth, of course. But in due time you will be a better fighter than me. Mark my words! [ID:34aejkmspc04_7921d2]
 
-Zaar: I… Heh. Thank you. I will not disappoint. But aren't you afraid?
+Zaar: I… Heh. Thank you. I will not disappoint. But aren't you afraid? [ID:34aejkmspc04_578f01]
 
-Elliot: Of what?
+Elliot: Of what? [ID:34aejkmspc04_8f578a]
 
-Zaar: That I will take your seat from you?
+Zaar: That I will take your seat from you? [ID:34aejkmspc04_2b6810]
 
-Elliot: Hahaha! Be my guest! I am long overdue for a retirement. So if you will be able to prove yourself worthy, I will gladly resign.
+Elliot: Hahaha! Be my guest! I am long overdue for a retirement. So if you will be able to prove yourself worthy, I will gladly resign. [ID:34aejkmspc04_f21d20]
 
-Alastor: He may be a good fighter, High Chancellor, but as a mage he still has a long way to go.
+Alastor: He may be a good fighter, High Chancellor, but as a mage he still has a long way to go. [ID:34aejkmspc04_66c61b]
 
-Elliot: Then why don't you give him a few lessons?
+Elliot: Then why don't you give him a few lessons? [ID:34aejkmspc04_116ffe]
 
-Zaar: As if there is something he can teach me. I would rather you or the Archchancellor share your knowledge.
+Zaar: As if there is something he can teach me. I would rather you or the Archchancellor share your knowledge. [ID:34aejkmspc04_ba3bcb]
 
-Elliot: Now, now, there is no need for skepticism. Alastor is a first-class mage. Better than me, probably. If I left, he would be the one to take my place, no doubt.
+Elliot: Now, now, there is no need for skepticism. Alastor is a first-class mage. Better than me, probably. If I left, he would be the one to take my place, no doubt. [ID:34aejkmspc04_b19db2]
 
-Alastor: I am unworthy of such praise.
+Alastor: I am unworthy of such praise. [ID:34aejkmspc04_954064]
 
-Elliot: This attitude is the only thing that concerns me. As for me, I am always ready to give you a lesson if you ask! What do you think, Archchancellor?
+Elliot: This attitude is the only thing that concerns me. As for me, I am always ready to give you a lesson if you ask! What do you think, Archchancellor? [ID:34aejkmspc04_cc1f6d]
 
-Aven: I will let you two handle it for now. I have to organize my mind first.
+Aven: I will let you two handle it for now. I have to organize my mind first. [ID:34aejkmspc04_e95570]
 $> GlobalData.read_dialogues.append("camp_1")
 => choose
 
 ~ lesson_Elliot_1
-Elliot: Let's start with a brief overview. Our fighting styles are different, and so is our magic. While I prefer single, but devastating strikes, you seem to prefer quick and accurate blows. As I understand, the tactic that you used in a fight with Maverik is not possible here.
+Elliot: Let's start with a brief overview. Our fighting styles are different, and so is our magic. While I prefer single, but devastating strikes, you seem to prefer quick and accurate blows. As I understand, the tactic that you used in a fight with Maverik is not possible here. [ID:34aejkmspc04_480ccb]
 
-Zaar: How did you …? Yes. This place makes hopping unreliable. I can't tell exactly where I will end up.
+Zaar: How did you …? Yes. This place makes hopping unreliable. I can't tell exactly where I will end up. [ID:34aejkmspc04_5235c0]
 
-Elliot: Well, if distance is the problem, I can teach you my technique.
+Elliot: Well, if distance is the problem, I can teach you my technique. [ID:34aejkmspc04_db5159]
 
-Zaar: The one where you launch a wave of light?
+Zaar: The one where you launch a wave of light? [ID:34aejkmspc04_89f932]
 
-Elliot: It's actually a space distortion. I warp reality with my sword and send it. It doesn't have a cutting edge exactly, more crushing than slicing, but it's my take on this spell. The original was more suited for someone like you. The principle is the same.
+Elliot: It's actually a space distortion. I warp reality with my sword and send it. It doesn't have a cutting edge exactly, more crushing than slicing, but it's my take on this spell. The original was more suited for someone like you. The principle is the same. [ID:34aejkmspc04_3a70e4]
 
-Zaar: I take it that I shouldn't use the whole sword, but only the edge.
+Zaar: I take it that I shouldn't use the whole sword, but only the edge. [ID:34aejkmspc04_742842]
 
-Elliot: Exactly!
+Elliot: Exactly! [ID:34aejkmspc04_f5d5cf]
 
-Zaar: You are quite bad at explaining. Why are you being so vague?
+Zaar: You are quite bad at explaining. Why are you being so vague? [ID:34aejkmspc04_ae3ea1]
 
-Elliot: Well… I trusted you to figure out minor details by yourself. This much is expected from a chancellor.
+Elliot: Well… I trusted you to figure out minor details by yourself. This much is expected from a chancellor. [ID:34aejkmspc04_14b121]
 
-Zaar: I feel like you are omitting something, but I will not pry further for now.
-[i]Zaar gained [b]Wave slice[/b] skill.[/i]
+Zaar: I feel like you are omitting something, but I will not pry further for now. [ID:34aejkmspc04_936487]
+[i]Zaar gained [b]Wave slice[/b] skill.[/i] [ID:34aejkmspc04_1f91c8]
 $> GlobalData.read_dialogues.append("lesson_Elliot_1")
 do GlobalData.mod_char("Zaar", load("uid://dtccikym1vuc"))
 => load_next_scene
 
 ~ lesson_Elliot_2
-Elliot: There are a lot more enemies that I have anticipated. There might come a moment when I will not be able to cover for everyone. That's why I'm asking you to share this duty with me.
+Elliot: There are a lot more enemies that I have anticipated. There might come a moment when I will not be able to cover for everyone. That's why I'm asking you to share this duty with me. [ID:34aejkmspc04_11c5c0]
 
 if !GlobalData.read_dialogues.has("lesson_Alastor_2")
-	Zaar: Can't they take care of it themselves?
+	Zaar: Can't they take care of it themselves? [ID:34aejkmspc04_272433]
 
-	Elliot: It's hard to establish a solid protective barrier in this place. Physical objects do a better job. Our swords are perfect tools for this. You will have to keep a closer distance, though.
+	Elliot: It's hard to establish a solid protective barrier in this place. Physical objects do a better job. Our swords are perfect tools for this. You will have to keep a closer distance, though. [ID:34aejkmspc04_244dea]
 
-	Zaar: And you think they will trust me to protect them?
+	Zaar: And you think they will trust me to protect them? [ID:34aejkmspc04_9b233b]
 
-	Elliot: We all do. The only one who is in doubt is you.
+	Elliot: We all do. The only one who is in doubt is you. [ID:34aejkmspc04_4bc4f4]
 
-	Zaar: … . Alright. I will do my best.
+	Zaar: … . Alright. I will do my best. [ID:34aejkmspc04_9a0b6b]
 else:
-	Zaar: I am sure that both of them are quite capable of taking care of themselves.
+	Zaar: I am sure that both of them are quite capable of taking care of themselves. [ID:34aejkmspc04_6ccc6d]
 
-	Elliot: Oh? I sense a distinct lack of distrust in your words. What came over you?
+	Elliot: Oh? I sense a distinct lack of distrust in your words. What came over you? [ID:34aejkmspc04_8adca0]
 
-	Zaar: It's only fair to trust with trust.
+	Zaar: It's only fair to trust with trust. [ID:34aejkmspc04_e8c42d]
 
-	Elliot: Heh. What of my request then?
+	Elliot: Heh. What of my request then? [ID:34aejkmspc04_1aef6d]
 
-	Zaar: If such a need arises, you can rely on me.
+	Zaar: If such a need arises, you can rely on me. [ID:34aejkmspc04_6d906c]
 $> GlobalData.read_dialogues.append("lesson_Elliot_2")
 do GlobalData.mod_char("Zaar", load("uid://dkwukbqlnba8d"))
-[i]Zaar gained [b]Protection skill.[/b][/i]
+[i]Zaar gained [b]Protection skill.[/b][/i] [ID:34aejkmspc04_8619db]
 => load_next_scene
 
 ~ lesson_Alastor_1
-Alastor: I have noticed that you maintain the same level of physical abilities throughout our encounters.
+Alastor: I have noticed that you maintain the same level of physical abilities throughout our encounters. [ID:34aejkmspc04_fe0a4e]
 
-Zaar: I … do. I am actually confused about how you can have enough dexterity to dodge attacks, yet you still somehow managed to stumble and fall on a flat floor.
+Zaar: I … do. I am actually confused about how you can have enough dexterity to dodge attacks, yet you still somehow managed to stumble and fall on a flat floor. [ID:34aejkmspc04_46d5f8]
 
-Alastor: Hmm. I see. It is an easy spell, but an obscure and convoluted one.
+Alastor: Hmm. I see. It is an easy spell, but an obscure and convoluted one. [ID:34aejkmspc04_f6292f]
 
-Zaar: I am listening.
+Zaar: I am listening. [ID:34aejkmspc04_0dfd03]
 
-Alastor: Imagine your current state as normal. And you require more strength. You could boost yourself with magic. Or you could draw energy from one aspect and focus it on another.
+Alastor: Imagine your current state as normal. And you require more strength. You could boost yourself with magic. Or you could draw energy from one aspect and focus it on another. [ID:34aejkmspc04_95defb]
 
-Zaar: What?
+Zaar: What? [ID:34aejkmspc04_c36d91]
 
-Alastor: For example, you need more strength. Perhaps you want to use the High Chancellor's sword. But it can't come from nothing. So you can imagine that you traded speed for it. You already do so unconsciously, right? But try to do so while actively focusing on it, imagining the transfer of energy.
+Alastor: For example, you need more strength. Perhaps you want to use the High Chancellor's sword. But it can't come from nothing. So you can imagine that you traded speed for it. You already do so unconsciously, right? But try to do so while actively focusing on it, imagining the transfer of energy. [ID:34aejkmspc04_bd2eed]
 
-Zaar: Hmm. I think I understand what you are talking about. It's a strange sensation.
+Zaar: Hmm. I think I understand what you are talking about. It's a strange sensation. [ID:34aejkmspc04_951599]
 
-Alastor: Good. Remember it. And practice until it becomes effortless. You may need this power down the road.
-[i]Zaar can not rearrange stats.[/i]
+Alastor: Good. Remember it. And practice until it becomes effortless. You may need this power down the road. [ID:34aejkmspc04_e6e106]
+[i]Zaar can not rearrange stats.[/i] [ID:34aejkmspc04_c5eeeb]
 $> GlobalData.read_dialogues.append("lesson_Alastor_1")
 do GlobalData.mod_char("Zaar", null, "can_rearange_stats", true)
 => load_next_scene
 
 ~ lesson_Alastor_2
-Alastor: And this is how you can change the shape of the surrounding terrain. Use this knowledge wisely.
+Alastor: And this is how you can change the shape of the surrounding terrain. Use this knowledge wisely. [ID:34aejkmspc04_93595f]
 
-[i]Zaar gained [b]Modify terrain[/b] skill.[/i]
+[i]Zaar gained [b]Modify terrain[/b] skill.[/i] [ID:34aejkmspc04_a53fa5]
 do GlobalData.mod_char("Zaar", load("res://Skills/Skill_res/Modify_terrain.tres"))
 
-Zaar: I wanted to ask you one more thing.
+Zaar: I wanted to ask you one more thing. [ID:34aejkmspc04_8c0c63]
 
-Alastor: Go ahead.
+Alastor: Go ahead. [ID:34aejkmspc04_110870]
 
-Zaar: Why did you agree to teach me?
+Zaar: Why did you agree to teach me? [ID:34aejkmspc04_ac7b29]
 
-Alastor: You are young and foolish. But it would be a great loss to simply dismiss someone like you. Mages like you should be properly taught and cared for by their betters. Otherwise it can spell disaster.
+Alastor: You are young and foolish. But it would be a great loss to simply dismiss someone like you. Mages like you should be properly taught and cared for by their betters. Otherwise it can spell disaster. [ID:34aejkmspc04_e56f9d]
 
-Zaar: I think I heard a sense of regret. What, did one of your students follow the path of Mage of Pride?
+Zaar: I think I heard a sense of regret. What, did one of your students follow the path of Mage of Pride? [ID:34aejkmspc04_704b94]
 
-Alastor: Hmm. Can you remind me that story?
+Alastor: Hmm. Can you remind me that story? [ID:34aejkmspc04_56228b]
 
-Zaar: Don't you know it yourself? This story is told to every young mage so that they would fear the council.
+Zaar: Don't you know it yourself? This story is told to every young mage so that they would fear the council. [ID:34aejkmspc04_326c78]
 
-Alastor: Stories change over decades, what to say about centuries? Humor me, please.
+Alastor: Stories change over decades, what to say about centuries? Humor me, please. [ID:34aejkmspc04_a56f43]
 
-Zaar: Fine. It goes like this. There was once a very powerful and foolish mage. His master was a chancellor and taught him magic from a young age. But it was the only thing that he did. He didn't teach him when he should and shouldn't use his power.
+Zaar: Fine. It goes like this. There was once a very powerful and foolish mage. His master was a chancellor and taught him magic from a young age. But it was the only thing that he did. He didn't teach him when he should and shouldn't use his power. [ID:34aejkmspc04_533b27]
 
-Zaar: And when there was nothing left for a young mage to learn, he challenged his master for his place. The battle was quick and brutal. Young mage easily overpowered his master and delivered him to the afterlife. He was baffled by his master's weakness and proclaimed that if this is what all a chancellor is amounts to, then he has no interest in joining the council.
+Zaar: And when there was nothing left for a young mage to learn, he challenged his master for his place. The battle was quick and brutal. Young mage easily overpowered his master and delivered him to the afterlife. He was baffled by his master's weakness and proclaimed that if this is what all a chancellor is amounts to, then he has no interest in joining the council. [ID:34aejkmspc04_b3da57]
 
-Zaar: The foolish mage decided instead to make his own kingdom. He reasoned that if he were more powerful than the council, then his way of doing things was the right way. He swiftly conquered large swaths of land as nobody could stop or even slow him down. He ever fought and killed another chancellor that tried to stop him.
+Zaar: The foolish mage decided instead to make his own kingdom. He reasoned that if he were more powerful than the council, then his way of doing things was the right way. He swiftly conquered large swaths of land as nobody could stop or even slow him down. He ever fought and killed another chancellor that tried to stop him. [ID:34aejkmspc04_18f8d8]
 
-Zaar: But it all ended when a single old man stood in his path. The Archchancellor. The young mage pridefully declared that the age of council has come to an end and that he will rule this world as his own. The old man simply smiled back. And young mages head has fallen to his feet.
+Zaar: But it all ended when a single old man stood in his path. The Archchancellor. The young mage pridefully declared that the age of council has come to an end and that he will rule this world as his own. The old man simply smiled back. And young mages head has fallen to his feet. [ID:34aejkmspc04_9d04f5]
 
-Alastor: How overly dramatic. I see that the story has changed over the years. And not for the better.
+Alastor: How overly dramatic. I see that the story has changed over the years. And not for the better. [ID:34aejkmspc04_d3032a]
 
-Zaar: Oh? What changed? Do tell!
+Zaar: Oh? What changed? Do tell! [ID:34aejkmspc04_6c1e0f]
 
-Alastor: In the first revision young mages master was described as too kind, which ultimately spoiled his student. And that is also why he didn't put up much of a fight in their duel.
+Alastor: In the first revision young mages master was described as too kind, which ultimately spoiled his student. And that is also why he didn't put up much of a fight in their duel. [ID:34aejkmspc04_619ef6]
 
-Zaar: Huh.
+Zaar: Huh. [ID:34aejkmspc04_35a817]
 
-Alastor: Also, the portrayal of the Archcancellor became much more grim. He actually deflected or countered all spells that young mage tried to use. And then he killed him as far as the story is concerned.
+Alastor: Also, the portrayal of the Archcancellor became much more grim. He actually deflected or countered all spells that young mage tried to use. And then he killed him as far as the story is concerned. [ID:34aejkmspc04_7275fa]
 
-Zaar: Hmm. It does change the message a bit. Perhaps I should be a bit more wary of him. Although it's hard for me to picture him simply killing the mage.
+Zaar: Hmm. It does change the message a bit. Perhaps I should be a bit more wary of him. Although it's hard for me to picture him simply killing the mage. [ID:34aejkmspc04_b2c3d4]
 
-Alastor: You have a keen eye. True, it's hard to imagine that scenario once you are acquainted with Archchancellor. In reality he severed my limbs, not my head.
+Alastor: You have a keen eye. True, it's hard to imagine that scenario once you are acquainted with Archchancellor. In reality he severed my limbs, not my head. [ID:34aejkmspc04_12f483]
 
-Zaar: … Your? You … are the Mage of Pride?
+Zaar: … Your? You … are the Mage of Pride? [ID:34aejkmspc04_fc7a39]
 
-Alastor: Was. Somewhat around five hundred years ago.
+Alastor: Was. Somewhat around five hundred years ago. [ID:34aejkmspc04_c9ca44]
 
-Zaar: Why … were you spared?
+Zaar: Why … were you spared? [ID:34aejkmspc04_a140d0]
 
-Alastor: As I said earlier. It would be a great loss to simply dismiss someone like that. If properly taught, this power can bring much good to the world.
+Alastor: As I said earlier. It would be a great loss to simply dismiss someone like that. If properly taught, this power can bring much good to the world. [ID:34aejkmspc04_c032da]
 
-Zaar: So that's why you act like that.
+Zaar: So that's why you act like that. [ID:34aejkmspc04_ef0e2d]
 
-Alastor: Losing all limbs greatly humbles one. I hope that you will be wiser than me and won't need to learn such a lesson.
+Alastor: Losing all limbs greatly humbles one. I hope that you will be wiser than me and won't need to learn such a lesson. [ID:34aejkmspc04_b6ecb9]
 
-Zaar: I … Yeah.
+Zaar: I … Yeah. [ID:34aejkmspc04_22ac67]
 $> GlobalData.read_dialogues.append("lesson_Alastor_2")
 => load_next_scene
 
 ~ lesson_Aven_1
-Aven: I see that I was right to take you on this journey. It is fair to say that now you are truly a member of the council.
+Aven: I see that I was right to take you on this journey. It is fair to say that now you are truly a member of the council. [ID:34aejkmspc04_93bf25]
 
-Zaar: It was hard to remain distant under such circumstances.
+Zaar: It was hard to remain distant under such circumstances. [ID:34aejkmspc04_6bf8ea]
 
-Aven: So, is there something that you want to know? I did promise that I would teach you.
+Aven: So, is there something that you want to know? I did promise that I would teach you. [ID:34aejkmspc04_7ca899]
 
-Zaar: I was curious about the way you use magic. There are a lot of different ways to cast, what is essentially the same spell. For example, Alastor uses his staff as a focus. Elliot casts spells with specific sets of movements. I myself use a mix of different techniques from different schools. But you, I don't understand how you do it.
+Zaar: I was curious about the way you use magic. There are a lot of different ways to cast, what is essentially the same spell. For example, Alastor uses his staff as a focus. Elliot casts spells with specific sets of movements. I myself use a mix of different techniques from different schools. But you, I don't understand how you do it. [ID:34aejkmspc04_a6d2d1]
 
-Aven: You indeed have keen eyes. You remind me, in a good way, of a grand mage of old. He once said that perhaps every mage has his own unique way of using magic. Even if a diligent student will heed every lesson that his master teaches him, his magic will still be slightly different.
+Aven: You indeed have keen eyes. You remind me, in a good way, of a grand mage of old. He once said that perhaps every mage has his own unique way of using magic. Even if a diligent student will heed every lesson that his master teaches him, his magic will still be slightly different. [ID:34aejkmspc04_09c0fd]
 
-Aven: He was the first one to discover the fundamental principles of magic, at least in this world. I was the third. And you just might be the fourth. At least of those to survive and be able to use magic.
+Aven: He was the first one to discover the fundamental principles of magic, at least in this world. I was the third. And you just might be the fourth. At least of those to survive and be able to use magic. [ID:34aejkmspc04_56cb14]
 
-Zaar: You are not going to tell me?
+Zaar: You are not going to tell me? [ID:34aejkmspc04_6dd634]
 
-Aven: No. It's extremely dangerous knowledge. Most people who discovered it were never able to use magic again. And only those who came up with the idea themselves were able to maintain their power.
+Aven: No. It's extremely dangerous knowledge. Most people who discovered it were never able to use magic again. And only those who came up with the idea themselves were able to maintain their power. [ID:34aejkmspc04_b8fd9c]
 
-Zaar: Didn't you doom me by telling me this?
+Zaar: Didn't you doom me by telling me this? [ID:34aejkmspc04_c3e4a8]
 
-Aven: No. A slight push in the right direction does no harm.
+Aven: No. A slight push in the right direction does no harm. [ID:34aejkmspc04_7d5d64]
 
-Zaar: By the way, you never mentioned neither the name of that grand mage nor who was the second one.
+Zaar: By the way, you never mentioned neither the name of that grand mage nor who was the second one. [ID:34aejkmspc04_3a9ade]
 
-Aven: I cannot tell you the name of the first one, but you already know the second. We have been fighting her servants since we entered this place.
-[i]Zaar's magic strength rises.[/i]
+Aven: I cannot tell you the name of the first one, but you already know the second. We have been fighting her servants since we entered this place. [ID:34aejkmspc04_12d1c8]
+[i]Zaar's magic strength rises.[/i] [ID:34aejkmspc04_f57139]
 $> GlobalData.read_dialogues.append("lesson_Aven_1")
 do GlobalData.mod_char("Zaar", null, "magic_strength", 55)
 => load_next_scene
 
 ~ lesson_Aven_2
-Zaar: I decided to continue my investigation into the matters of magic and made another observation.
+Zaar: I decided to continue my investigation into the matters of magic and made another observation. [ID:34aejkmspc04_cdec1e]
 
-Aven: I am listening.
+Aven: I am listening. [ID:34aejkmspc04_7db31d]
 
-Zaar: Not only is your way of casting spells different, but so is your equipment. Which is to say the lack of one.
+Zaar: Not only is your way of casting spells different, but so is your equipment. Which is to say the lack of one. [ID:34aejkmspc04_754b5c]
 
-Zaar: Elliot's sword is made out of alloys that are unfamiliar to me, and Alastor's staff is capped with a gem that he apparently extracted from a volcano. While you seem to be carrying some random stick.
+Zaar: Elliot's sword is made out of alloys that are unfamiliar to me, and Alastor's staff is capped with a gem that he apparently extracted from a volcano. While you seem to be carrying some random stick. [ID:34aejkmspc04_4c3f8d]
 
-Aven: I actually found a dead apple tree around three years ago and made it out of one of its branches.
+Aven: I actually found a dead apple tree around three years ago and made it out of one of its branches. [ID:34aejkmspc04_eb9eed]
 
-Zaar: But it doesn't hold any special magic properties.
+Zaar: But it doesn't hold any special magic properties. [ID:34aejkmspc04_48be53]
 
-Aven: Not in my eyes, at least.
+Aven: Not in my eyes, at least. [ID:34aejkmspc04_e591fb]
 
-Zaar: A decoy then, huh. Interesting.
+Zaar: A decoy then, huh. Interesting. [ID:34aejkmspc04_87029f]
 
-Aven: And what about your gear?
+Aven: And what about your gear? [ID:34aejkmspc04_9c62bd]
 
-Zaar: What about it? A tailored cape and an old sword. Found it in a warehouse when I was doing oddjobs. It was stuffed in a box with metal junk, which was my payment. I was extremely surprised to find it there in a perfect condition. No rust, and I never had to sharpen it. And now that I've said it out loud, it does seem strange. Do you know something?
+Zaar: What about it? A tailored cape and an old sword. Found it in a warehouse when I was doing oddjobs. It was stuffed in a box with metal junk, which was my payment. I was extremely surprised to find it there in a perfect condition. No rust, and I never had to sharpen it. And now that I've said it out loud, it does seem strange. Do you know something? [ID:34aejkmspc04_956481]
 
-Aven: It's an ancient artifact, made to never break, never dull, never rust. If you look under the grip, you might find a name engraved on it.
+Aven: It's an ancient artifact, made to never break, never dull, never rust. If you look under the grip, you might find a name engraved on it. [ID:34aejkmspc04_966932]
 
-Zaar: Let's see. It says … Evelyn.
+Zaar: Let's see. It says … Evelyn. [ID:34aejkmspc04_a53524]
 
-Aven: Oh. Not quite what I expected.
+Aven: Oh. Not quite what I expected. [ID:34aejkmspc04_ebe455]
 
-Zaar: So, is it the name of the sword? The one who forged it? Or the one it was made for?
+Zaar: So, is it the name of the sword? The one who forged it? Or the one it was made for? [ID:34aejkmspc04_bde0a4]
 
-Aven: I believe the latter.
+Aven: I believe the latter. [ID:34aejkmspc04_8be7dc]
 
-Zaar: So who is this Evelyn?
+Zaar: So who is this Evelyn? [ID:34aejkmspc04_bd22ed]
 
-Aven: I met her two millennia ago. And it's the memory that I would rather not remember. Use the sword wisely. But we have drifted far enough from our initial topic. I can confirm that your observation will lead you down the path that you pursue. I only ask you to hold off your curiosity until we leave this place.
+Aven: I met her two millennia ago. And it's the memory that I would rather not remember. Use the sword wisely. But we have drifted far enough from our initial topic. I can confirm that your observation will lead you down the path that you pursue. I only ask you to hold off your curiosity until we leave this place. [ID:34aejkmspc04_79ad8f]
 
-Zaar: Why so?
+Zaar: Why so? [ID:34aejkmspc04_fa67f9]
 
-Aven: We will need everyone's strength in battles to come. You losing your power would be devastating.
+Aven: We will need everyone's strength in battles to come. You losing your power would be devastating. [ID:34aejkmspc04_34e9c5]
 $> GlobalData.read_dialogues.append("lesson_Aven_2")
 => load_next_scene
 
 ~ the_sleeper
-Zaar: Argh! Why are we even here?! Can't we do something about it from the surface?  
-Aven: Unfortunately not. All our previous attempts of putting up barriers and wards only bought us time. But this corruption inevitably finds its way around. And while the prospect of losing our world is frightening, the ones who will awake are even more so.
+Zaar: Argh! Why are we even here?! Can't we do something about it from the surface? [ID:34aejkmspc04_96e3d9]  
+Aven: Unfortunately not. All our previous attempts of putting up barriers and wards only bought us time. But this corruption inevitably finds its way around. And while the prospect of losing our world is frightening, the ones who will awake are even more so. [ID:34aejkmspc04_8fd31a]
 
-Zaar: You mean the Saint?  
-Aven: Not only her… AL, what would you say about this matter?  
-Alastor: She certainly would be disappointed with the current state of the world, but that's not what you were asking… You ask about the domain of the Sleeper. Can't say I know much about it.
+Zaar: You mean the Saint? [ID:34aejkmspc04_dd0358]  
+Aven: Not only her… AL, what would you say about this matter? [ID:34aejkmspc04_6ee239]  
+Alastor: She certainly would be disappointed with the current state of the world, but that's not what you were asking… You ask about the domain of the Sleeper. Can't say I know much about it. [ID:34aejkmspc04_9fd119]
 
-Zaar: Maybe High Chancellor Elliot can tell us more about it?
+Zaar: Maybe High Chancellor Elliot can tell us more about it? [ID:34aejkmspc04_d81b93]
 
-Elliot: Hmm… It's a mountainous region with a sparse population. They are unwelcoming towards strangers, but not outwardly hostile. And they worship someone known as the Sleeper. For as long as I remember, the council prohibited mages from venturing there, and if they did for some reason, avoid using magic at all cost. I have been there a couple of times and really did not like the place. Always had a feeling of somebody watching my every move. Someone outside of the realm of normality.
+Elliot: Hmm… It's a mountainous region with a sparse population. They are unwelcoming towards strangers, but not outwardly hostile. And they worship someone known as the Sleeper. For as long as I remember, the council prohibited mages from venturing there, and if they did for some reason, avoid using magic at all cost. I have been there a couple of times and really did not like the place. Always had a feeling of somebody watching my every move. Someone outside of the realm of normality. [ID:34aejkmspc04_216d67]
 
-Zaar: Someone like a god?
+Zaar: Someone like a god? [ID:34aejkmspc04_e443ee]
 
-Elliot: No. At least I don't think so. Or hope not. I actually met a few gods in other worlds. Their presence felt different. But attention from the Sleeper felt almost malevolent. Like they were waiting for me to make a wrong move. For an opportunity to justify the ultimate punishment.
+Elliot: No. At least I don't think so. Or hope not. I actually met a few gods in other worlds. Their presence felt different. But attention from the Sleeper felt almost malevolent. Like they were waiting for me to make a wrong move. For an opportunity to justify the ultimate punishment. [ID:34aejkmspc04_1907da]
 
-Zaar: Shouldn't we allow the Rot to erase that place?
+Zaar: Shouldn't we allow the Rot to erase that place? [ID:34aejkmspc04_1f3b10]
 
-Aven: If we were to do that, the council and the world will be wiped out.
+Aven: If we were to do that, the council and the world will be wiped out. [ID:34aejkmspc04_ee44fd]
 => choose
 
 ~ final_push
-Aven: I think we are almost there.
+Aven: I think we are almost there. [ID:34aejkmspc04_259162]
 
-Alastor: Considering how strongly the Rot affects creatures here, I agree.
+Alastor: Considering how strongly the Rot affects creatures here, I agree. [ID:34aejkmspc04_97cd1f]
 
-Elliot: Steel yourselves.
+Elliot: Steel yourselves. [ID:34aejkmspc04_e5bc72]
 
-Zaar: Don't fall behind.
+Zaar: Don't fall behind. [ID:34aejkmspc04_042144]
 do ObjectLink.cutscene.next_scene("res://map_data_res/Cutscenes/Mad_mage_map.tscn")
 => END
 
 ~ what_is_rot
-Zaar: I was wondering, but what exactly is the Rot?
+Zaar: I was wondering, but what exactly is the Rot? [ID:34aejkmspc04_7d898a]
 
-Elliot: It is what it seems, some kind of plague. Magic variety.
+Elliot: It is what it seems, some kind of plague. Magic variety. [ID:34aejkmspc04_515fac]
 
-Alastor: Oh, I will have to disagree with you there, High Chancellor. If that was the case, we would easily be able to get rid of it. Yet we can only Heal ourselves of it. And only ourselves.
+Alastor: Oh, I will have to disagree with you there, High Chancellor. If that was the case, we would easily be able to get rid of it. Yet we can only Heal ourselves of it. And only ourselves. [ID:34aejkmspc04_a3edc5]
 
-Elliot: Then what is it?
+Elliot: Then what is it? [ID:34aejkmspc04_0c8d09]
 
-Alastor: I don't know.
+Alastor: I don't know. [ID:34aejkmspc04_b8be2b]
 
-Elliot: What say you, Archchancellor?
+Elliot: What say you, Archchancellor? [ID:34aejkmspc04_718320]
 
-Aven: It's a fundamental change in the world's nature. Someone is tampering with the laws of reality.
+Aven: It's a fundamental change in the world's nature. Someone is tampering with the laws of reality. [ID:34aejkmspc04_248260]
 
-Zaar: And who might it be?
+Zaar: And who might it be? [ID:34aejkmspc04_79e3bd]
 
-Aven: There is a very small number of people who are capable of such a deed. But I find such speculations meaningless. We will find the answer at the end of this journey.
+Aven: There is a very small number of people who are capable of such a deed. But I find such speculations meaningless. We will find the answer at the end of this journey. [ID:34aejkmspc04_ecdb9b]
 => choose

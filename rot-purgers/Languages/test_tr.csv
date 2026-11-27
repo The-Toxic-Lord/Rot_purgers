@@ -1,0 +1,415 @@
+key,?context,_comments,_locations
+bv1vqvpte3jit_fe3c41,YO! LUNACY!,,res://dialogue/texts/Tutorial.dialogue:1
+bv1vqvpte3jit_350655,You can move the camera with WASD buttons.,,res://dialogue/texts/Tutorial.dialogue:6
+bv1vqvpte3jit_75294d,You can rotate it with Q and R buttons or by holding the middle mouse button.,,res://dialogue/texts/Tutorial.dialogue:10
+bv1vqvpte3jit_19362c,Try zooming with the mouse wheel.,,res://dialogue/texts/Tutorial.dialogue:14
+bv1vqvpte3jit_55629f,"The green zone is the entrance to the map. Click it, then select the character that you want to enter.",,res://dialogue/texts/Tutorial.dialogue:18
+bv1vqvpte3jit_05d706,Click on the move button to see available moves.,,res://dialogue/texts/Tutorial.dialogue:22
+bv1vqvpte3jit_438c32,Blue zones represent where this character can go. Select one near an enemy.,,res://dialogue/texts/Tutorial.dialogue:26
+bv1vqvpte3jit_87f832,Now select character again and choose attack.,,res://dialogue/texts/Tutorial.dialogue:30
+bv1vqvpte3jit_283dd8,"Red zones under enemies show who you can target with a basic attack. Press ESC to cancel the attack, open the skill menu, and choose [b]Slash[/b].",,res://dialogue/texts/Tutorial.dialogue:34
+bv1vqvpte3jit_724cbb,This skill is bound to character and will rotate with him.,,res://dialogue/texts/Tutorial.dialogue:38
+bv1vqvpte3jit_92848a,"Red zones show where the damage will occure, yellow where character will move. Cancel it and choose [b]Blast[/b].",,res://dialogue/texts/Tutorial.dialogue:39
+bv1vqvpte3jit_e6514f,This one is unbound. Purple zones show where it can be cast. You can rotate unbound spells by pressing R. Now choose where to cast it.,,res://dialogue/texts/Tutorial.dialogue:43
+bv1vqvpte3jit_7f5cf4,Now press ESC to open the turn menu and press the execute button.,,res://dialogue/texts/Tutorial.dialogue:47
+bv1vqvpte3jit_d5f9a3,"With this, every action you chose is sealed. Open the turn menu and end the turn.",,res://dialogue/texts/Tutorial.dialogue:51
+bv1vqvpte3jit_4e0280,"If a character did not move, you can select a bound skill, press [b]F[/b], and move them to a new position. Select [b]Slash[/b] skill and try to do so.",,res://dialogue/texts/Tutorial.dialogue:55
+bv1vqvpte3jit_2e15e6,"If you made a wrong move or want to cancel an attack or skill before execution, move the selector over character and press [b]Z[/b].",,res://dialogue/texts/Tutorial.dialogue:59
+bv1vqvpte3jit_6d52fb,With this basic tutorial is concluded. Good luck!,,res://dialogue/texts/Tutorial.dialogue:63
+bv1vqvpte3jit_eaa35e,In this tutorial I shall explain various environment interactions.,,res://dialogue/texts/Tutorial.dialogue:68
+bv1vqvpte3jit_eede12,"Here you can see some Rot tiles. If a character ends their move on one of these, they have a chance to gain some rot.",,res://dialogue/texts/Tutorial.dialogue:73
+bv1vqvpte3jit_559f60,In this tutorial all Rot tiles have a 100% chance to give character rot.,,res://dialogue/texts/Tutorial.dialogue:75
+bv1vqvpte3jit_bb7db3,Try stepping on one.,,res://dialogue/texts/Tutorial.dialogue:77
+bv1vqvpte3jit_bd2be8,"Characters affected by Rot have a penalty applied to their stats. The maximum amount of rot is 3. If you are interested, you can look at those 3 crawlers to check out the penalties.",,res://dialogue/texts/Tutorial.dialogue:82
+bv1vqvpte3jit_3fb1d4,"If you undo your move, the rot will also reverse. Do so.",,res://dialogue/texts/Tutorial.dialogue:84
+bv1vqvpte3jit_c1254e,The next topic is the terrain modification spell. Please cast it.,,res://dialogue/texts/Tutorial.dialogue:88
+bv1vqvpte3jit_6dc943,"First you need to select one cell or more, and then you can adjust their individual height in the menu at the bottom right corner. If you are using a controller, press [b]Y[/b] to switch to it. Now adjust the terrain so that you can reach that circle tile.",,res://dialogue/texts/Tutorial.dialogue:93
+bv1vqvpte3jit_d1d047,"Adjusting terrain is very useful. One can use it to block enemies, reach high places, or block projectiles.",,res://dialogue/texts/Tutorial.dialogue:97
+bv1vqvpte3jit_966bfc,"Now, about that circle. It represents the map exit. When any of your characters reaches it, the map is complete, and you move on to the next. If you don't see any such exit on a map, then in order to progress you need to get rid of all the enemies.",,res://dialogue/texts/Tutorial.dialogue:99
+bv1vqvpte3jit_d19169,Now you move to the exit and complete this tutorial.,,res://dialogue/texts/Tutorial.dialogue:101
+bv1vqvpte3jit_074964,This tutorial will cover various things concerning characters.,,res://dialogue/texts/Tutorial.dialogue:106
+bv1vqvpte3jit_9338cc,During your expedition you will face many threats. So let's start with damage mitigation.,,res://dialogue/texts/Tutorial.dialogue:108
+bv1vqvpte3jit_a77443,Select a character and use [b]Protection[/b].,,res://dialogue/texts/Tutorial.dialogue:110
+bv1vqvpte3jit_88562f,The yellow zone represents tiles that are protected from enemy attacks. Not from skills. Although some skills can be neutralized this way. Now confirm its use and end the turn.,,res://dialogue/texts/Tutorial.dialogue:116
+bv1vqvpte3jit_d6e4f7,Good. But let's say for the sake of an argument that you took damage. Like this.,,res://dialogue/texts/Tutorial.dialogue:129
+bv1vqvpte3jit_551c00,"In order to restore health, use the [b]Heal[/b] spell.",,res://dialogue/texts/Tutorial.dialogue:134
+bv1vqvpte3jit_a96dda,"Unfortunately, a character can only heal himself. Press Execute in turn menu.",,res://dialogue/texts/Tutorial.dialogue:138
+bv1vqvpte3jit_baddb1,Please keep an eye on the current magic that character has and end the turn.,,res://dialogue/texts/Tutorial.dialogue:142
+bv1vqvpte3jit_50f2ec,At the beginning of a turn characters recover 5% of their magic.,,res://dialogue/texts/Tutorial.dialogue:146
+bv1vqvpte3jit_7c8306,Now let's move to a more interesting topic. Character stats can be rearranged! Select a character and press the [b]Rearrange[/b] button.,,res://dialogue/texts/Tutorial.dialogue:148
+bv1vqvpte3jit_c76804,"Move the sliders around to get the feel for how it works. When you are finished, press confirm.",,res://dialogue/texts/Tutorial.dialogue:152
+bv1vqvpte3jit_fb58f9,"You can only rearrange stats once per turn, but it's free. Now let's see how [b]Boost[/b] works.",,res://dialogue/texts/Tutorial.dialogue:156
+bv1vqvpte3jit_6e25a8,"Boost can be applied at the start of a turn before any action is taken. The cost will be applied at the start of the next turn, after magic recovery. If the cost was greater than the remaining magic, there will be a penalty, and the boost will be gone.",,res://dialogue/texts/Tutorial.dialogue:160
+bv1vqvpte3jit_554b92,This covers this section.,,res://dialogue/texts/Tutorial.dialogue:162
+Elliot,dialogue,Character name,"res://dialogue/texts/Meeting.dialogue
+res://dialogue/texts/map_dialogues.dialogue
+res://dialogue/texts/camp.dialogue
+res://dialogue/texts/custcenes_small.dialogue
+res://dialogue/texts/mad_mage.dialogue"
+Zaar,dialogue,Character name,"res://dialogue/texts/Meeting.dialogue
+res://dialogue/texts/map_dialogues.dialogue
+res://dialogue/texts/camp.dialogue
+res://dialogue/texts/custcenes_small.dialogue
+res://dialogue/texts/mad_mage.dialogue"
+Alastor,dialogue,Character name,"res://dialogue/texts/Meeting.dialogue
+res://dialogue/texts/map_dialogues.dialogue
+res://dialogue/texts/camp.dialogue
+res://dialogue/texts/custcenes_small.dialogue
+res://dialogue/texts/mad_mage.dialogue"
+Aven,dialogue,Character name,"res://dialogue/texts/Meeting.dialogue
+res://dialogue/texts/map_dialogues.dialogue
+res://dialogue/texts/camp.dialogue
+res://dialogue/texts/custcenes_small.dialogue
+res://dialogue/texts/mad_mage.dialogue"
+bunhk0h4hjmp1_41170c,"We have arrived, Archchancellor, and I see that we have a lot to discuss.",Character name: Elliot,res://dialogue/texts/Meeting.dialogue:1
+bunhk0h4hjmp1_151307,Am I right to assume that this is our new chancellor?,Character name: Elliot,res://dialogue/texts/Meeting.dialogue:6
+bunhk0h4hjmp1_5ad4cc,I am. Name is Zaar. I hope you can remember it.,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:7
+bunhk0h4hjmp1_ca7430,"Not only do you speak out of turn, but you show no respect to your betters! Why did chancellor Maverik resign and choose him as his heir?",Character name: Alastor,res://dialogue/texts/Meeting.dialogue:8
+bunhk0h4hjmp1_1ed407,He didn't.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:9
+bunhk0h4hjmp1_a09335,What?,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:10
+bunhk0h4hjmp1_9bc354,Maverik lost his title and his life in a duel with Zaar. It was quite an impressive display of magic.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:11
+bunhk0h4hjmp1_5f1047,But that's barbarity!,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:12
+bunhk0h4hjmp1_90d480,Hehe. It is an old tradition. Chancellors must not only be wise and crafty; they must also have the power to hold their positions. It would seem that this long era of peace has mellowed down even the council.,Character name: Elliot,res://dialogue/texts/Meeting.dialogue:13
+bunhk0h4hjmp1_15d4d1,But…,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:14
+bunhk0h4hjmp1_2fa626,That's enough on this topic for now. Tell me what your investigation revealed.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:15
+bunhk0h4hjmp1_f52c57,Thank you for the report. This warrants further and immediate investigation. Especially in the light of recent events.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:20
+bunhk0h4hjmp1_b64077,What happened?,Character name: Elliot,res://dialogue/texts/Meeting.dialogue:21
+bunhk0h4hjmp1_438e81,The presence of rot was spotted in Arland.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:22
+bunhk0h4hjmp1_b9597d,Is this correct? How was it able to cross the ocean?,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:23
+bunhk0h4hjmp1_409cc6,High Chancellor Marcus reported it. Current theory is that it traveled along cracks between tectonic plates.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:24
+bunhk0h4hjmp1_144da6,What cracks?,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:25
+bunhk0h4hjmp1_853342,Very deep underground places. Unreachable to us.,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:26
+bunhk0h4hjmp1_966177,"So, did you already decide who will go? And when?",Character name: Elliot,res://dialogue/texts/Meeting.dialogue:27
+bunhk0h4hjmp1_be11fa,The four of us. Now.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:28
+bunhk0h4hjmp1_054840,Huh? What's the rush?,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:29
+bunhk0h4hjmp1_0e94d9,"Unfortunately, the rot appeared too close to the domain of the Sleeper. High chancellor Marcus and chancellor Virgil will do everything in their power to stifle its spread, but we cannot waste time. Prepare at once. We leave in two hours.",Character name: Aven,res://dialogue/texts/Meeting.dialogue:30
+bunhk0h4hjmp1_e38c12,"Hahahaha. And I thought that mages were wise and knowledgeable. Yet here you are, believing in ancient myths and legends. First the creatures from ancient myth and now a regional superstition.",Character name: Zaar,res://dialogue/texts/Meeting.dialogue:31
+bunhk0h4hjmp1_c4cf41,"Then you have nothing to worry about, young prince. If it's as you say, I am sure you will be able to dispatch these old tales with swiftness unmatched by other members of the council.",Character name: Aven,res://dialogue/texts/Meeting.dialogue:32
+bunhk0h4hjmp1_914337,So this is the place? Just a hole?,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:37
+bunhk0h4hjmp1_5d4dfe,Surely you can feel that magic feels different in this place.,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:38
+bunhk0h4hjmp1_b37ba0,I can. At least that part of your report was accurate.,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:40
+bunhk0h4hjmp1_8946ca,You don't trust your fellow chancellors?,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:41
+bunhk0h4hjmp1_9c0519,I only trust what I have experienced. And I especially distrust words of other mages.,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:42
+bunhk0h4hjmp1_fdf917,Then why did you decide to become a chancellor?,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:43
+bunhk0h4hjmp1_6fcfea,That is none of your concern. Not like I expect you to trust me either.,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:44
+bunhk0h4hjmp1_3961d3,Every member of this team will trust each other with their lives. That is an order.,Character name: Aven,res://dialogue/texts/Meeting.dialogue:45
+bunhk0h4hjmp1_4b3174,I second that. We don't have the luxury of bickering amongst us over insignificant issues.,Character name: Elliot,res://dialogue/texts/Meeting.dialogue:46
+bunhk0h4hjmp1_710fab,As you wish.,Character name: Alastor,res://dialogue/texts/Meeting.dialogue:47
+bunhk0h4hjmp1_1e252d,Hmg.,Character name: Zaar,res://dialogue/texts/Meeting.dialogue:48
+Evelyn,dialogue,Character name,"res://dialogue/texts/map_dialogues.dialogue
+res://dialogue/texts/custcenes_small.dialogue
+res://dialogue/texts/mad_mage.dialogue"
+Crystall,dialogue,Character name,res://dialogue/texts/map_dialogues.dialogue
+bljae404ietm2_f53d2b,What are these? I have not seen such creatures in my life.,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:1
+bljae404ietm2_0c79aa,Remnants of the ancient war.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:2
+bljae404ietm2_ef270d,?,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:3
+bljae404ietm2_785ae5,"No! That cannot be! You, of all mages, believe in those myths?",Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:4
+bljae404ietm2_2aeeb3,"When you get as old as me, you will be able to believe even the most outrageous claims. Especially when the one saying them is the Archchancellor.",Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:5
+bljae404ietm2_65be2b,…,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:6
+bljae404ietm2_dfbaae,"Also, this is a perfect place for them to hide. The place that no fool would be able to leave to tell the tale and no wise men would enter.",Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:7
+bljae404ietm2_c806f6,Heh. Good thing that we are neither.,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:8
+bljae404ietm2_e584f6,Hm. Let's wipe them out.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:9
+bljae404ietm2_dd5e6e,So… These are the creatures that infest this cavern. They look… artificial. Like they were created with a purpose.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:13
+bljae404ietm2_f476c2,You have a good pair of eyes on you. These are without a doubt the servants of the Empress.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:14
+bljae404ietm2_cfc516,"If it is true, then you did a poor job of wiping them out. I can feel hundreds of them down below.",Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:15
+bljae404ietm2_f28c19,"There was no need to ""hunt them down"". They cannot survive without their master.",Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:16
+bljae404ietm2_3a4a8c,Why not?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:17
+bljae404ietm2_eb0cb5,"Observe them closely. They have no digestive system, and so their lifespan is limited to about a week. They were a weapon, mindless, for the most part. And when she no longer needed it, she simply stopped sustaining them.",Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:18
+bljae404ietm2_abb1fb,"But something is not right. They lack coordination. You see, there is usually a strict chain of command, a hierarchy. But here are just simple drones. Under normal circumstances, the entire hive would be upon us, but only those in the vicinity noticed us.",Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:19
+bljae404ietm2_1900f1,Makes our job easier if you ask me.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:20
+bljae404ietm2_88a04f,Certainly.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:21
+bljae404ietm2_d9a78b,These look different.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:25
+bljae404ietm2_81e44b,They are captains. Which is absurd.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:27
+bljae404ietm2_d9e051,Why?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:29
+bljae404ietm2_e7f6e4,"Well, by now we should have encountered a few sergeants and maybe one or two lieutenants. So we skipped a few ranks. And I would not call their control efficient.",Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:31
+bljae404ietm2_ef4023,Maybe after hundreds of years they became dumber?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:33
+bljae404ietm2_c062a8,Underestimate them at your own peril.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:35
+bljae404ietm2_5160a1,SO these are the creatures that you were talking about?,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:39
+bljae404ietm2_4daf75,"Yes, Archchancellor. They are clearly otherworldly.",Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:41
+bljae404ietm2_98b2d1,"Although, this time something is different.",Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:43
+bljae404ietm2_2592a9,Yes. This time around I don't feel such a strong pull towards their eradication. … Archchancellor? Zaar? Are you alright?,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:45
+bljae404ietm2_956af0,Listen to my order. Rid this world of their presence!,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:47
+bljae404ietm2_e03fa4,Gladly.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:49
+bljae404ietm2_c536b3,Didn't see that one before.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:53
+bljae404ietm2_42e547,Careful. I think it's about to do something.,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:55
+bljae404ietm2_6d59c1,WHAT.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:62
+bljae404ietm2_d697ff,I sensed no magic! What is this nonsense!,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:64
+bljae404ietm2_22e56a,Guess we now know where these creatures came from.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:66
+bljae404ietm2_251427,So it just creates them?,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:68
+bljae404ietm2_290135,Copies. That's what I was missing. Now the puzzle pieces fit together. All the servants that we have encountered were clones.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:70
+bljae404ietm2_0f3d99,Let's finish this one off before it makes more.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:72
+bljae404ietm2_d7a720,"We were in a cave, right?",Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:76
+bljae404ietm2_de4da4,Right.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:78
+bljae404ietm2_0b2795,"And now we are in some kind of void, with flying islands and an eyesore of an environment.",Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:80
+bljae404ietm2_86853f,Correct.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:82
+bljae404ietm2_e74a11,What in the Saint's name is going on?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:84
+bljae404ietm2_f37adc,"You know she actually has a name, and it's L...[next=0]",Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:86
+bljae404ietm2_33bf0b,I DON'T CARE. WHERE ARE WE?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:88
+bljae404ietm2_5ef507,"If I were to borrow the terminology of a certain mage, we are inside the Dragon, as we always were.",Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:90
+bljae404ietm2_0ec53e,Great! An answer that raises more questions that it answers.,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:92
+bljae404ietm2_a4b2c6,One can say that we traveled to another world or shifted dimensions. I would say that we left normality and entered a realm from which these abominations entered ours.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:94
+bljae404ietm2_72ee2c,Are we at least getting closer to our goal?,Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:96
+bljae404ietm2_85e3f9,Without a doubt.,Character name: Aven,res://dialogue/texts/map_dialogues.dialogue:98
+bljae404ietm2_4f9703,"I don't like these. Not that I liked any of the previous ones, but these somehow manage to irritate me more.",Character name: Zaar,res://dialogue/texts/map_dialogues.dialogue:102
+bljae404ietm2_ad5c01,It's like their gaze goes through us. As if it can perceive our very souls. It's disgusting.,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:104
+bljae404ietm2_cca271,Then let's poke their eyes out and see if there is anything inside them.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:106
+bljae404ietm2_a6f0da,These look strange…,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:116
+bljae404ietm2_75748f,AH! The Rot is affecting them. Its source must be here after all.,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:117
+bljae404ietm2_52e117,"Let's not jump to conclusions, Chancellor. We have yet to witness it. We must go deeper.",Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:118
+bljae404ietm2_a6400d,Do my eyes deceive me?,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:122
+bljae404ietm2_aade21,"I am afraid not. Whatever that thing is, it's not of this world.",Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:123
+bljae404ietm2_7f4394,What should we do? Kill? Restrain? Study?,Character name: Alastor,res://dialogue/texts/map_dialogues.dialogue:124
+bljae404ietm2_6cb7f0,Purge it.,Character name: Elliot,res://dialogue/texts/map_dialogues.dialogue:125
+bljae404ietm2_5e8169,"Huh!? So some managed to surv[speed=0.1]... [speed=1.0]no.[wait=1] Clones?[wait=1] Hahaha! Even I was not this lazy. But I suppose I will take it as an honor. To have my work be recognized by the Dragon. I am touched. Well, time to kill them all.",Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:129
+bljae404ietm2_dc3116,And what is this now? Such ridiculous form. How am I supposed to take you seriously?,Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:133
+bljae404ietm2_d7dd0b,...,Character name: Crystall,res://dialogue/texts/map_dialogues.dialogue:135
+bljae404ietm2_9f665c,And completely mindless to boot. Just a bunch of automatons with no concepts. I can hardly see you as an obstacle.,Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:137
+bljae404ietm2_d5d358,"Almost there. What was it, two hours? Too slow. Seems I got a bit rusty with all the sleep.",Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:141
+bljae404ietm2_907f28,"I wonder, what would you do? Heh. [i]Do not choose a path among the ones that are laid down before you by somebody else, carve your own.[/i] Hmm.",Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:142
+bljae404ietm2_bea276,I think that spot will do. Time to make a new path.,Character name: Evelyn,res://dialogue/texts/map_dialogues.dialogue:144
+bljae404ietm2_18bd2a,"To pass through here, you need to meet these requirements : 
+Easy difficulty
+Full party",,res://dialogue/texts/map_dialogues.dialogue:149
+34aejkmspc04_f56799,Who should Zaar take lesson from?,,res://dialogue/texts/camp.dialogue:1
+34aejkmspc04_21b6df,Elliot,,res://dialogue/texts/camp.dialogue:2
+34aejkmspc04_189971,Alastor,,res://dialogue/texts/camp.dialogue:3
+34aejkmspc04_2b26c4,Aven,,res://dialogue/texts/camp.dialogue:4
+34aejkmspc04_a036c3,"I must say, that was some impressive skill you have shown there.",Character name: Elliot,res://dialogue/texts/camp.dialogue:50
+34aejkmspc04_8d7bfa,You mean it?,Character name: Zaar,res://dialogue/texts/camp.dialogue:52
+34aejkmspc04_7921d2,"Of course! You still have room for growth, of course. But in due time you will be a better fighter than me. Mark my words!",Character name: Elliot,res://dialogue/texts/camp.dialogue:54
+34aejkmspc04_578f01,I… Heh. Thank you. I will not disappoint. But aren't you afraid?,Character name: Zaar,res://dialogue/texts/camp.dialogue:56
+34aejkmspc04_8f578a,Of what?,Character name: Elliot,res://dialogue/texts/camp.dialogue:58
+34aejkmspc04_2b6810,That I will take your seat from you?,Character name: Zaar,res://dialogue/texts/camp.dialogue:60
+34aejkmspc04_f21d20,"Hahaha! Be my guest! I am long overdue for a retirement. So if you will be able to prove yourself worthy, I will gladly resign.",Character name: Elliot,res://dialogue/texts/camp.dialogue:62
+34aejkmspc04_66c61b,"He may be a good fighter, High Chancellor, but as a mage he still has a long way to go.",Character name: Alastor,res://dialogue/texts/camp.dialogue:64
+34aejkmspc04_116ffe,Then why don't you give him a few lessons?,Character name: Elliot,res://dialogue/texts/camp.dialogue:66
+34aejkmspc04_ba3bcb,As if there is something he can teach me. I would rather you or the Archchancellor share your knowledge.,Character name: Zaar,res://dialogue/texts/camp.dialogue:68
+34aejkmspc04_b19db2,"Now, now, there is no need for skepticism. Alastor is a first-class mage. Better than me, probably. If I left, he would be the one to take my place, no doubt.",Character name: Elliot,res://dialogue/texts/camp.dialogue:70
+34aejkmspc04_954064,I am unworthy of such praise.,Character name: Alastor,res://dialogue/texts/camp.dialogue:72
+34aejkmspc04_cc1f6d,"This attitude is the only thing that concerns me. As for me, I am always ready to give you a lesson if you ask! What do you think, Archchancellor?",Character name: Elliot,res://dialogue/texts/camp.dialogue:74
+34aejkmspc04_e95570,I will let you two handle it for now. I have to organize my mind first.,Character name: Aven,res://dialogue/texts/camp.dialogue:76
+34aejkmspc04_480ccb,"Let's start with a brief overview. Our fighting styles are different, and so is our magic. While I prefer single, but devastating strikes, you seem to prefer quick and accurate blows. As I understand, the tactic that you used in a fight with Maverik is not possible here.",Character name: Elliot,res://dialogue/texts/camp.dialogue:81
+34aejkmspc04_5235c0,How did you …? Yes. This place makes hopping unreliable. I can't tell exactly where I will end up.,Character name: Zaar,res://dialogue/texts/camp.dialogue:83
+34aejkmspc04_db5159,"Well, if distance is the problem, I can teach you my technique.",Character name: Elliot,res://dialogue/texts/camp.dialogue:85
+34aejkmspc04_89f932,The one where you launch a wave of light?,Character name: Zaar,res://dialogue/texts/camp.dialogue:87
+34aejkmspc04_3a70e4,"It's actually a space distortion. I warp reality with my sword and send it. It doesn't have a cutting edge exactly, more crushing than slicing, but it's my take on this spell. The original was more suited for someone like you. The principle is the same.",Character name: Elliot,res://dialogue/texts/camp.dialogue:89
+34aejkmspc04_742842,"I take it that I shouldn't use the whole sword, but only the edge.",Character name: Zaar,res://dialogue/texts/camp.dialogue:91
+34aejkmspc04_f5d5cf,Exactly!,Character name: Elliot,res://dialogue/texts/camp.dialogue:93
+34aejkmspc04_ae3ea1,You are quite bad at explaining. Why are you being so vague?,Character name: Zaar,res://dialogue/texts/camp.dialogue:95
+34aejkmspc04_14b121,Well… I trusted you to figure out minor details by yourself. This much is expected from a chancellor.,Character name: Elliot,res://dialogue/texts/camp.dialogue:97
+34aejkmspc04_936487,"I feel like you are omitting something, but I will not pry further for now.",Character name: Zaar,res://dialogue/texts/camp.dialogue:99
+34aejkmspc04_1f91c8,[i]Zaar gained [b]Wave slice[/b] skill.[/i],,res://dialogue/texts/camp.dialogue:100
+34aejkmspc04_11c5c0,There are a lot more enemies that I have anticipated. There might come a moment when I will not be able to cover for everyone. That's why I'm asking you to share this duty with me.,Character name: Elliot,res://dialogue/texts/camp.dialogue:106
+34aejkmspc04_272433,Can't they take care of it themselves?,Character name: Zaar,res://dialogue/texts/camp.dialogue:109
+34aejkmspc04_244dea,"It's hard to establish a solid protective barrier in this place. Physical objects do a better job. Our swords are perfect tools for this. You will have to keep a closer distance, though.",Character name: Elliot,res://dialogue/texts/camp.dialogue:111
+34aejkmspc04_9b233b,And you think they will trust me to protect them?,Character name: Zaar,res://dialogue/texts/camp.dialogue:113
+34aejkmspc04_4bc4f4,We all do. The only one who is in doubt is you.,Character name: Elliot,res://dialogue/texts/camp.dialogue:115
+34aejkmspc04_9a0b6b,… . Alright. I will do my best.,Character name: Zaar,res://dialogue/texts/camp.dialogue:117
+34aejkmspc04_6ccc6d,I am sure that both of them are quite capable of taking care of themselves.,Character name: Zaar,res://dialogue/texts/camp.dialogue:119
+34aejkmspc04_8adca0,Oh? I sense a distinct lack of distrust in your words. What came over you?,Character name: Elliot,res://dialogue/texts/camp.dialogue:121
+34aejkmspc04_e8c42d,It's only fair to trust with trust.,Character name: Zaar,res://dialogue/texts/camp.dialogue:123
+34aejkmspc04_1aef6d,Heh. What of my request then?,Character name: Elliot,res://dialogue/texts/camp.dialogue:125
+34aejkmspc04_6d906c,"If such a need arises, you can rely on me.",Character name: Zaar,res://dialogue/texts/camp.dialogue:127
+34aejkmspc04_8619db,[i]Zaar gained [b]Protection skill.[/b][/i],,res://dialogue/texts/camp.dialogue:130
+34aejkmspc04_fe0a4e,I have noticed that you maintain the same level of physical abilities throughout our encounters.,Character name: Alastor,res://dialogue/texts/camp.dialogue:134
+34aejkmspc04_46d5f8,"I … do. I am actually confused about how you can have enough dexterity to dodge attacks, yet you still somehow managed to stumble and fall on a flat floor.",Character name: Zaar,res://dialogue/texts/camp.dialogue:136
+34aejkmspc04_f6292f,"Hmm. I see. It is an easy spell, but an obscure and convoluted one.",Character name: Alastor,res://dialogue/texts/camp.dialogue:138
+34aejkmspc04_0dfd03,I am listening.,Character name: Zaar,res://dialogue/texts/camp.dialogue:140
+34aejkmspc04_95defb,Imagine your current state as normal. And you require more strength. You could boost yourself with magic. Or you could draw energy from one aspect and focus it on another.,Character name: Alastor,res://dialogue/texts/camp.dialogue:142
+34aejkmspc04_c36d91,What?,Character name: Zaar,res://dialogue/texts/camp.dialogue:144
+34aejkmspc04_bd2eed,"For example, you need more strength. Perhaps you want to use the High Chancellor's sword. But it can't come from nothing. So you can imagine that you traded speed for it. You already do so unconsciously, right? But try to do so while actively focusing on it, imagining the transfer of energy.",Character name: Alastor,res://dialogue/texts/camp.dialogue:146
+34aejkmspc04_951599,Hmm. I think I understand what you are talking about. It's a strange sensation.,Character name: Zaar,res://dialogue/texts/camp.dialogue:148
+34aejkmspc04_e6e106,Good. Remember it. And practice until it becomes effortless. You may need this power down the road.,Character name: Alastor,res://dialogue/texts/camp.dialogue:150
+34aejkmspc04_c5eeeb,[i]Zaar can not rearrange stats.[/i],,res://dialogue/texts/camp.dialogue:151
+34aejkmspc04_93595f,And this is how you can change the shape of the surrounding terrain. Use this knowledge wisely.,Character name: Alastor,res://dialogue/texts/camp.dialogue:157
+34aejkmspc04_a53fa5,[i]Zaar gained [b]Modify terrain[/b] skill.[/i],,res://dialogue/texts/camp.dialogue:159
+34aejkmspc04_8c0c63,I wanted to ask you one more thing.,Character name: Zaar,res://dialogue/texts/camp.dialogue:162
+34aejkmspc04_110870,Go ahead.,Character name: Alastor,res://dialogue/texts/camp.dialogue:164
+34aejkmspc04_ac7b29,Why did you agree to teach me?,Character name: Zaar,res://dialogue/texts/camp.dialogue:166
+34aejkmspc04_e56f9d,You are young and foolish. But it would be a great loss to simply dismiss someone like you. Mages like you should be properly taught and cared for by their betters. Otherwise it can spell disaster.,Character name: Alastor,res://dialogue/texts/camp.dialogue:168
+34aejkmspc04_704b94,"I think I heard a sense of regret. What, did one of your students follow the path of Mage of Pride?",Character name: Zaar,res://dialogue/texts/camp.dialogue:170
+34aejkmspc04_56228b,Hmm. Can you remind me that story?,Character name: Alastor,res://dialogue/texts/camp.dialogue:172
+34aejkmspc04_326c78,Don't you know it yourself? This story is told to every young mage so that they would fear the council.,Character name: Zaar,res://dialogue/texts/camp.dialogue:174
+34aejkmspc04_a56f43,"Stories change over decades, what to say about centuries? Humor me, please.",Character name: Alastor,res://dialogue/texts/camp.dialogue:176
+34aejkmspc04_533b27,Fine. It goes like this. There was once a very powerful and foolish mage. His master was a chancellor and taught him magic from a young age. But it was the only thing that he did. He didn't teach him when he should and shouldn't use his power.,Character name: Zaar,res://dialogue/texts/camp.dialogue:178
+34aejkmspc04_b3da57,"And when there was nothing left for a young mage to learn, he challenged his master for his place. The battle was quick and brutal. Young mage easily overpowered his master and delivered him to the afterlife. He was baffled by his master's weakness and proclaimed that if this is what all a chancellor is amounts to, then he has no interest in joining the council.",Character name: Zaar,res://dialogue/texts/camp.dialogue:180
+34aejkmspc04_18f8d8,"The foolish mage decided instead to make his own kingdom. He reasoned that if he were more powerful than the council, then his way of doing things was the right way. He swiftly conquered large swaths of land as nobody could stop or even slow him down. He ever fought and killed another chancellor that tried to stop him.",Character name: Zaar,res://dialogue/texts/camp.dialogue:182
+34aejkmspc04_9d04f5,But it all ended when a single old man stood in his path. The Archchancellor. The young mage pridefully declared that the age of council has come to an end and that he will rule this world as his own. The old man simply smiled back. And young mages head has fallen to his feet.,Character name: Zaar,res://dialogue/texts/camp.dialogue:184
+34aejkmspc04_d3032a,How overly dramatic. I see that the story has changed over the years. And not for the better.,Character name: Alastor,res://dialogue/texts/camp.dialogue:186
+34aejkmspc04_6c1e0f,Oh? What changed? Do tell!,Character name: Zaar,res://dialogue/texts/camp.dialogue:188
+34aejkmspc04_619ef6,"In the first revision young mages master was described as too kind, which ultimately spoiled his student. And that is also why he didn't put up much of a fight in their duel.",Character name: Alastor,res://dialogue/texts/camp.dialogue:190
+34aejkmspc04_35a817,Huh.,Character name: Zaar,res://dialogue/texts/camp.dialogue:192
+34aejkmspc04_7275fa,"Also, the portrayal of the Archcancellor became much more grim. He actually deflected or countered all spells that young mage tried to use. And then he killed him as far as the story is concerned.",Character name: Alastor,res://dialogue/texts/camp.dialogue:194
+34aejkmspc04_b2c3d4,Hmm. It does change the message a bit. Perhaps I should be a bit more wary of him. Although it's hard for me to picture him simply killing the mage.,Character name: Zaar,res://dialogue/texts/camp.dialogue:196
+34aejkmspc04_12f483,"You have a keen eye. True, it's hard to imagine that scenario once you are acquainted with Archchancellor. In reality he severed my limbs, not my head.",Character name: Alastor,res://dialogue/texts/camp.dialogue:198
+34aejkmspc04_fc7a39,… Your? You … are the Mage of Pride?,Character name: Zaar,res://dialogue/texts/camp.dialogue:200
+34aejkmspc04_c9ca44,Was. Somewhat around five hundred years ago.,Character name: Alastor,res://dialogue/texts/camp.dialogue:202
+34aejkmspc04_a140d0,Why … were you spared?,Character name: Zaar,res://dialogue/texts/camp.dialogue:204
+34aejkmspc04_c032da,"As I said earlier. It would be a great loss to simply dismiss someone like that. If properly taught, this power can bring much good to the world.",Character name: Alastor,res://dialogue/texts/camp.dialogue:206
+34aejkmspc04_ef0e2d,So that's why you act like that.,Character name: Zaar,res://dialogue/texts/camp.dialogue:208
+34aejkmspc04_b6ecb9,Losing all limbs greatly humbles one. I hope that you will be wiser than me and won't need to learn such a lesson.,Character name: Alastor,res://dialogue/texts/camp.dialogue:210
+34aejkmspc04_22ac67,I … Yeah.,Character name: Zaar,res://dialogue/texts/camp.dialogue:212
+34aejkmspc04_93bf25,I see that I was right to take you on this journey. It is fair to say that now you are truly a member of the council.,Character name: Aven,res://dialogue/texts/camp.dialogue:217
+34aejkmspc04_6bf8ea,It was hard to remain distant under such circumstances.,Character name: Zaar,res://dialogue/texts/camp.dialogue:219
+34aejkmspc04_7ca899,"So, is there something that you want to know? I did promise that I would teach you.",Character name: Aven,res://dialogue/texts/camp.dialogue:221
+34aejkmspc04_a6d2d1,"I was curious about the way you use magic. There are a lot of different ways to cast, what is essentially the same spell. For example, Alastor uses his staff as a focus. Elliot casts spells with specific sets of movements. I myself use a mix of different techniques from different schools. But you, I don't understand how you do it.",Character name: Zaar,res://dialogue/texts/camp.dialogue:223
+34aejkmspc04_09c0fd,"You indeed have keen eyes. You remind me, in a good way, of a grand mage of old. He once said that perhaps every mage has his own unique way of using magic. Even if a diligent student will heed every lesson that his master teaches him, his magic will still be slightly different.",Character name: Aven,res://dialogue/texts/camp.dialogue:225
+34aejkmspc04_56cb14,"He was the first one to discover the fundamental principles of magic, at least in this world. I was the third. And you just might be the fourth. At least of those to survive and be able to use magic.",Character name: Aven,res://dialogue/texts/camp.dialogue:227
+34aejkmspc04_6dd634,You are not going to tell me?,Character name: Zaar,res://dialogue/texts/camp.dialogue:229
+34aejkmspc04_b8fd9c,No. It's extremely dangerous knowledge. Most people who discovered it were never able to use magic again. And only those who came up with the idea themselves were able to maintain their power.,Character name: Aven,res://dialogue/texts/camp.dialogue:231
+34aejkmspc04_c3e4a8,Didn't you doom me by telling me this?,Character name: Zaar,res://dialogue/texts/camp.dialogue:233
+34aejkmspc04_7d5d64,No. A slight push in the right direction does no harm.,Character name: Aven,res://dialogue/texts/camp.dialogue:235
+34aejkmspc04_3a9ade,"By the way, you never mentioned neither the name of that grand mage nor who was the second one.",Character name: Zaar,res://dialogue/texts/camp.dialogue:237
+34aejkmspc04_12d1c8,"I cannot tell you the name of the first one, but you already know the second. We have been fighting her servants since we entered this place.",Character name: Aven,res://dialogue/texts/camp.dialogue:239
+34aejkmspc04_f57139,[i]Zaar's magic strength rises.[/i],,res://dialogue/texts/camp.dialogue:240
+34aejkmspc04_cdec1e,I decided to continue my investigation into the matters of magic and made another observation.,Character name: Zaar,res://dialogue/texts/camp.dialogue:246
+34aejkmspc04_7db31d,I am listening.,Character name: Aven,res://dialogue/texts/camp.dialogue:248
+34aejkmspc04_754b5c,"Not only is your way of casting spells different, but so is your equipment. Which is to say the lack of one.",Character name: Zaar,res://dialogue/texts/camp.dialogue:250
+34aejkmspc04_4c3f8d,"Elliot's sword is made out of alloys that are unfamiliar to me, and Alastor's staff is capped with a gem that he apparently extracted from a volcano. While you seem to be carrying some random stick.",Character name: Zaar,res://dialogue/texts/camp.dialogue:252
+34aejkmspc04_eb9eed,I actually found a dead apple tree around three years ago and made it out of one of its branches.,Character name: Aven,res://dialogue/texts/camp.dialogue:254
+34aejkmspc04_48be53,But it doesn't hold any special magic properties.,Character name: Zaar,res://dialogue/texts/camp.dialogue:256
+34aejkmspc04_e591fb,"Not in my eyes, at least.",Character name: Aven,res://dialogue/texts/camp.dialogue:258
+34aejkmspc04_87029f,"A decoy then, huh. Interesting.",Character name: Zaar,res://dialogue/texts/camp.dialogue:260
+34aejkmspc04_9c62bd,And what about your gear?,Character name: Aven,res://dialogue/texts/camp.dialogue:262
+34aejkmspc04_956481,"What about it? A tailored cape and an old sword. Found it in a warehouse when I was doing oddjobs. It was stuffed in a box with metal junk, which was my payment. I was extremely surprised to find it there in a perfect condition. No rust, and I never had to sharpen it. And now that I've said it out loud, it does seem strange. Do you know something?",Character name: Zaar,res://dialogue/texts/camp.dialogue:264
+34aejkmspc04_966932,"It's an ancient artifact, made to never break, never dull, never rust. If you look under the grip, you might find a name engraved on it.",Character name: Aven,res://dialogue/texts/camp.dialogue:266
+34aejkmspc04_a53524,Let's see. It says … Evelyn.,Character name: Zaar,res://dialogue/texts/camp.dialogue:268
+34aejkmspc04_ebe455,Oh. Not quite what I expected.,Character name: Aven,res://dialogue/texts/camp.dialogue:270
+34aejkmspc04_bde0a4,"So, is it the name of the sword? The one who forged it? Or the one it was made for?",Character name: Zaar,res://dialogue/texts/camp.dialogue:272
+34aejkmspc04_8be7dc,I believe the latter.,Character name: Aven,res://dialogue/texts/camp.dialogue:274
+34aejkmspc04_bd22ed,So who is this Evelyn?,Character name: Zaar,res://dialogue/texts/camp.dialogue:276
+34aejkmspc04_79ad8f,I met her two millennia ago. And it's the memory that I would rather not remember. Use the sword wisely. But we have drifted far enough from our initial topic. I can confirm that your observation will lead you down the path that you pursue. I only ask you to hold off your curiosity until we leave this place.,Character name: Aven,res://dialogue/texts/camp.dialogue:278
+34aejkmspc04_fa67f9,Why so?,Character name: Zaar,res://dialogue/texts/camp.dialogue:280
+34aejkmspc04_34e9c5,We will need everyone's strength in battles to come. You losing your power would be devastating.,Character name: Aven,res://dialogue/texts/camp.dialogue:282
+34aejkmspc04_96e3d9,Argh! Why are we even here?! Can't we do something about it from the surface?,Character name: Zaar,res://dialogue/texts/camp.dialogue:287
+34aejkmspc04_8fd31a,"Unfortunately not. All our previous attempts of putting up barriers and wards only bought us time. But this corruption inevitably finds its way around. And while the prospect of losing our world is frightening, the ones who will awake are even more so.",Character name: Aven,res://dialogue/texts/camp.dialogue:288
+34aejkmspc04_dd0358,You mean the Saint?,Character name: Zaar,res://dialogue/texts/camp.dialogue:290
+34aejkmspc04_6ee239,"Not only her… AL, what would you say about this matter?",Character name: Aven,res://dialogue/texts/camp.dialogue:291
+34aejkmspc04_9fd119,"She certainly would be disappointed with the current state of the world, but that's not what you were asking… You ask about the domain of the Sleeper. Can't say I know much about it.",Character name: Alastor,res://dialogue/texts/camp.dialogue:292
+34aejkmspc04_d81b93,Maybe High Chancellor Elliot can tell us more about it?,Character name: Zaar,res://dialogue/texts/camp.dialogue:294
+34aejkmspc04_216d67,"Hmm… It's a mountainous region with a sparse population. They are unwelcoming towards strangers, but not outwardly hostile. And they worship someone known as the Sleeper. For as long as I remember, the council prohibited mages from venturing there, and if they did for some reason, avoid using magic at all cost. I have been there a couple of times and really did not like the place. Always had a feeling of somebody watching my every move. Someone outside of the realm of normality.",Character name: Elliot,res://dialogue/texts/camp.dialogue:296
+34aejkmspc04_e443ee,Someone like a god?,Character name: Zaar,res://dialogue/texts/camp.dialogue:298
+34aejkmspc04_1907da,No. At least I don't think so. Or hope not. I actually met a few gods in other worlds. Their presence felt different. But attention from the Sleeper felt almost malevolent. Like they were waiting for me to make a wrong move. For an opportunity to justify the ultimate punishment.,Character name: Elliot,res://dialogue/texts/camp.dialogue:300
+34aejkmspc04_1f3b10,Shouldn't we allow the Rot to erase that place?,Character name: Zaar,res://dialogue/texts/camp.dialogue:302
+34aejkmspc04_ee44fd,"If we were to do that, the council and the world will be wiped out.",Character name: Aven,res://dialogue/texts/camp.dialogue:304
+34aejkmspc04_259162,I think we are almost there.,Character name: Aven,res://dialogue/texts/camp.dialogue:308
+34aejkmspc04_97cd1f,"Considering how strongly the Rot affects creatures here, I agree.",Character name: Alastor,res://dialogue/texts/camp.dialogue:310
+34aejkmspc04_e5bc72,Steel yourselves.,Character name: Elliot,res://dialogue/texts/camp.dialogue:312
+34aejkmspc04_042144,Don't fall behind.,Character name: Zaar,res://dialogue/texts/camp.dialogue:314
+34aejkmspc04_7d898a,"I was wondering, but what exactly is the Rot?",Character name: Zaar,res://dialogue/texts/camp.dialogue:319
+34aejkmspc04_515fac,"It is what it seems, some kind of plague. Magic variety.",Character name: Elliot,res://dialogue/texts/camp.dialogue:321
+34aejkmspc04_a3edc5,"Oh, I will have to disagree with you there, High Chancellor. If that was the case, we would easily be able to get rid of it. Yet we can only Heal ourselves of it. And only ourselves.",Character name: Alastor,res://dialogue/texts/camp.dialogue:323
+34aejkmspc04_0c8d09,Then what is it?,Character name: Elliot,res://dialogue/texts/camp.dialogue:325
+34aejkmspc04_b8be2b,I don't know.,Character name: Alastor,res://dialogue/texts/camp.dialogue:327
+34aejkmspc04_718320,"What say you, Archchancellor?",Character name: Elliot,res://dialogue/texts/camp.dialogue:329
+34aejkmspc04_248260,It's a fundamental change in the world's nature. Someone is tampering with the laws of reality.,Character name: Aven,res://dialogue/texts/camp.dialogue:331
+34aejkmspc04_79e3bd,And who might it be?,Character name: Zaar,res://dialogue/texts/camp.dialogue:333
+34aejkmspc04_ecdb9b,There is a very small number of people who are capable of such a deed. But I find such speculations meaningless. We will find the answer at the end of this journey.,Character name: Aven,res://dialogue/texts/camp.dialogue:335
+dsbe0eog177ex_a24e3b,"Oh! Good afternoon, High Chancellor. Were you perhaps waiting for me?",Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:5
+dsbe0eog177ex_afe49c,Quite so. It would seem that our investigations have led us to the same place.,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:6
+dsbe0eog177ex_17444f,Have you already been down there?,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:7
+dsbe0eog177ex_02257c,No. I sensed your presence approaching and decided to wait.,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:8
+dsbe0eog177ex_b0cc71,Thank you! It is always a pleasure to see a master at work!,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:9
+dsbe0eog177ex_5eaf51,"Hmm. As time goes by, your attitude still doesn't change. Follow me.",Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:10
+dsbe0eog177ex_43ad4e,Ambient magic seems more powerful here.,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:14
+dsbe0eog177ex_564eba,Too powerful.,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:15
+dsbe0eog177ex_f02937,I fail to see the harm.,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:16
+dsbe0eog177ex_e1dd03,"The deeper we descend, the more uncontrollable spells become. At best they collapse. At worst, they amplify. I was with a team here long before. We had to retreat after one fool smashed his head on the ceiling, trying to fly.",Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:17
+dsbe0eog177ex_540dda,I begin to see how this place can be the source of the Rot.,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:18
+dsbe0eog177ex_af30ec,We will find our answer deeper.,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:19
+dsbe0eog177ex_e75702,Very interesting.,Character name: Aven,res://dialogue/texts/custcenes_small.dialogue:23
+dsbe0eog177ex_7b07e6,I didn't expect that you would be affected too.,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:25
+dsbe0eog177ex_06dd5b,"It was no magic that affected us, but our instincts as living beings.",Character name: Aven,res://dialogue/texts/custcenes_small.dialogue:27
+dsbe0eog177ex_6635a3,Why weren't we affected this time?,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:29
+dsbe0eog177ex_8bdfb1,Probably because of your previous encounter. It has built up your tolerance.,Character name: Aven,res://dialogue/texts/custcenes_small.dialogue:31
+dsbe0eog177ex_9a46c4,These things do not belong in our world. We must get rid of them!,Character name: Zaar,res://dialogue/texts/custcenes_small.dialogue:33
+dsbe0eog177ex_04f2d8,I concur. We will stop this.,Character name: Aven,res://dialogue/texts/custcenes_small.dialogue:35
+dsbe0eog177ex_f2665d,So … What now?,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:40
+dsbe0eog177ex_6a2cff,We should go back and inform Archchancellor. The two of us are not enough to deal with whatever is going on here.,Character name: Elliot,res://dialogue/texts/custcenes_small.dialogue:41
+dsbe0eog177ex_68ef8d,Right. With his help we surely will get to the bottom of this!,Character name: Alastor,res://dialogue/texts/custcenes_small.dialogue:42
+dsbe0eog177ex_e03b09,We must not disturb the Sleepers rest!,,res://dialogue/texts/custcenes_small.dialogue:46
+dsbe0eog177ex_d83b0f,The Rot with wake him up anyway.,,res://dialogue/texts/custcenes_small.dialogue:48
+dsbe0eog177ex_e964b4,"You don't know that! We will get cursed, I tell you!",,res://dialogue/texts/custcenes_small.dialogue:50
+dsbe0eog177ex_f4f0df,We will be dead if we do nothing!,,res://dialogue/texts/custcenes_small.dialogue:52
+dsbe0eog177ex_43e0e2,"You are so noisy, you just might wake up the dead.",Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:57
+dsbe0eog177ex_36ed7f,This is the Sleeper?,,res://dialogue/texts/custcenes_small.dialogue:59
+dsbe0eog177ex_449eb8,Watch your tongue unless you want to lose it.,Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:61
+dsbe0eog177ex_c8b797,"It will take me a few hours to take care of this minor business. And when I get back, I expect to see a table breaking under the weight of food stacked on it. I suggest you get to it.",Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:63
+dsbe0eog177ex_cc659a,Sigh. Maybe I should just abandon this world after all.,Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:68
+dsbe0eog177ex_87beb3,No. That would mean that our work and sacrifice were for nothing. I cannot allow that.,Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:70
+dsbe0eog177ex_0bfe17,"All I wanted was some sleep, but once again, I have to play some tiresome role.",Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:72
+dsbe0eog177ex_258cb5,"So this is the place. Well, no time to waste. Down we go.",Character name: Evelyn,res://dialogue/texts/custcenes_small.dialogue:76
+Mad mage,dialogue,Character name,res://dialogue/texts/mad_mage.dialogue
+Neiro,dialogue,Character name,res://dialogue/texts/mad_mage.dialogue
+be4c3d3vnci72_d12e31,Oh no…,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:1
+be4c3d3vnci72_86c9b3,Oh. It's you.,Character name: Mad mage,res://dialogue/texts/mad_mage.dialogue:7
+be4c3d3vnci72_ef1920,Another famous person I've never heard before?,Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:9
+be4c3d3vnci72_c56994,This time you are not alone.,Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:11
+be4c3d3vnci72_11aec5,"Why don't you introduce us, Aven?",Character name: Mad mage,res://dialogue/texts/mad_mage.dialogue:13
+be4c3d3vnci72_114d54,"Allow me. Zaar, Alastor, this man is the second founder of the council, Neiro. He left his post about a millennium and a half ago. And around five hundred years, give or take, he disappeared without a trace.",Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:15
+be4c3d3vnci72_1924b8,"I didn't ask you to tell my entire live story, Chancellor.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:17
+be4c3d3vnci72_56fdbb,It's High Chancellor to you.,Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:19
+be4c3d3vnci72_47861a,Hohoho. Why so resentful? Did I mistreat you in some way?,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:21
+be4c3d3vnci72_2c2b75,"You poisoned the whole world, you mad bastard!",Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:23
+be4c3d3vnci72_ad6d5d,"I did not ask for a demon's opinion. You have brought quite a company, Aven.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:25
+be4c3d3vnci72_01b6c5,You brought it upon yourself. What were you trying to achieve here?,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:27
+be4c3d3vnci72_613de7,Argh! If only you would listen to me before! But it's alright. I will gladly explain it again. We are inside the Beast. The one that consumes souls of the dead. I seek its destruction.,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:30
+be4c3d3vnci72_f4fc8f,You know not the consequences of your actions. You are killing people by the thousands and displacing even more.,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:32
+be4c3d3vnci72_d4ee39,"If this is what it takes to be free from the Beast, so be it.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:34
+be4c3d3vnci72_2111b7,Is it true? That souls end up here after death?,Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:36
+be4c3d3vnci72_9f6896,"I am sure that's just the nonsense of a madman. Right, Archchancellor?",Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:38
+be4c3d3vnci72_b61479,…,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:40
+be4c3d3vnci72_43502b,Huh?,Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:42
+be4c3d3vnci72_7743d3,It's true.,Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:44
+be4c3d3vnci72_2c2c28,…,Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:46
+be4c3d3vnci72_c3ba3b,Then… Those weird creatures… Were they people before?,Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:48
+be4c3d3vnci72_3407d7,Are you afraid?,Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:50
+be4c3d3vnci72_241e6b,I am…,Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:52
+be4c3d3vnci72_29c569,"Lost. For all that I learned in my life, I know that there is a lot that I don't know. I cannot tell what will happen when I or someone else dies, but surely you must recognize that what he is doing is wrong.",Character name: Aven,res://dialogue/texts/mad_mage.dialogue:54
+be4c3d3vnci72_3cee89,"HA-HA-HA! You dare say THAT to ME. YOU! The one who, in his fear, turned this whole world backwards. Do your fellow chancellors know that at one point in time an average person of this world was capable of similar feats as an average mage? And that they were not stopping and were creating new things every single day? That they one day would surpass even someone like the great Archchancellor?",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:56
+be4c3d3vnci72_c4e709,"One day they could have even overcome the limitations of our mortal coils. But poor Aven was afraid of them. And so, to achieve his vision of ""peace"", he did everything in his power to stifle, stop and ultimately reverse all their efforts. You say that I am killing people by the thousands, but the power that you got rid of could have saved millions!",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:58
+be4c3d3vnci72_759c19,"Even me being here is a consequence of your actions! If I still had hope, I would not be here.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:60
+be4c3d3vnci72_e3290b,…,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:62
+be4c3d3vnci72_df1cee,"Perhaps, Archchancellor is in the wrong, but that does not excuse your wrongdoings!",Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:64
+be4c3d3vnci72_b16618,Exactly! We will not allow this madness to continue!,Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:66
+be4c3d3vnci72_60f7ee,So be it.,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:68
+be4c3d3vnci72_7662da,Hah. Finally! Now no one can stand in my way! Soon it will all be over!,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:73
+be4c3d3vnci72_afb676,NO! You bunch of hypocrites! Why can't you see?,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:78
+be4c3d3vnci72_3e6aaa,You are the only blind one here.,Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:80
+be4c3d3vnci72_4926a3,"Farewell, old friend.",Character name: Aven,res://dialogue/texts/mad_mage.dialogue:85
+be4c3d3vnci72_f0f1d8,Should we do something about this?,Character name: Alastor,res://dialogue/texts/mad_mage.dialogue:87
+be4c3d3vnci72_a91915,No. It will heal on its own.,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:89
+be4c3d3vnci72_ae9948,Then let's leave. I am sick of this place.,Character name: Elliot,res://dialogue/texts/mad_mage.dialogue:91
+be4c3d3vnci72_55b0fc,"I didn't want to do this to you, Aven. IF YOU WOULD ONLY SEE REASON! But alas, it's time to end this.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:96
+be4c3d3vnci72_78cece,YOU!,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:101
+be4c3d3vnci72_699d8c,So you are the one who is responsible for this mess. Hmm… I think I know you. What was your name again?,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:103
+be4c3d3vnci72_0723e1,"It's Neiro, Evelyn.",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:105
+be4c3d3vnci72_c9fa0b,"I don't remember allowing you this level of familiarity, pest.",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:107
+be4c3d3vnci72_a366ea,So what? I am no longer scared of you! Even you can't stop me now! No one can!,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:109
+be4c3d3vnci72_4b34be,Hmm. Staff with an unfaceted Dragon scale. And [i]you[/i] can cast magic in its vicinity. Impressive. You have grown since our last encounter.,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:111
+be4c3d3vnci72_731bc6,Thank you for the compliment! Surely you recognize there is no chance for you to win now.,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:113
+be4c3d3vnci72_f6623d,How so?,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:115
+be4c3d3vnci72_bb4cfa,Ugh! No spell can survive in its vicinity.,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:117
+be4c3d3vnci72_5e822e,But yours can?,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:119
+be4c3d3vnci72_e2f752,"It took me decades to adapt to a field of magic chaos that this thing creates. Casting magic near it is like trying to blow a storm with a handheld fan. I myself can only use internal magic, like self-strengthening and healing. What hope do you have?",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:121
+be4c3d3vnci72_ae39d9,"As one would expect. Its effect is similar to the environment of this place, just magnitudes stronger. But it still can be overcome with enough magic.",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:123
+be4c3d3vnci72_a9876f,HAHAHA! You mad witch! As if there exists a mage with such a ridiculous amount of magic.,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:125
+be4c3d3vnci72_cf2a42,Probably not. No one can store such an amount in themself.,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:127
+be4c3d3vnci72_407a77,"Oh! What are you going to do with that, slit my throat?",Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:132
+be4c3d3vnci72_52ca33,"Throat? I will reap your damned head off with my bare hands. As if I would ever use his gift on a filth, such as you. You said no mage can hold enough magic to break through your staff. But one can still channel enough to silence you forever.",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:134
+be4c3d3vnci72_72b346,HAHAHA! And what is tha…,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:136
+be4c3d3vnci72_2745b6,What's wrong? Did the cat get your tongue?,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:141
+be4c3d3vnci72_6ecd9a,WHAT! NO! IMPOSSIBLE! THIS IS MADNESS! DON'T COME CLO…,Character name: Neiro,res://dialogue/texts/mad_mage.dialogue:143
+be4c3d3vnci72_c4bcc1,"Still alive, old man?",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:148
+be4c3d3vnci72_c89068,"Barely, Your Excellence.",Character name: Aven,res://dialogue/texts/mad_mage.dialogue:150
+be4c3d3vnci72_f54f6c,"Finally, someone who knows their place. I must say, I was not expecting you to fail the task I left you with. It was such an easy task, and yet. What excuse are you going to use to weasel out?",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:152
+be4c3d3vnci72_9841b0,The Dragon Scale is an astronomically rare artifact. The fact that Neiro went insane and that he would find one. I simply could not foresee something like that.,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:154
+be4c3d3vnci72_02e34e,And you just added two more failings to the list. You allowed such a rare artifact slip by unnoticed and failed to keep tabs on a powerful mage. You just keep digging the hole you are in.,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:156
+be4c3d3vnci72_6f4ded,"Enough! You saved our lives, but you have no right to talk to the Archchancellor like that!",Character name: Zaar,res://dialogue/texts/mad_mage.dialogue:162
+be4c3d3vnci72_ddbdd1,(Why did you have to say that?),Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:164
+be4c3d3vnci72_df0961,"I have every right to address anyone however I want, demon.",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:168
+be4c3d3vnci72_9862e8,Can I attempt to convince you that he is more useful to you alive than dead?,Character name: Aven,res://dialogue/texts/mad_mage.dialogue:170
+be4c3d3vnci72_52af53,Go on.,Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:172
+be4c3d3vnci72_d33fdc,"Surely you have recognized whose blood runs through him. In time he will become a mighty mage, just like his ancestor. And just like him, he will be of great use in keeping this world at peace.",Character name: Aven,res://dialogue/texts/mad_mage.dialogue:174
+be4c3d3vnci72_6749f5,"Make sure that he knows how to address his betters next time, Archchancellor. Farewell.",Character name: Evelyn,res://dialogue/texts/mad_mage.dialogue:178
+Rot_purgers,,,

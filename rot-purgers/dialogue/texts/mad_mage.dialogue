@@ -1,181 +1,185 @@
 ~ mad_mage_001
-Aven: Oh no…
+Aven: Oh no… [ID:be4c3d3vnci72_d12e31]
 
 do ObjectLink.cutscene_player.play("turn_01")
 => END
 
 ~ mad_mage_001_02
-Mad mage: Oh. It's you.
+Mad mage: Oh. It's you. [ID:be4c3d3vnci72_86c9b3]
 
-Zaar: Another famous person I've never heard before?
+Zaar: Another famous person I've never heard before? [ID:be4c3d3vnci72_ef1920]
 
-Alastor: This time you are not alone.
+Alastor: This time you are not alone. [ID:be4c3d3vnci72_c56994]
 
-Mad mage: Why don't you introduce us, Aven?
+Mad mage: Why don't you introduce us, Aven? [ID:be4c3d3vnci72_11aec5]
 
-Elliot: Allow me. Zaar, Alastor, this man is the second founder of the council, Neiro. He left his post about a millennium and a half ago. And around five hundred years, give or take, he disappeared without a trace.
+Elliot: Allow me. Zaar, Alastor, this man is the second founder of the council, Neiro. He left his post about a millennium and a half ago. And around five hundred years, give or take, he disappeared without a trace. [ID:be4c3d3vnci72_114d54]
 
-Neiro: I didn't ask you to tell my entire live story, Chancellor.
+Neiro: I didn't ask you to tell my entire live story, Chancellor. [ID:be4c3d3vnci72_1924b8]
 
-Elliot: It's High Chancellor to you.
+Elliot: It's High Chancellor to you. [ID:be4c3d3vnci72_56fdbb]
 
-Neiro: Hohoho. Why so resentful? Did I mistreat you in some way?
+Neiro: Hohoho. Why so resentful? Did I mistreat you in some way? [ID:be4c3d3vnci72_47861a]
 
-Zaar: You poisoned the whole world, you mad bastard!
+Zaar: You poisoned the whole world, you mad bastard! [ID:be4c3d3vnci72_2c2b75]
 
-Neiro: I did not ask for a demon's opinion. You have brought quite a company, Aven.
+Neiro: I did not ask for a demon's opinion. You have brought quite a company, Aven. [ID:be4c3d3vnci72_ad6d5d]
 
-Aven: You brought it upon yourself. What were you trying to achieve here?
+Aven: You brought it upon yourself. What were you trying to achieve here? [ID:be4c3d3vnci72_01b6c5]
 
 do ObjectLink.cutscene_player.play("turn_02")
-Neiro: Argh! If only you would listen to me before! But it's alright. I will gladly explain it again. We are inside the Beast. The one that consumes souls of the dead. I seek its destruction.
+Neiro: Argh! If only you would listen to me before! But it's alright. I will gladly explain it again. We are inside the Beast. The one that consumes souls of the dead. I seek its destruction. [ID:be4c3d3vnci72_613de7]
 
-Aven: You know not the consequences of your actions. You are killing people by the thousands and displacing even more.
+Aven: You know not the consequences of your actions. You are killing people by the thousands and displacing even more. [ID:be4c3d3vnci72_f4fc8f]
 
-Neiro: If this is what it takes to be free from the Beast, so be it.
+Neiro: If this is what it takes to be free from the Beast, so be it. [ID:be4c3d3vnci72_d4ee39]
 
-Zaar: Is it true? That souls end up here after death?
+Zaar: Is it true? That souls end up here after death? [ID:be4c3d3vnci72_2111b7]
 
-Alastor: I am sure that's just the nonsense of a madman. Right, Archchancellor?
+Alastor: I am sure that's just the nonsense of a madman. Right, Archchancellor? [ID:be4c3d3vnci72_9f6896]
 
-Aven: …
+Aven: … [ID:be4c3d3vnci72_b61479]
 
-Alastor: Huh?
+Alastor: Huh? [ID:be4c3d3vnci72_43502b]
 
-Elliot: It's true.
+Elliot: It's true. [ID:be4c3d3vnci72_7743d3]
 
-Alastor: …
+Alastor: … [ID:be4c3d3vnci72_2c2c28]
 
-Zaar: Then… Those weird creatures… Were they people before?
+Zaar: Then… Those weird creatures… Were they people before? [ID:be4c3d3vnci72_c3ba3b]
 
-Elliot: Are you afraid?
+Elliot: Are you afraid? [ID:be4c3d3vnci72_3407d7]
 
-Zaar: I am…
+Zaar: I am… [ID:be4c3d3vnci72_241e6b]
 
-Aven: Lost. For all that I learned in my life, I know that there is a lot that I don't know. I cannot tell what will happen when I or someone else dies, but surely you must recognize that what he is doing is wrong.
+Aven: Lost. For all that I learned in my life, I know that there is a lot that I don't know. I cannot tell what will happen when I or someone else dies, but surely you must recognize that what he is doing is wrong. [ID:be4c3d3vnci72_29c569]
 
-Neiro: HA-HA-HA! You dare say THAT to ME. YOU! The one who, in his fear, turned this whole world backwards. Do your fellow chancellors know that at one point in time an average person of this world was capable of similar feats as an average mage? And that they were not stopping and were creating new things every single day? That they one day would surpass even someone like the great Archchancellor?
+Neiro: HA-HA-HA! You dare say THAT to ME. YOU! The one who, in his fear, turned this whole world backwards. Do your fellow chancellors know that at one point in time an average person of this world was capable of similar feats as an average mage? And that they were not stopping and were creating new things every single day? That they one day would surpass even someone like the great Archchancellor? [ID:be4c3d3vnci72_3cee89]
 
-Neiro: One day they could have even overcome the limitations of our mortal coils. But poor Aven was afraid of them. And so, to achieve his vision of "peace", he did everything in his power to stifle, stop and ultimately reverse all their efforts. You say that I am killing people by the thousands, but the power that you got rid of could have saved millions!
+Neiro: One day they could have even overcome the limitations of our mortal coils. But poor Aven was afraid of them. And so, to achieve his vision of "peace", he did everything in his power to stifle, stop and ultimately reverse all their efforts. You say that I am killing people by the thousands, but the power that you got rid of could have saved millions! [ID:be4c3d3vnci72_c4e709]
 
-Neiro: Even me being here is a consequence of your actions! If I still had hope, I would not be here.
+Neiro: Even me being here is a consequence of your actions! If I still had hope, I would not be here. [ID:be4c3d3vnci72_759c19]
 
-Aven: …
+Aven: … [ID:be4c3d3vnci72_e3290b]
 
-Alastor: Perhaps, Archchancellor is in the wrong, but that does not excuse your wrongdoings!
+Alastor: Perhaps, Archchancellor is in the wrong, but that does not excuse your wrongdoings! [ID:be4c3d3vnci72_df1cee]
 
-Elliot: Exactly! We will not allow this madness to continue!
+Elliot: Exactly! We will not allow this madness to continue! [ID:be4c3d3vnci72_b16618]
 
-Neiro: So be it.
+Neiro: So be it. [ID:be4c3d3vnci72_60f7ee]
 do ObjectLink.cutscene.next_scene("res://map_data_res/mad_mage_map.tres")
 => END
 
 ~ mad_mage_victory
-Neiro: Hah. Finally! Now no one can stand in my way! Soon it will all be over!
+Neiro: Hah. Finally! Now no one can stand in my way! Soon it will all be over! [ID:be4c3d3vnci72_7662da]
 do ObjectLink.cutscene.next_scene("uid://cofltnaea86y5")
 => END
 
 ~ mad_mage_loss
-Neiro: NO! You bunch of hypocrites! Why can't you see?
+Neiro: NO! You bunch of hypocrites! Why can't you see? [ID:be4c3d3vnci72_afb676]
 
-Zaar: You are the only blind one here.
+Zaar: You are the only blind one here. [ID:be4c3d3vnci72_3e6aaa]
 do ObjectLink.cutscene_player.play("mad_mage_loss_kill")
 => END
 
 ~ mad_mage_loss_2
-Aven: Farewell, old friend.
+Aven: Farewell, old friend. [ID:be4c3d3vnci72_4926a3]
 
-Alastor: Should we do something about this?
+Alastor: Should we do something about this? [ID:be4c3d3vnci72_f0f1d8]
 
-Aven: No. It will heal on its own.
+Aven: No. It will heal on its own. [ID:be4c3d3vnci72_a91915]
 
-Elliot: Then let's leave. I am sick of this place.
+Elliot: Then let's leave. I am sick of this place. [ID:be4c3d3vnci72_ae9948]
 do ObjectLink.cutscene_player.play("end_a")
 => END
 
 ~ mad_mage_evelyn
-Neiro: I didn't want to do this to you, Aven. IF YOU WOULD ONLY SEE REASON! But alas, it's time to end this.
+Neiro: I didn't want to do this to you, Aven. IF YOU WOULD ONLY SEE REASON! But alas, it's time to end this. [ID:be4c3d3vnci72_55b0fc]
 do ObjectLink.cutscene_player.play("evelyn_enter")
 => END
 
 ~ evelyn_and_mad_mage
-Neiro: YOU!
+Neiro: YOU! [ID:be4c3d3vnci72_78cece]
 
-Evelyn: So you are the one who is responsible for this mess. Hmm… I think I know you. What was your name again?
+Evelyn: [i]Oh great. People that know me and will be more useful alive than dead. How did I play this role again? Probably something like this.[/i] [ID:be4c3d3vnci72_09082d]
 
-Neiro: It's Neiro, Evelyn.
+Evelyn: So you are the one who is responsible for this mess. Hmm… I think I know you. What was your name again? [ID:be4c3d3vnci72_699d8c]
 
-Evelyn: I don't remember allowing you this level of familiarity, pest.
+Neiro: It's Neiro, Evelyn. [ID:be4c3d3vnci72_0723e1]
 
-Neiro: So what? I am no longer scared of you! Even you can't stop me now! No one can!
+Evelyn: I don't remember allowing you this level of familiarity, pest. [ID:be4c3d3vnci72_c9fa0b]
 
-Evelyn: Hmm. Staff with an unfaceted Dragon scale. And [i]you[/i] can cast magic in its vicinity. Impressive. You have grown since our last encounter.
+Neiro: So what? I am no longer scared of you! Even you can't stop me now! No one can! [ID:be4c3d3vnci72_a366ea]
 
-Neiro: Thank you for the compliment! Surely you recognize there is no chance for you to win now.
+Evelyn: Hmm. Staff with an unfaceted Dragon scale. And [i]you[/i] can cast magic in its vicinity. Impressive. You have grown since our last encounter. [ID:be4c3d3vnci72_4b34be]
 
-Evelyn: How so?
+Neiro: Thank you for the compliment! Surely you recognize there is no chance for you to win now. [ID:be4c3d3vnci72_731bc6]
 
-Neiro: Ugh! No spell can survive in its vicinity.
+Evelyn: How so? [ID:be4c3d3vnci72_f6623d]
 
-Evelyn: But yours can?
+Neiro: Ugh! No spell can survive in its vicinity. [ID:be4c3d3vnci72_bb4cfa]
 
-Neiro: It took me decades to adapt to a field of magic chaos that this thing creates. Casting magic near it is like trying to blow a storm with a handheld fan. I myself can only use internal magic, like self-strengthening and healing. What hope do you have?
+Evelyn: But yours can? [ID:be4c3d3vnci72_5e822e]
 
-Evelyn: As one would expect. Its effect is similar to the environment of this place, just magnitudes stronger. But it still can be overcome with enough magic.
+Neiro: It took me decades to adapt to a field of magic chaos that this thing creates. Casting magic near it is like trying to blow a storm with a handheld fan. I myself can only use internal magic, like self-strengthening and healing. What hope do you have? [ID:be4c3d3vnci72_e2f752]
 
-Neiro: HAHAHA! You mad witch! As if there exists a mage with such a ridiculous amount of magic.
+Evelyn: As one would expect. Its effect is similar to the environment of this place, just magnitudes stronger. But it still can be overcome with enough magic. [ID:be4c3d3vnci72_ae39d9]
 
-Evelyn: Probably not. No one can store such an amount in themself.
+Neiro: HAHAHA! You mad witch! As if there exists a mage with such a ridiculous amount of magic. [ID:be4c3d3vnci72_a9876f]
+
+Evelyn: Probably not. No one can store such an amount in themself. [ID:be4c3d3vnci72_cf2a42]
 do ObjectLink.cutscene_player.play("evelyn_knife_takeout")
 => END
 
 ~ evelyn_knife_out
-Neiro: Oh! What are you going to do with that, slit my throat?
+Neiro: Oh! What are you going to do with that, slit my throat? [ID:be4c3d3vnci72_407a77]
 
-Evelyn: Throat? I will reap your damned head off with my bare hands. As if I would ever use his gift on a filth, such as you. You said no mage can hold enough magic to break through your staff. But one can still channel enough to silence you forever.
+Evelyn: Throat? I will reap your damned head off with my bare hands. As if I would ever use his gift on a filth, such as you. You said no mage can hold enough magic to break through your staff. But one can still channel enough to silence you forever. [ID:be4c3d3vnci72_52ca33]
 
-Neiro: HAHAHA! And what is tha…
+Neiro: HAHAHA! And what is tha… [ID:be4c3d3vnci72_72b346]
 do ObjectLink.cutscene_player.play("evelyn_knife_stab")
 => END
 
 ~ evelyn_knife_in
-Evelyn: What's wrong? Did the cat get your tongue?
+Evelyn: What's wrong? Did the cat get your tongue? [ID:be4c3d3vnci72_2745b6]
 
-Neiro: WHAT! NO! IMPOSSIBLE! THIS IS MADNESS! DON'T COME CLO…
+Neiro: WHAT! NO! IMPOSSIBLE! THIS IS MADNESS! DON'T COME CLO… [ID:be4c3d3vnci72_6ecd9a]
 do ObjectLink.cutscene_player.play("evelyn_kill")
 => END
 
 ~ evelyn_and_group
-Evelyn: Still alive, old man?
+Evelyn: Still alive, old man? [ID:be4c3d3vnci72_c4bcc1]
 
-Aven: Barely, Your Excellence.
+Aven: Barely, Your Excellence. [ID:be4c3d3vnci72_c89068]
 
-Evelyn: Finally, someone who knows their place. I must say, I was not expecting you to fail the task I left you with. It was such an easy task, and yet. What excuse are you going to use to weasel out?
+Evelyn: Finally, someone who knows their place. I must say, I was not expecting you to fail the task I left you with. It was such an easy task, and yet. What excuse are you going to use to weasel out? [ID:be4c3d3vnci72_f54f6c]
 
-Aven: The Dragon Scale is an astronomically rare artifact. The fact that Neiro went insane and that he would find one. I simply could not foresee something like that.
+Aven: The Dragon Scale is an astronomically rare artifact. The fact that Neiro went insane and that he would find one. I simply could not foresee something like that. [ID:be4c3d3vnci72_9841b0]
 
-Evelyn: And you just added two more failings to the list. You allowed such a rare artifact slip by unnoticed and failed to keep tabs on a powerful mage. You just keep digging the hole you are in.
+Evelyn: And you just added two more failings to the list. You allowed such a rare artifact slip by unnoticed and failed to keep tabs on a powerful mage. You just keep digging the hole you are in. [ID:be4c3d3vnci72_02e34e]
 
 do ObjectLink.cutscene_player.play("evelyn_group_zaar_stand")
 => END
 
 ~ zaar_object
-Zaar: Enough! You saved our lives, but you have no right to talk to the Archchancellor like that!
+Zaar: Enough! You saved our lives, but you have no right to talk to the Archchancellor like that! [ID:be4c3d3vnci72_6f4ded]
 
-Evelyn: (Why did you have to say that?)
+Evelyn: (Why did you have to say that?) [ID:be4c3d3vnci72_ddbdd1]
 
 do ObjectLink.cutscene_player.play("evelyn_group_zaar_hold")
 
-Evelyn: I have every right to address anyone however I want, demon.
+Evelyn: I have every right to address anyone however I want, demon. [ID:be4c3d3vnci72_df0961]
 
-Aven: Can I attempt to convince you that he is more useful to you alive than dead?
+Aven: Can I attempt to convince you that he is more useful to you alive than dead? [ID:be4c3d3vnci72_9862e8]
 
-Evelyn: Go on.
+Evelyn: Go on. [ID:be4c3d3vnci72_52af53]
 
-Aven: Surely you have recognized whose blood runs through him. In time he will become a mighty mage, just like his ancestor. And just like him, he will be of great use in keeping this world at peace.
+Aven: Surely you have recognized whose blood runs through him. In time he will become a mighty mage, just like his ancestor. And just like him, he will be of great use in keeping this world at peace. [ID:be4c3d3vnci72_d33fdc]
+
+Evelyn: [i]Good. A way out![/i] [ID:be4c3d3vnci72_f9ecdd]
 
 do ObjectLink.cutscene_player.play("evelyn_group_zaar_release")
 
-Evelyn: Make sure that he knows how to address his betters next time, Archchancellor. Farewell.
+Evelyn: Make sure that he knows how to address his betters next time, Archchancellor. Farewell. [ID:be4c3d3vnci72_6749f5]
 do ObjectLink.cutscene_player.play("end_b")
 => END

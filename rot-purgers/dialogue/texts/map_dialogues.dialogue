@@ -1,110 +1,110 @@
 ~ pre_01
-Alastor : What are these? I have not seen such creatures in my life.
-Elliot : Remnants of the ancient war.
-Alastor : ?
-Alastor : No! That cannot be! You, of all mages, believe in those myths?
-Elliot : When you get as old as me, you will be able to believe even the most outrageous claims. Especially when the one saying them is the Archchancellor.
-Alastor : …
-Elliot : Also, this is a perfect place for them to hide. The place that no fool would be able to leave to tell the tale and no wise men would enter.
-Alastor : Heh. Good thing that we are neither. 
-Elliot : Hm. Let's wipe them out.
+Alastor : What are these? I have not seen such creatures in my life. [ID:bljae404ietm2_f53d2b]
+Elliot : Remnants of the ancient war. [ID:bljae404ietm2_0c79aa]
+Alastor : ? [ID:bljae404ietm2_ef270d]
+Alastor : No! That cannot be! You, of all mages, believe in those myths? [ID:bljae404ietm2_785ae5]
+Elliot : When you get as old as me, you will be able to believe even the most outrageous claims. Especially when the one saying them is the Archchancellor. [ID:bljae404ietm2_2aeeb3]
+Alastor : … [ID:bljae404ietm2_65be2b]
+Elliot : Also, this is a perfect place for them to hide. The place that no fool would be able to leave to tell the tale and no wise men would enter. [ID:bljae404ietm2_dfbaae]
+Alastor : Heh. Good thing that we are neither. [ID:bljae404ietm2_c806f6] 
+Elliot : Hm. Let's wipe them out. [ID:bljae404ietm2_e584f6]
 => END
 
 ~ map_001
-Zaar: So… These are the creatures that infest this cavern. They look… artificial. Like they were created with a purpose.
-Aven: You have a good pair of eyes on you. These are without a doubt the servants of the Empress.
-Zaar: If it is true, then you did a poor job of wiping them out. I can feel hundreds of them down below.
-Aven: There was no need to "hunt them down". They cannot survive without their master.
-Zaar: Why not?
-Aven: Observe them closely. They have no digestive system, and so their lifespan is limited to about a week. They were a weapon, mindless, for the most part. And when she no longer needed it, she simply stopped sustaining them.
-Aven: But something is not right. They lack coordination. You see, there is usually a strict chain of command, a hierarchy. But here are just simple drones. Under normal circumstances, the entire hive would be upon us, but only those in the vicinity noticed us.
-Zaar: Makes our job easier if you ask me.
-Aven: Certainly.
+Zaar: So… These are the creatures that infest this cavern. They look… artificial. Like they were created with a purpose. [ID:bljae404ietm2_dd5e6e]
+Aven: You have a good pair of eyes on you. These are without a doubt the servants of the Empress. [ID:bljae404ietm2_f476c2]
+Zaar: If it is true, then you did a poor job of wiping them out. I can feel hundreds of them down below. [ID:bljae404ietm2_cfc516]
+Aven: There was no need to "hunt them down". They cannot survive without their master. [ID:bljae404ietm2_f28c19]
+Zaar: Why not? [ID:bljae404ietm2_3a4a8c]
+Aven: Observe them closely. They have no digestive system, and so their lifespan is limited to about a week. They were a weapon, mindless, for the most part. And when she no longer needed it, she simply stopped sustaining them. [ID:bljae404ietm2_eb0cb5]
+Aven: But something is not right. They lack coordination. You see, there is usually a strict chain of command, a hierarchy. But here are just simple drones. Under normal circumstances, the entire hive would be upon us, but only those in the vicinity noticed us. [ID:bljae404ietm2_abb1fb]
+Zaar: Makes our job easier if you ask me. [ID:bljae404ietm2_1900f1]
+Aven: Certainly. [ID:bljae404ietm2_88a04f]
 => END
 
 ~ map_002
-Zaar: These look different.
+Zaar: These look different. [ID:bljae404ietm2_d9a78b]
 
-Aven: They are captains. Which is absurd.
+Aven: They are captains. Which is absurd. [ID:bljae404ietm2_81e44b]
 
-Zaar: Why?
+Zaar: Why? [ID:bljae404ietm2_d9e051]
 
-Aven: Well, by now we should have encountered a few sergeants and maybe one or two lieutenants. So we skipped a few ranks. And I would not call their control efficient.
+Aven: Well, by now we should have encountered a few sergeants and maybe one or two lieutenants. So we skipped a few ranks. And I would not call their control efficient. [ID:bljae404ietm2_e7f6e4]
 
-Zaar: Maybe after hundreds of years they became dumber?
+Zaar: Maybe after hundreds of years they became dumber? [ID:bljae404ietm2_ef4023]
 
-Aven: Underestimate them at your own peril.
+Aven: Underestimate them at your own peril. [ID:bljae404ietm2_c062a8]
 => END
 
 ~ map_003
-Aven: SO these are the creatures that you were talking about?
+Aven: SO these are the creatures that you were talking about? [ID:bljae404ietm2_5160a1]
 
-Alastor: Yes, Archchancellor. They are clearly otherworldly.
+Alastor: Yes, Archchancellor. They are clearly otherworldly. [ID:bljae404ietm2_4daf75]
 
-Elliot: Although, this time something is different.
+Elliot: Although, this time something is different. [ID:bljae404ietm2_98b2d1]
 
-Alastor: Yes. This time around I don't feel such a strong pull towards their eradication. … Archchancellor? Zaar? Are you alright?
+Alastor: Yes. This time around I don't feel such a strong pull towards their eradication. … Archchancellor? Zaar? Are you alright? [ID:bljae404ietm2_2592a9]
 
-Aven: Listen to my order. Rid this world of their presence!
+Aven: Listen to my order. Rid this world of their presence! [ID:bljae404ietm2_956af0]
 
-Zaar: Gladly.
+Zaar: Gladly. [ID:bljae404ietm2_e03fa4]
 => END
 
 ~ map_004
-Zaar: Didn't see that one before.
+Zaar: Didn't see that one before. [ID:bljae404ietm2_c536b3]
 
-Alastor: Careful. I think it's about to do something.
+Alastor: Careful. I think it's about to do something. [ID:bljae404ietm2_42e547]
 
 $> ObjectLink.map_camera.move_target = Vector3(30.0, 1.5, 32.0)
 $> wait(0.5)
 
 do BattleHandler.add_spawn(load("uid://qggvqmnv22by"), Vector2i(14, 16), Map_generator.directions.W, BattleHandler.enemies[3])
 do BattleHandler.execute_orders()
-Zaar: WHAT.
+Zaar: WHAT. [ID:bljae404ietm2_6d59c1]
 
-Alastor: I sensed no magic! What is this nonsense!
+Alastor: I sensed no magic! What is this nonsense! [ID:bljae404ietm2_d697ff]
 
-Elliot: Guess we now know where these creatures came from.
+Elliot: Guess we now know where these creatures came from. [ID:bljae404ietm2_22e56a]
 
-Alastor: So it just creates them?
+Alastor: So it just creates them? [ID:bljae404ietm2_251427]
 
-Aven: Copies. That's what I was missing. Now the puzzle pieces fit together. All the servants that we have encountered were clones.
+Aven: Copies. That's what I was missing. Now the puzzle pieces fit together. All the servants that we have encountered were clones. [ID:bljae404ietm2_290135]
 
-Zaar: Let's finish this one off before it makes more.
+Zaar: Let's finish this one off before it makes more. [ID:bljae404ietm2_0f3d99]
 => END
 
 ~ map_005
-Zaar: We were in a cave, right?
+Zaar: We were in a cave, right? [ID:bljae404ietm2_d7a720]
 
-Elliot: Right.
+Elliot: Right. [ID:bljae404ietm2_de4da4]
 
-Zaar: And now we are in some kind of void, with flying islands and an eyesore of an environment.
+Zaar: And now we are in some kind of void, with flying islands and an eyesore of an environment. [ID:bljae404ietm2_0b2795]
 
-Elliot: Correct.
+Elliot: Correct. [ID:bljae404ietm2_86853f]
 
-Zaar: What in the Saint's name is going on?
+Zaar: What in the Saint's name is going on? [ID:bljae404ietm2_e74a11]
 
-Alastor: You know she actually has a name, and it's L...[next=0]
+Alastor: You know she actually has a name, and it's L...[next=0] [ID:bljae404ietm2_f37adc]
 
-Zaar: I DON'T CARE. WHERE ARE WE?
+Zaar: I DON'T CARE. WHERE ARE WE? [ID:bljae404ietm2_33bf0b]
 
-Aven: If I were to borrow the terminology of a certain mage, we are inside the Dragon, as we always were.
+Aven: If I were to borrow the terminology of a certain mage, we are inside the Dragon, as we always were. [ID:bljae404ietm2_5ef507]
 
-Zaar: Great! An answer that raises more questions that it answers.
+Zaar: Great! An answer that raises more questions that it answers. [ID:bljae404ietm2_0ec53e]
 
-Aven: One can say that we traveled to another world or shifted dimensions. I would say that we left normality and entered a realm from which these abominations entered ours.
+Aven: One can say that we traveled to another world or shifted dimensions. I would say that we left normality and entered a realm from which these abominations entered ours. [ID:bljae404ietm2_a4b2c6]
 
-Zaar: Are we at least getting closer to our goal?
+Zaar: Are we at least getting closer to our goal? [ID:bljae404ietm2_72ee2c]
 
-Aven: Without a doubt.
+Aven: Without a doubt. [ID:bljae404ietm2_85e3f9]
 => END
 
 ~ map_006
-Zaar: I don't like these. Not that I liked any of the previous ones, but these somehow manage to irritate me more.
+Zaar: I don't like these. Not that I liked any of the previous ones, but these somehow manage to irritate me more. [ID:bljae404ietm2_4f9703]
 
-Alastor: It's like their gaze goes through us. As if it can perceive our very souls. It's disgusting.
+Alastor: It's like their gaze goes through us. As if it can perceive our very souls. It's disgusting. [ID:bljae404ietm2_ad5c01]
 
-Elliot: Then let's poke their eyes out and see if there is anything inside them.
+Elliot: Then let's poke their eyes out and see if there is anything inside them. [ID:bljae404ietm2_cca271]
 => END
 
 ~ map_007
@@ -114,38 +114,38 @@ Elliot: Then let's poke their eyes out and see if there is anything inside them.
 => END
 
 ~ pre_02
-Alastor: These look strange… 
-Alastor: AH! The Rot is affecting them. Its source must be here after all.
-Elliot: Let's not jump to conclusions, Chancellor. We have yet to witness it. We must go deeper.
+Alastor: These look strange… [ID:bljae404ietm2_a6f0da] 
+Alastor: AH! The Rot is affecting them. Its source must be here after all. [ID:bljae404ietm2_75748f]
+Elliot: Let's not jump to conclusions, Chancellor. We have yet to witness it. We must go deeper. [ID:bljae404ietm2_52e117]
 => END
 
 ~ pre_03
-Alastor: Do my eyes deceive me?
-Elliot: I am afraid not. Whatever that thing is, it's not of this world.
-Alastor: What should we do? Kill? Restrain? Study?
-Elliot: Purge it.
+Alastor: Do my eyes deceive me? [ID:bljae404ietm2_a6400d]
+Elliot: I am afraid not. Whatever that thing is, it's not of this world. [ID:bljae404ietm2_aade21]
+Alastor: What should we do? Kill? Restrain? Study? [ID:bljae404ietm2_7f4394]
+Elliot: Purge it. [ID:bljae404ietm2_6cb7f0]
 => END
 
 ~ evelyn_01
-Evelyn: Huh!? So some managed to surv[speed=0.1]... [speed=1.0]no.[wait=1] Clones?[wait=1] Hahaha! Even I was not this lazy. But I suppose I will take it as an honor. To have my work be recognized by the Dragon. I am touched. Well, time to kill them all.
+Evelyn: Huh!? So some managed to surv[speed=0.1]... [speed=1.0]no.[wait=1] Clones?[wait=1] Hahaha! Even I was not this lazy. But I suppose I will take it as an honor. To have my work be recognized by the Dragon. I am touched. Well, time to kill them all. [ID:bljae404ietm2_5e8169]
 => END
 
 ~ evelyn_02
-Evelyn: And what is this now? Such ridiculous form. How am I supposed to take you seriously?
+Evelyn: And what is this now? Such ridiculous form. How am I supposed to take you seriously? [ID:bljae404ietm2_dc3116]
 
-Crystall: ...
+Crystall: ... [ID:bljae404ietm2_d7dd0b]
 
-Evelyn: And completely mindless to boot. Just a bunch of automatons with no concepts. I can hardly see you as an obstacle.
+Evelyn: And completely mindless to boot. Just a bunch of automatons with no concepts. I can hardly see you as an obstacle. [ID:bljae404ietm2_9f665c]
 => END
 
 ~ evelyn_03
-Evelyn: Almost there. What was it, two hours? Too slow. Seems I got a bit rusty with all the sleep.
-Evelyn: I wonder, what would you do? Heh. [i]Do not choose a path among the ones that are laid down before you by somebody else, carve your own.[/i] Hmm. 
+Evelyn: Almost there. What was it, two hours? Too slow. Seems I got a bit rusty with all the sleep. [ID:bljae404ietm2_d5d358]
+Evelyn: I wonder, what would you do? Heh. [i]Do not choose a path among the ones that are laid down before you by somebody else, carve your own.[/i] Hmm. [ID:bljae404ietm2_907f28] 
 #$> ObjectLink.map_camera.move_target = Vector3(30.0, 1.5, 32.0)
-Evelyn: I think that spot will do. Time to make a new path.
+Evelyn: I think that spot will do. Time to make a new path. [ID:bljae404ietm2_bea276]
 => END
 
 
 ~ secret_path
-To pass through here, you need to meet these requirements \: \nEasy difficulty\nFull party
+To pass through here, you need to meet these requirements \: \nEasy difficulty\nFull party [ID:bljae404ietm2_18bd2a]
 => END

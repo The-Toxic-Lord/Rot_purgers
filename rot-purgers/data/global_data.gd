@@ -89,7 +89,8 @@ var difficulty : Difficulty = Difficulty.HARD
 @export var rot_penalties : Dictionary[Character_stats.stats, int] = {}
 @export var neiro_possible_stats : Array[Character_stats] = []
 
-
+func _ready() -> void:
+	TranslationServer.set_locale("ru")
 
 
 
