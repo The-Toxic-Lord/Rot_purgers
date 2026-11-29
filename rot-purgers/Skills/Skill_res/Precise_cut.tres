@@ -5,7 +5,8 @@
 
 [resource]
 script = ExtResource("1_kotdf")
-name = "Pcecise cut"
+name = "Precise cut"
+desctiption = "Precise cut desc"
 magic_cost = 5
 skill_map = ExtResource("2_0bcwg")
 damage = 1.2

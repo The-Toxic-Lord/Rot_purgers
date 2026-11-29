@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_qabef")
 name = "Wave slice"
+desctiption = "Wave slice desc"
 magic_cost = 10
 skill_map = ExtResource("2_14om6")
 damage = 1.3

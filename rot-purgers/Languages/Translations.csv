@@ -490,3 +490,44 @@ MINI_MG,Mg : ,Мг :
 34aejkmspc04_811de1,"No. The Goddess of Life. She was the one who created the beastman, your people, and the one who sheltered our ancestors after their folly.","Нет. Богиня Жизни. Она создала зверелюдов, твой народ, и именно она приютила наших предков после их падения."
 34aejkmspc04_235e9b,First time I've heard this story. And what happened to her?,Я впервые слышу эту историю. И что же с ней случилось?
 34aejkmspc04_c478a4,She was murdered … by the Empress.,Её убила... Императрица.
+Aura smash,Aura smash,Аура разгрома
+Aura smash desc,Make the frogs witness the vastness of the ocean!,Пусть лягушки познают безграничность океана!
+Blade wave,Blade wave,Волна клинка
+Blade wave desc,Distant slicing.,Дистанционная рубка.
+Blast,Blast,Взрыв
+Blast desc,Blast away the enemy!,Разнесите врагов в щепки!
+Blast wave,Blast wave,Взрывная волна
+Blast wave desc,,
+Charge,Charge,Рывок
+Charge desc,,
+Defend,Defend,Прикрытие
+Defend desc,Secure the area.,Прикройте товарищей.
+Protection,Protection,Защита
+Protection desc,Secure the area.,Прикройте товарищей.
+Dissolve,Dissolve,Расщепление
+Dissolve desc,Destroys enemy with no concept.,Уничтожает врагов без концепций.
+Gravity bend,Gravity bend,Искажение гравитации
+Gravity bend desc,Warp space and time! ,Искривление пространства и времени!
+Heal,Heal,Лечение
+Heal desc,"Return your body to ""normal"" state.",Возвращает тело в “норму”.
+Modify terrain,Modify terrain,Модификация высоты
+Modify terrain desc,Change the height of your surroundings.,Изменяет высоту окружения.
+Plasma ball,Plasma ball,Плазменный шар
+Plasma ball desc,Highly volatile.,Крайне нестабилен.
+Precise cut,Precise cut,Точный надрез
+Precise cut desc,,
+Energy ray,Energy ray,Энергетический луч
+Energy ray desc,Great for with dealing with flying enemies!,Отлично подходит против летающих врагов!
+Shrapnel rain,Shrapnel rain,Град шрапнели
+Shrapnel rain desc,Helps your enemy to become slimmer by filling them with holes.,Позволяет заглянуть за врага.
+Slash,Slash,Разрез
+Slash desc,Cut through your enemies in one swing!,Проруби путь одним ударом!
+Smash,Smash,Сильный удар
+Smash desc,Strong enough to turn any enemy into a paste!,Превращает врагов в пыль.
+Wave slice,Wave slice,Волновой срез
+Wave slice desc,,
+SKILL_DESC_MHD,Max height difference : ,Максимальная разныица высот : 
+SKILL_DESC_DN,Deflect number : ,Число отражений : 
+SKILL_DESC_ACC,Accuracy mod : ,Бонус точности : 
+SKILL_DESC_PW,Power mod : ,Бонус мощи : 
+SKILL_DESC_HEAL,Healing strength : ,Сила лечения : 

@@ -100,7 +100,7 @@ Elliot: Well… I trusted you to figure out minor details by yourself. This much
 Zaar: I feel like you are omitting something, but I will not pry further for now. [ID:34aejkmspc04_936487]
 [i]Zaar gained [b]Wave slice[/b] skill.[/i] [ID:34aejkmspc04_1f91c8]
 $> GlobalData.read_dialogues.append("lesson_Elliot_1")
-do GlobalData.mod_char("Zaar", load("uid://dtccikym1vuc"))
+do GlobalData.mod_char("Zaar", load("res://Skills/Skill_res/Wave_slice.tres"))
 => load_next_scene
 
 ~ lesson_Elliot_2

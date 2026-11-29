@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_n3fxi")
 name = "Energy ray"
-desctiption = "Great for with dealing with flying enemies!"
+desctiption = "Energy ray desc"
 magic_cost = 5
 skill_map = ExtResource("2_okx1p")
 damage = 1.5

@@ -44,8 +44,7 @@ to do:
 	- fix double hit!
 	- шейдер для фона (rot stage)
 	+- перевод
-	- добавить Нейро прыжок из ямы
-	+ Rot spread on hit
+	+- добавить Нейро прыжок из ямы
 
 1.1 hard:
 	- better AI:

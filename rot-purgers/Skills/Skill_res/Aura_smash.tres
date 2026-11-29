@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_mcbmk")
 name = "Aura smash"
-desctiption = "Make the frogs witness the vastness of the ocean!"
+desctiption = "Aura smash desc"
 magic_cost = 10
 skill_map = ExtResource("2_emm08")
 damage = 2.0

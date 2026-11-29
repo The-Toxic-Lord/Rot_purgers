@@ -5,7 +5,7 @@
 [resource]
 script = ExtResource("1_j5myk")
 name = "Protection"
-desctiption = "Secure the area."
+desctiption = "Protection desc"
 skill_type = 3
 max_height_difference = 40
 deflect_times = 4

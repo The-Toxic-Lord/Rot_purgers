@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_66cyk")
 name = "Slash"
-desctiption = "Cut through your enemies in one swing!"
+desctiption = "Slash desc"
 magic_cost = 5
 skill_map = ExtResource("2_cd4m8")
 damage = 1.5

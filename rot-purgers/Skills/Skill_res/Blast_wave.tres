@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_rccaw")
 name = "Blast wave"
+desctiption = "Blast wave desc"
 magic_cost = 30
 skill_map = ExtResource("2_kpnru")
 max_dist = 3
