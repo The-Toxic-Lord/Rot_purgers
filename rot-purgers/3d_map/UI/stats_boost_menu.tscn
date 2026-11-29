@@ -36,7 +36,7 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Stats boost:"
+text = "STAT_BOOST"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -62,7 +62,7 @@ step = 25.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Strength : "
+text = "STAT_STR_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -79,7 +79,7 @@ step = 10.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Defence : "
+text = "STAT_DEF_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -96,7 +96,7 @@ step = 10.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Accuracy : "
+text = "STAT_ACC_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -113,7 +113,7 @@ step = 10.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Speed : "
+text = "STAT_SPD_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -130,7 +130,7 @@ step = 10.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Jump height : "
+text = "STAT_JMP_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -147,7 +147,7 @@ step = 25.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Move speed : "
+text = "STAT_MV_PR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -163,14 +163,14 @@ max_value = 5.0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Magic cost per turn :"
+text = "MGC_COST_BOOST"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Confirm_bt" type="Button" parent="MarginContainer/VBoxContainer" unique_id=25591221]
 layout_mode = 2
 theme_override_font_sizes/font_size = 34
-text = "Confirm"
+text = "CONFIRM_BT"
 
 [connection signal="drag_ended" from="MarginContainer/VBoxContainer/Health_slider" to="." method="_on_slider_drag_ended" flags=18]
 [connection signal="value_changed" from="MarginContainer/VBoxContainer/Health_slider" to="." method="_on_slider_value_changed" flags=18]

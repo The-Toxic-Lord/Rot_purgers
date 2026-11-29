@@ -848,6 +848,6 @@ magic_cost_adjustment = 1.8
 text_data = ExtResource("18_fnpjt")
 text_cue = "map_006"
 next_map_path = "uid://c65qqtxalpma"
-cutscene_cue = "choose"
+cutscene_cue = "Zaar_tired"
 player_chars = Array[ExtResource("1_7owhy")]([ExtResource("9_3usr4"), ExtResource("10_fnpjt"), ExtResource("11_vjpvs"), ExtResource("12_d0qoo")])
 environment = ExtResource("6_vjpvs")

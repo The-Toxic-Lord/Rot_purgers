@@ -180,7 +180,7 @@ fast_move={
 [internationalization]
 
 locale/translations=PackedStringArray("res://Languages/Translations.en.translation", "res://Languages/Translations.ru.translation")
-locale/translations_pot_files=PackedStringArray("res://dialogue/texts/Tutorial.dialogue", "res://dialogue/texts/Meeting.dialogue", "res://dialogue/texts/map_dialogues.dialogue", "res://dialogue/texts/camp.dialogue", "res://dialogue/texts/custcenes_small.dialogue", "res://dialogue/texts/mad_mage.dialogue")
+locale/translations_pot_files=PackedStringArray("res://dialogue/texts/camp.dialogue", "res://dialogue/texts/Meeting.dialogue", "res://dialogue/texts/mad_mage.dialogue", "res://dialogue/texts/Tutorial.dialogue", "res://dialogue/texts/map_dialogues.dialogue", "res://dialogue/texts/custcenes_small.dialogue")
 
 [layer_names]
 

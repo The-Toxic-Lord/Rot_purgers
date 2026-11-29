@@ -19,19 +19,19 @@ order:
 	C : Why are we even here?					alkakrab - Dark Ambient 1
 	lesson EL 1									alkakrab - Ambience 3
 	M : floating platforms - 005				koichi miruta - [8B2ICq791OI]
-	C : 
+	C : What is Rot								alkakrab - Dark Ambient 1
 	lesson EL 2									alkakrab - Ambience 3
 	M : Observers - 006							Darren Curtis - Spellbound
-	C : 
+	C : Z is tired								alkakrab - Dark Ambient 1
 	lesson AV 1									alkakrab - Ambience 4
 	M : ALL enemies - 007						Aaron Krogh - 09 309 - Desert Battle
-	C : 
+	C : Duty									alkakrab - Dark Ambient 1
 	lesson AV 2									alkakrab - Ambience 4
 	M : Tower									Aaron Krogh - 1-10 162-A - Pre-Boss Battle Tension (Loop)
 	C : Final push								alkakrab - Dark Ambient 4
 	C : Mad mage 								Eric the funny barron - Dark Lord first part
 	M : Mad mage								Eric the funny barron - Dark Lord make transition
-	C : Victory									
+	C : Victory									alkakrab - 1 - Whispers of the Eldertree
 	
 	C : Defeat									alkakrab - Dark Ambient 4
 	C : Evelyn wakes up							alkakrab - Dark Ambient 4
@@ -39,8 +39,8 @@ order:
 	M : Rot crawlers							Eric the funny barron - Neculai's Shadows
 	M : Crystal dudes and shapes				Eric the funny barron - Neculai's Shadows
 	M : Tower									Eric the funny barron - Neculai's Shadows
-	C : Evelyn kills Mad mage
-	C : Aftermatch
+	C : Evelyn kills Mad mage					
+	C : Aftermatch								alkakrab - Dark Ambient 4
 
 
 

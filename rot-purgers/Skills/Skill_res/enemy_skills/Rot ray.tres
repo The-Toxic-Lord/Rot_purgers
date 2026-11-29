@@ -13,4 +13,5 @@ damage = 0.2
 max_dist = 10
 accuracy_modifier = 0.5
 rot_stage_add = 2
+line_of_sight_check = true
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"

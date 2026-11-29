@@ -263,22 +263,22 @@ func update_terrain_cells(value : int):
 		var check : bool = false
 		if cell_select.item_count == 0:
 			check = true
-		cell_select.add_item("Cell " + str(value))
+		cell_select.add_item(tr("TERRAIN_MOD_CELL") + str(value))
 		if check:
 			cell_select.select(0)
 			await get_tree().process_frame
 			_on_cell_select_item_selected(0)
 	elif value < cell_select.item_count:
 		cell_select.remove_item(cell_select.item_count - 1)
-	%Terrain_cost.text = "Magic cost : " + str(calculate_terrain_cost())
+	%Terrain_cost.text = tr("TERRAIN_MOD_COST") + str(calculate_terrain_cost())
 
 var selected_index : int
 func _on_cell_select_item_selected(index: int) -> void:
 	map_generator.move_camera_to_cell(index)
 	selected_index = index
 	var cell : Vector2i = map_generator.terrain_mod_selected_cells[index]
-	%current_heilght_lb.text = "Current height : " + str(map_generator.terrain_map[cell].height)
-	%mod_heilght_lb.text = "Modified height : " + str(map_generator.terrain_mod_data[cell].height)
+	%current_heilght_lb.text = tr("TERRAIN_MOD_CURRENT") + str(map_generator.terrain_map[cell].height)
+	%mod_heilght_lb.text = tr("TERRAIN_MOD_MOD") + str(map_generator.terrain_mod_data[cell].height)
 
 @onready var terrain_mod_buttons : Dictionary[BaseButton, int] = {
 	%terr_bt_01 : int(%terr_bt_01.text),
@@ -291,9 +291,9 @@ func _on_cell_select_item_selected(index: int) -> void:
 func _on_terr_bt_pressed(source: BaseButton) -> void:
 	var cell : Vector2i = map_generator.terrain_mod_selected_cells[selected_index]
 	map_generator.terrain_mod_data[cell].height += terrain_mod_buttons[source]
-	%mod_heilght_lb.text = "Modified height : " + str(map_generator.terrain_mod_data[cell].height)
+	%mod_heilght_lb.text = tr("TERRAIN_MOD_MOD") + str(map_generator.terrain_mod_data[cell].height)
 	map_generator.move_map_cell_height(selected_index)
-	%Terrain_cost.text = "Magic cost : " + str(calculate_terrain_cost())
+	%Terrain_cost.text = tr("TERRAIN_MOD_COST") + str(calculate_terrain_cost())
 
 func _on_terrain_mod_button_pressed() -> void:
 	clear_terrain_stuff()
@@ -314,7 +314,7 @@ func clear_terrain_stuff():
 	var cell_select : OptionButton = %Cell_select
 	cell_select.clear()
 	selected_index = 0
-	%Terrain_cost.text = "Magic cost : " + str(0)
+	%Terrain_cost.text = tr("TERRAIN_MOD_COST") + str(0)
 
 func calculate_terrain_cost() -> int:
 	var cost : int = 0
@@ -373,8 +373,15 @@ func _on_stats_boost_menu_confirm() -> void:
 	await %Char_action_menu.update_disabled(selected_char)
 	%Char_action_menu.focus()
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED:
+		%Terrain_cost.text = tr("TERRAIN_MOD_COST")
+		%current_heilght_lb.text = tr("TERRAIN_MOD_CURRENT")
+		%mod_heilght_lb.text = tr("TERRAIN_MOD_MOD")
 
-
+func save_grab_focus():
+	var turn_menu: Turn_menu = %Turn_menu
+	turn_menu.focus(3)
 
 
 

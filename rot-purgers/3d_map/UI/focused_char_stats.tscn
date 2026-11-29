@@ -88,10 +88,11 @@ alignment = 1
 layout_mode = 2
 
 [node name="Class_lb" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=831920932]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
-text = "Class: "
+text = "STAT_CLASS : "
 
 [node name="Class" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1240992763]
 unique_name_in_owner = true
@@ -106,7 +107,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
-text = "Age : "
+text = "STAT_AGE : "
 
 [node name="Age" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1497456483]
 unique_name_in_owner = true
@@ -129,7 +130,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Mv : 99"
+text = "STAT_MV : 99"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -146,7 +147,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Jm : 99"
+text = "STAT_JMP : 99"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -180,10 +181,11 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Health_lb" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=7138205]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
-text = "Hp :"
+text = "STAT_HP :"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -207,10 +209,11 @@ vertical_alignment = 1
 layout_mode = 2
 
 [node name="Magic_lb" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1395000662]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
-text = "Magic :"
+text = "STAT_MG :"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -236,7 +239,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Str : "
+text = "STAT_STR : "
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -254,7 +257,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Def :"
+text = "STAT_DEF :"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -269,7 +272,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
-text = "Magic Str :"
+text = "STAT_MG_STR :"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -287,7 +290,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Acc :"
+text = "STAT_ACC :"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0
@@ -305,7 +308,7 @@ theme_override_font_sizes/bold_italics_font_size = 30
 theme_override_font_sizes/italics_font_size = 30
 theme_override_font_sizes/mono_font_size = 30
 bbcode_enabled = true
-text = "Spd :"
+text = "STAT_SPD :"
 fit_content = true
 scroll_active = false
 autowrap_mode = 0

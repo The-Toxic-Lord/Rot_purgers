@@ -189,6 +189,9 @@ func _on_difficulty_bt_pressed(source: BaseButton) -> void:
 	await get_tree().create_timer(1).timeout
 	%Difficuly_menu.hide()
 
+func _on_lang_choose_item_selected(index: int) -> void:
+	var lang_choose: OptionButton = %Lang_choose
+	TranslationServer.set_locale(lang_choose.get_item_text(index))
 
 
 

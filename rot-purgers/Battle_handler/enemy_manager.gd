@@ -40,6 +40,7 @@ func start_enemy_turn():
 				var cell : Vector2i = Vector2i(roundi(pos.x / 2.0), roundi(pos.z / 2.0))
 				map_gen.update_char_position(enemy, cell)
 			_:
+				
 				enemy.make_planned_move(char_planned_moves[enemy])
 				map_gen.update_char_position(enemy, char_planned_moves[enemy].target_cell)
 	await get_tree().process_frame
@@ -218,10 +219,10 @@ func handle_Flyer_IA(enemy : Character_node):
 	if enemy.stats.AI_type == Character_stats.AI_types.FLYER_CHARGE:
 		await move_closest_position(pos_pos, enemy)
 
-func get_move_cells(enemy : Character_node) -> Array[Vector2i]:
+func get_move_cells(enemy : Character_node, start_cell : Vector2i = enemy.map_pos) -> Array[Vector2i]:
 	var dist : int = enemy.stats.get_stat_boosted(Character_stats.stats.move_speed)
 	var jump : int = enemy.stats.get_stat_boosted(Character_stats.stats.jump_height)
-	var move_cells : Array[Vector2i] = map_gen.get_flow_cells(enemy.map_pos, dist,
+	var move_cells : Array[Vector2i] = map_gen.get_flow_cells(start_cell, dist,
 	false, true, jump, false)
 	return move_cells
 
@@ -472,13 +473,6 @@ var neib_side : Array[Vector2i] = [
 	Vector2i.UP, Vector2i.RIGHT, Vector2i.DOWN, Vector2i.LEFT
 ]
 
-func move_charger(cell : Vector2i, enemy : Character_node, move_cells : Array[Vector2i]):
-	map_gen.char_positions.erase(enemy.map_pos)
-	enemy.move(cell,map_gen.terrain_map, 
-			move_cells, map_gen.selector_boundary,map_gen.map_cells)
-	await enemy.move_finished
-	await map_gen.update_char_position(enemy, enemy.map_pos)
-
 func can_attack_fom_position(attack_distance : int, position_cell : Vector2i,
 char_attack_height : int) -> Array[Vector2i]:
 	var range_cells : Array[Vector2i] = map_gen.get_flow_cells(position_cell, attack_distance,
@@ -657,6 +651,8 @@ var neighbors_sides : Array[Vector2i] = [
 
 
 func get_flow_distance(cell : Vector2i, target_cell : Vector2i) -> int:
+	if cell == target_cell:
+		return 0
 	var checked_cells : Array[Vector2i] = []
 	var border : Array[Vector2i] = [cell]
 	var terrain_map : Array[Vector2i] = map_gen.terrain_map.keys()
@@ -682,6 +678,8 @@ func get_flow_distance(cell : Vector2i, target_cell : Vector2i) -> int:
 				check = true
 				break
 		if check:
+			break
+		if iter > 1000:
 			break
 	return iter
 
@@ -721,6 +719,10 @@ func handle_Neiro(enemy : Character_node):
 	for cell in occupied_cells:
 		move_cells.erase(cell)
 	move_cells.insert(0, enemy.map_pos)
+	
+	if move_cells.size() == 1:
+		Neiro_run_away(enemy)
+		return
 	
 	var attack_possibilities : Dictionary[Vector2i, Array] = {}
 	for cell in move_cells:
@@ -764,6 +766,7 @@ func handle_Neiro(enemy : Character_node):
 			enemy_plan_finished.emit()
 			return
 		elif rot_added == 2:
+			#ADD check if target has zero rot
 			if randf() > 0.5:
 				var chosen_possibility := find_best_further_possibility(best_possibilities)
 				skill_possibility_to_order(chosen_possibility, move_cells, enemy)
@@ -855,6 +858,43 @@ move_cells : Array[Vector2i], dir : Map_generator.directions, order_salvage := f
 		occupied_cells.append(chosen_possibility)
 	
 	BattleHandler.add_attack(enemy, map_gen.char_positions[target])
+
+func Neiro_run_away(enemy : Character_node):
+	var jump_cells : Array[Vector2i] = map_gen.get_flow_cells(enemy.map_pos, 3,
+	true, true, 9999, true)
+	
+	for cell in occupied_cells:
+		jump_cells.erase(cell)
+	
+	var max_dist := 0
+	var furthest_cell : Vector2i
+	var move_cells_found : Array[Vector2i]
+	var selected_jump_cell : Vector2i
+	for cell in jump_cells:
+		if !map_gen.map_cells.has(cell):
+			continue
+		var move_cells : Array[Vector2i] = get_move_cells(enemy, cell)
+		for move_cell in move_cells:
+			var dist : int = get_flow_distance(cell, move_cell)
+			if dist <= max_dist:
+				continue
+			max_dist = dist
+			furthest_cell = move_cell
+			move_cells_found = move_cells
+			selected_jump_cell = cell
+	
+	if selected_jump_cell != null:
+		enemy.make_jump(selected_jump_cell)
+		await enemy.animation_ended
+		map_gen.teleport_char(enemy, selected_jump_cell)
+		
+		var move := Planned_move_data.new()
+		move.set_target(furthest_cell, move_cells_found, Map_generator.directions.S)
+		char_planned_moves[enemy] = move
+	
+	await get_tree().process_frame
+	enemy_plan_finished.emit()
+
 
 
 

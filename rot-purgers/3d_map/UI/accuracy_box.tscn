@@ -35,7 +35,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="MarginContainer/Box" unique_id=1312665843]
 layout_mode = 2
 theme_override_font_sizes/font_size = 34
-text = "Accuracy"
+text = "ACCURACY_LB"
 horizontal_alignment = 1
 
 [node name="HBoxContainer" parent="MarginContainer/Box" unique_id=874117601 instance=ExtResource("1_k68ph")]

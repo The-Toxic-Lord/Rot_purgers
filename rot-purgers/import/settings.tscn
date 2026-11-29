@@ -70,17 +70,18 @@ layout_mode = 2
 [node name="Label" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer" unique_id=1299988317]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Video"
+text = "SETTINGS_VIDEO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer" unique_id=538357744]
 layout_mode = 2
+theme_override_constants/separation = 20
 
 [node name="Label" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer/HBoxContainer2" unique_id=719624390]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Resolution"
+text = "SETTINGS_RESOLUION"
 
 [node name="OptionButton" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer/HBoxContainer2" unique_id=2066551912]
 unique_name_in_owner = true
@@ -104,7 +105,7 @@ theme_override_constants/separation = 75
 custom_minimum_size = Vector2(95, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Fullscreen"
+text = "SETTINGS_SCREEN"
 
 [node name="Full_screen_check" type="CheckBox" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer/HBoxContainer" unique_id=492402577]
 unique_name_in_owner = true
@@ -124,14 +125,14 @@ alignment = 1
 [node name="Label4" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Volume/VBoxContainer" unique_id=1428715791]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Audio"
+text = "SETTINGS_AUDIO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Label" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Volume/VBoxContainer" unique_id=94003075]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Master"
+text = "SETTINGS_AUDIO_MASTER"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -149,7 +150,7 @@ ticks_position = 3
 [node name="Label2" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Volume/VBoxContainer" unique_id=486869058]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Music"
+text = "SETTINGS_AUDIO_MUSIC"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -167,7 +168,7 @@ ticks_position = 3
 [node name="Label3" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Volume/VBoxContainer" unique_id=1045578878]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Sfx"
+text = "SETTINGS_AUDIO_SFX"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -190,7 +191,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 focus_neighbor_top = NodePath("../HBoxContainer/Video/VBoxContainer/HBoxContainer/Full_screen_check")
 theme_override_font_sizes/font_size = 30
-text = "Back"
+text = "BACK_BT"
 
 [connection signal="item_selected" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer/HBoxContainer2/OptionButton" to="." method="_on_option_button_item_selected"]
 [connection signal="toggled" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Video/VBoxContainer/HBoxContainer/Full_screen_check" to="." method="_on_full_screen_check_toggled"]

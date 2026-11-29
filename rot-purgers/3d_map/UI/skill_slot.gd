@@ -11,7 +11,7 @@ signal skill_focused
 
 func set_skill(_skill : Skill_base, magic_left : int):
 	skill = _skill
-	%Skill_name.text = skill.name
+	%Skill_name.text = tr(skill.name)
 	var skill_cost : int
 	if BattleHandler.map_gen.map_data != null:
 		skill_cost = int(GlobalData.map_magic_cost_adjustment * skill.magic_cost)

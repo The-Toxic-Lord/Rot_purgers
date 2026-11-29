@@ -3,12 +3,12 @@ extends MarginContainer
 class_name Mini_char_stats
 
 func update_stats(ch : Character_stats):
-	%Char_name.text = ch.name
-	%Move_speed.text = "Mv : " + str(ch.move_speed)
+	%Char_name.text = tr(ch.name)
+	%Move_speed.text = tr("STAT_MV") + " : " + str(ch.move_speed)
 	if ch.boosts.has(Character_stats.stats.move_speed):
 		if ch.boosts[Character_stats.stats.move_speed] != 0:
 			%Move_speed.text += "+" + str(ch.boosts[Character_stats.stats.move_speed])
-	%Jump_height.text = "Jm : " + str(ch.jump_height)
+	%Jump_height.text = tr("STAT_JMP") + " : " + str(ch.jump_height)
 	if ch.boosts.has(Character_stats.stats.jump_height):
 		if ch.boosts[Character_stats.stats.jump_height] != 0:
 			%Jump_height.text += "+" + str(ch.boosts[Character_stats.stats.jump_height])

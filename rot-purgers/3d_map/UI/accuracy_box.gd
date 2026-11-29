@@ -23,7 +23,8 @@ targets : Array[Character_stats], skill : Skill_base = null):
 			var dmg_bonus_box : Char_hit_chance_box = char_hit_box_scene.duplicate(true).instantiate()
 			%Box.add_child(dmg_bonus_box)
 			dmg_bonus_box.lower_font()
-			dmg_bonus_box.set_data("Acc dmg bonus", round(dmg_bonus * 100))
+			
+			dmg_bonus_box.set_data(tr("ACC_DMG_BONUS"), round(dmg_bonus * 100))
 
 func clear_box():
 	var ch : Array[Node] = %Box.get_children()

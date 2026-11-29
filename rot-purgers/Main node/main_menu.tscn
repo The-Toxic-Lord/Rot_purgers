@@ -145,45 +145,43 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
 theme = ExtResource("2_lduah")
-text = "New game"
+text = "MAIN_NEW_GAME"
 
 [node name="Load" type="Button" parent="Menu/VBoxContainer" unique_id=953377436]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Load"
+text = "MAIN_LOAD"
 
 [node name="Tutorial" type="Button" parent="Menu/VBoxContainer" unique_id=1702764992]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Tutorial"
+text = "MAIN_TUTOR"
 
 [node name="Map_editor" type="Button" parent="Menu/VBoxContainer" unique_id=1790007543]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Map Editor
-"
+text = "MAIN_MAP_EDITOR"
 
 [node name="Settings_button" type="Button" parent="Menu/VBoxContainer" unique_id=2088237208]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Settings
-"
+text = "MAIN_SETTINGS"
 
 [node name="Credits" type="Button" parent="Menu/VBoxContainer" unique_id=1599609011]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Credits"
+text = "MAIN_CREDITS"
 
 [node name="Exit" type="Button" parent="Menu/VBoxContainer" unique_id=964471579]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Exit"
+text = "MAIN_EXIT"
 
 [node name="Settings" parent="." unique_id=1104411629 instance=ExtResource("2_bctjb")]
 unique_name_in_owner = true
@@ -413,19 +411,19 @@ theme_override_constants/separation = 10
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Basic controlls"
+text = "MAIN_TUTOR_BASIC"
 
 [node name="Tutorial_02" type="Button" parent="Tutorial_menu" unique_id=733257969]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Environment"
+text = "MAIN_TUTOR_ENV"
 
 [node name="Tutorial_03" type="Button" parent="Tutorial_menu" unique_id=748424876]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Characters"
+text = "MAIN_TUTOR_CHAR"
 
 [node name="Difficuly_menu" type="VBoxContainer" parent="." unique_id=1239241687]
 unique_name_in_owner = true
@@ -442,19 +440,29 @@ theme_override_constants/separation = 10
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Easy"
+text = "MAIN_EASY"
 
 [node name="normal_bt" type="Button" parent="Difficuly_menu" unique_id=894200571]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Normal"
+text = "MAIN_NORMAL"
 
 [node name="hard_bt" type="Button" parent="Difficuly_menu" unique_id=1455677211]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
-text = "Hard"
+text = "MAIN_HARD"
+
+[node name="Lang_choose" type="OptionButton" parent="." unique_id=1661495675]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 20.0
+item_count = 2
+popup/item_0/text = "en"
+popup/item_0/id = 0
+popup/item_1/text = "ru"
+popup/item_1/id = 1
 
 [connection signal="pressed" from="Menu/VBoxContainer/New_game" to="." method="_on_new_game_pressed"]
 [connection signal="pressed" from="Menu/VBoxContainer/Load" to="." method="_on_load_pressed"]
@@ -472,3 +480,4 @@ text = "Hard"
 [connection signal="pressed" from="Difficuly_menu/easy_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
 [connection signal="pressed" from="Difficuly_menu/normal_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
 [connection signal="pressed" from="Difficuly_menu/hard_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
+[connection signal="item_selected" from="Lang_choose" to="." method="_on_lang_choose_item_selected"]

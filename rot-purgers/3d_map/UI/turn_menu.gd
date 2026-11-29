@@ -17,8 +17,12 @@ signal exit
 func _on_turn_button_pressed(source: BaseButton) -> void:
 	button_to_signal[source].emit()
 
-func focus():
-	%Execute.grab_focus()
+@onready var bt_array : Array[BaseButton] = [
+	%Execute, %End_turn, %Settings, %Save, %Exit
+]
+
+func focus(id := 0):
+	bt_array[id].grab_focus()
 	if BattleHandler.order_array.is_empty():
 		%Execute.disabled = true
 	else:

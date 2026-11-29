@@ -73,6 +73,10 @@ func name_submited(over_name : String = ""):
 
 func _on_back_bt_pressed() -> void:
 	hide()
+	if %Add_save_bt.visible:
+		if ObjectLink.map_ui != null:
+			ObjectLink.map_ui.save_grab_focus()
+			return
 	var main : Main_menu_UI = get_parent()
 	main.focus(main.last_bt_pressed)
 
@@ -119,6 +123,7 @@ func _on_visibility_changed() -> void:
 		in_save_menu = true
 	else:
 		in_save_menu = false
+
 
 
 

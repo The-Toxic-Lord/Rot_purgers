@@ -24,6 +24,11 @@ var stats : Array[Character_stats.stats] = [
 
 signal confirm
 
+var lb_keys : Array[String] = [
+	"STAT_HP_PR" ,"STAT_STR_PR", "STAT_DEF_PR", "STAT_ACC_PR",
+"STAT_SPD_PR", "STAT_JMP_PR", "STAT_MV_PR"
+]
+
 var char_stats : Character_stats
 var old_stats : Character_stats
 func load_char(char_node : Character_node):
@@ -107,16 +112,14 @@ func _on_slider_drag_ended(value_changed: bool, source: Slider) -> void:
 	char_stats.readjust_points = readjust_points
 	
 	var label : Label = labels[id]
-	var ii : int = label.text.find(":")
-	label.text = label.text.substr(0, ii + 2)
+	label.text = tr(lb_keys[id])
 	label.text += str(int(stat_value))
-	%Readjust_points.text = "Readjust points : " + str(readjust_points)
+	%Readjust_points.text = tr("READJ_PTS") + str(readjust_points)
 
 func _on_slider_value_changed(value: float, source: Range) -> void:
 	var id : int = sliders.find(source)
 	var label : Label = labels[id]
-	var ii : int = label.text.find(":")
-	label.text = label.text.substr(0, ii + 2)
+	label.text = tr(lb_keys[id])
 	label.text += str(int(value))
 	
 	var readjust_points : int = char_stats.readjust_points
@@ -132,7 +135,7 @@ func _on_slider_value_changed(value: float, source: Range) -> void:
 		6:
 			diff *= 5
 	readjust_points -= diff
-	%Readjust_points.text = "Readjust points : " + str(readjust_points)
+	%Readjust_points.text = tr("READJ_PTS") + str(readjust_points)
 
 func _on_confirm_bt_pressed() -> void:
 	hide()

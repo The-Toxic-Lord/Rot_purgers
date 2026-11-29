@@ -43,7 +43,7 @@ to do:
 	+- cutscenes
 	- fix double hit!
 	- шейдер для фона (rot stage)
-	- перевод
+	+- перевод
 	- добавить Нейро прыжок из ямы
 	- Rot spread on hit
 

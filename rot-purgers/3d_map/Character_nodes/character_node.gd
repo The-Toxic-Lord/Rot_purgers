@@ -243,7 +243,7 @@ select_zones : Array[Vector2i], map_boundary : Rect2i, map_cells : Dictionary[Ve
 		turn(move_to_direction[cell - prev_pos], true)
 		await self.direction_changed
 		current_direction = move_to_direction[cell - prev_pos]
-		await move_next(cell, terrain_map, map_cells)
+		await move_next(cell, terrain_map, map_cells, prev_pos)
 		prev_pos = map_pos
 	can_undo_move = true
 	char_animation.play("Idle")
@@ -306,18 +306,18 @@ func move_straight_check(target_cell : Vector2i, terrain_map : Dictionary[Vector
 prev_pos : Vector2i) -> bool:
 	if move_to_direction[target_cell - prev_pos] != current_direction:
 		return false
-	if terrain_map[map_pos].height != terrain_map[target_cell].height:
+	if terrain_map[prev_pos].height != terrain_map[target_cell].height:
 		return false
 	move_straight_list.append(target_cell)
 	map_pos = target_cell
 	return true
 
 func move_next(target_cell : Vector2i, terrain_map : Dictionary[Vector2i, Terrain_data],
-map_cells : Dictionary[Vector2i, Map_cell]):
-	if terrain_map[map_pos].height == terrain_map[target_cell].height:
+map_cells : Dictionary[Vector2i, Map_cell], prev_pos : Vector2i):
+	if terrain_map[prev_pos].height == terrain_map[target_cell].height:
 		await move_normal(map_cells[target_cell].position, 0.5, [target_cell])
 	else:
-		var height : int = terrain_map[target_cell].height - terrain_map[map_pos].height
+		var height : int = terrain_map[target_cell].height - terrain_map[prev_pos].height
 		if height >=-5 and height <= 5:
 			await move_step(map_cells[target_cell].position)
 		elif height > 0:

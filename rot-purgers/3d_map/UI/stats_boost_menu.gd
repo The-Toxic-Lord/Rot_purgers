@@ -42,14 +42,18 @@ func load_char(char_node : Character_node):
 		magic_cost += int(slider.value / slider.step)
 	set_magic_cost_label()
 
+var lb_keys : Array[String] = [
+	"STAT_HP_PR" ,"STAT_STR_PR", "STAT_DEF_PR", "STAT_ACC_PR",
+"STAT_SPD_PR", "STAT_JMP_PR", "STAT_MV_PR"
+]
+
 func set_label(id : int, value : int):
 	var label : Label = labels[id]
-	var ii : int = label.text.find(":")
-	label.text = label.text.substr(0, ii + 2)
+	label.text = tr(lb_keys[id])
 	label.text += str(value)
 
 func set_magic_cost_label():
-	%Cost.text = "Magic cost per turn : " +\
+	%Cost.text = tr("MGC_COST_BOOST") +\
 	 str(magic_cost)
 
 var magic_cost := 0

@@ -160,7 +160,7 @@ outline_size = 8
 [node name="Mad_mage" parent="." unique_id=607442515 instance=ExtResource("3_0la17")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Mad_mage/Armature" parent_id_path=PackedInt32Array(607442515, 985326926) index="0" unique_id=705978499]
+[node name="Skeleton3D" parent="Mad_mage/Armature" parent_id_path=PackedInt32Array(607442515, 1952651028) index="0" unique_id=758870393]
 bones/0/position = Vector3(0.79738224, 0.7467369, -0.74802613)
 bones/0/rotation = Quaternion(-0.5194856, 0.4388819, -0.5438441, 0.49168196)
 bones/1/position = Vector3(-1.0346949, 2.9754765, -1.5066954)

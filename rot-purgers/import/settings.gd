@@ -47,6 +47,7 @@ func update():
 func save_data():
 	var settings_save := Settings_save.new()
 	settings_save._settings = _settings
+	settings_save.lang = TranslationServer.get_locale()
 	ResourceSaver.save(settings_save, "user://settings.tres")
 	#menu.save._settings = _settings
 	#menu.save_data()
@@ -60,6 +61,7 @@ func load_settings():
 		%Master.value = _settings.master
 		%Music.value = _settings.music
 		%Sfx.value = _settings.sfx
+		#TranslationServer.set_locale(settings_save.lang)
 
 func grab():
 	%OptionButton.grab_focus()

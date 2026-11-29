@@ -72,7 +72,8 @@ func _validate_property(property: Dictionary) -> void:
 		if skill_type != skill_types.ANNIHILATION:
 			property.usage = PROPERTY_USAGE_NO_EDITOR
 	if property.name == "line_of_sight_check":
-		if skill_type != skill_types.ANNIHILATION and skill_type != skill_types.ATTACK:
+		if skill_type != skill_types.ANNIHILATION and skill_type != skill_types.ATTACK \
+		and skill_type != skill_types.ROT:
 			property.usage = PROPERTY_USAGE_NO_EDITOR
 	if property.name in ["rot_stage_add"]:
 		if skill_type != skill_types.ROT:

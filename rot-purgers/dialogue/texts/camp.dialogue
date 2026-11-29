@@ -335,3 +335,59 @@ Zaar: And who might it be? [ID:34aejkmspc04_79e3bd]
 
 Aven: There is a very small number of people who are capable of such a deed. But I find such speculations meaningless. We will find the answer at the end of this journey. [ID:34aejkmspc04_ecdb9b]
 => choose
+
+~ Zaar_tired
+Zaar: Argh. [ID:34aejkmspc04_a3c164]
+
+Elliot: You alright? You seem tired. [ID:34aejkmspc04_276b32]
+
+Zaar: I am tired. And hungry. I mean, how long have we been here? [ID:34aejkmspc04_dfbd0c]
+
+Alastor: If my calculations are correct, almost a week. It seems that you weren't able to fully grasp the spell of the frozen state. [ID:34aejkmspc04_4e10dd]
+
+Zaar: It's hard to always keep it in focus. How are you able to keep it up? [ID:34aejkmspc04_2ee2ba]
+
+Alastor: I have been using it constantly for the past two hundred years. [ID:34aejkmspc04_43c096]
+
+Zaar: What?! Why? Wait, how often do you eat? [ID:34aejkmspc04_37f0a8]
+
+Alastor: I usually don't. Only on special events and celebrations. [ID:34aejkmspc04_1e8172]
+
+Elliot: I eat only when I find a good drink. [ID:34aejkmspc04_2a755e]
+
+Zaar: You people are insane. But now I am curious. What about you Archchancellor? [ID:34aejkmspc04_e7f565]
+
+Aven: I made a vow long ago that I would eat again only when our greatest enemy was defeated. [ID:34aejkmspc04_1e319d]
+
+Zaar: And when was that? [ID:34aejkmspc04_1e8d58]
+
+Aven: More than four thousand years ago. [ID:34aejkmspc04_2ab9e9]
+
+Zaar: … But why? [ID:34aejkmspc04_faec9a]
+
+Aven: There were hard times. I could always sustain myself with magic. Why waste precious food on me when someone else is starving? That was the decision I made. [ID:34aejkmspc04_c37442]
+
+Aven: You should sleep. We will stay on guard. Rest properly, we still have a long road ahead of us. [ID:34aejkmspc04_8181ab]
+=> choose
+
+~ duty
+Zaar: This was quite an ordeal. [ID:34aejkmspc04_0b4cc3]
+
+Alastor: Indeed. But I think that we are not far from our destination. [ID:34aejkmspc04_87a3e0]
+
+Zaar: I wonder. Hmm … [ID:34aejkmspc04_bc9dfc]
+
+Elliot: What is it? [ID:34aejkmspc04_0748e1]
+
+Zaar: I just thought, how strange it is that we are here. [ID:34aejkmspc04_8d8f15]
+
+Aven: It is our duty. Our council's primary objective is to keep peace in this world. It is a sacred duty that was given to us by the one who watched over us for centuries. [ID:34aejkmspc04_26a9ec]
+
+Zaar: Saint? [ID:34aejkmspc04_9af234]
+
+Aven: No. The Goddess of Life. She was the one who created the beastman, your people, and the one who sheltered our ancestors after their folly. [ID:34aejkmspc04_811de1]
+
+Zaar: First time I've heard this story. And what happened to her? [ID:34aejkmspc04_235e9b]
+
+Aven: She was murdered … by the Empress. [ID:34aejkmspc04_c478a4]
+=> choose
