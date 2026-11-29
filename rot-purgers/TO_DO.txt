@@ -45,7 +45,7 @@ to do:
 	- шейдер для фона (rot stage)
 	+- перевод
 	- добавить Нейро прыжок из ямы
-	- Rot spread on hit
+	+ Rot spread on hit
 
 1.1 hard:
 	- better AI:

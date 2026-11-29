@@ -53,18 +53,6 @@ signal attack_finished
 signal animation_ended
 signal skill_animated
 
-var rot_stage : Dictionary[int, float] = {
-	0 : 0,
-	1 : 0.39,
-	2 : 0.62,
-	3 : 0.77
-}
-var rot_colors : Dictionary[int, Color] = {
-	0 : Color("39bc0000"),
-	1 : Color("39bc0063"),
-	2 : Color("0083179e"),
-	3 : Color("008317c4")
-}
 func set_rot(stage : int):
 	if material is ShaderMaterial:
 		material.set_shader_parameter("rot_stage", stage)

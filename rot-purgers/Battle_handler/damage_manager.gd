@@ -78,6 +78,10 @@ func deflect_check(target : Character_node, attacker : Character_node) -> Dictio
 		return {"deflector" : closest_char, "success" : true}
 	return {"success" : false}
 
+var rot_stage_to_spread : Array[float] = [
+	0.0, 0.1, 0.2, 0.4
+]
+
 func attack_damage(target : Character_node, attacker : Character_node):
 	attacker.attack(target.map_pos)
 	await attacker.attack_finished
@@ -99,6 +103,10 @@ func attack_damage(target : Character_node, attacker : Character_node):
 	else:
 		var damage : float = calc_atk_damage(target, attacker, acc_dmg_mod)
 		target.damage(damage, true)
+		if attacker.stats.rot_stage > 0:
+			var chance : float = rot_stage_to_spread[attacker.stats.rot_stage]
+			if randf() < chance:
+				target.change_rot(1)
 	await target.animation_ended
 	await get_tree().process_frame
 	order_ended.emit()
