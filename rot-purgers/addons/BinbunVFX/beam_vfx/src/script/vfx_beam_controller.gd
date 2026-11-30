@@ -3,6 +3,13 @@ extends Node3D
 
 class_name Beam_vfx
 
+@export_tool_button("search") var sr_bt = redo_vars
+
+func redo_vars():
+	_setup_effect()
+
+@export var materials : Array[ShaderMaterial] = []
+
 @onready var beam_start: MeshInstance3D = %BeamStart
 @onready var beam_pivot: Node3D = %BeamPivot
 @onready var beam_scalor: Node3D = %BeamScalor
@@ -62,6 +69,13 @@ var beam_end_particles : GPUParticles3D
 
 @export_group("Shape")
 
+@export var end_radius : float = 0.2:
+	set(v):
+		end_radius = v
+		if beam_end != null:
+			beam_end.mesh.radius = end_radius
+			beam_end.mesh.height = end_radius * 2.0
+
 @export var beam_radius : float = 0.2:
 	set(v):
 		beam_radius = v
@@ -70,9 +84,6 @@ var beam_end_particles : GPUParticles3D
 			beam_core.mesh.bottom_radius = beam_radius
 			beam_outer.mesh.top_radius = beam_radius + 0.05
 			beam_outer.mesh.bottom_radius = beam_radius + 0.05
-			
-			beam_end.mesh.radius = beam_radius + 0.2
-			beam_end.mesh.height = (beam_radius + 0.2) * 2.0
 			
 			beam_particles.process_material.emission_sphere_radius = beam_radius + 0.1
 
@@ -153,8 +164,6 @@ var beam_end_particles : GPUParticles3D
 			beam_end_particles.amount = end_amount
 
 @export_group("Follow")
-
-var materials : Array[ShaderMaterial] = []
 
 @export var preview : bool:
 	set(v):
@@ -322,37 +331,28 @@ func _set_buildup_amount() -> void:
 		beam_start.scale = Vector3(open_amount,open_amount,open_amount) + (Vector3(1.0,1.0,1.0) * pow(flash_amount, 0.5))
 
 func _setup_effect() -> void:
-	if !beam_pivot:
-		beam_pivot = $BeamPivot
-	if !beam_scalor:
-		beam_scalor = $BeamPivot/BeamScalor
-	if !beam_end_pivot:
-		beam_end_pivot = $BeamEndPivot
+	materials.clear()
+	beam_start = %BeamStart
+	beam_pivot = %BeamPivot
+	beam_scalor = %BeamScalor
+	beam_outer = %BeamOuter
+	beam_flare1 = %BeamFlare1
+	beam_flare2 = %BeamFlare2
+	beam_end_pivot = %BeamEndPivot
+	beam_end = %BeamEnd
 	
-	if !beam_core:
-		beam_core = $BeamPivot/BeamScalor/BeamCore
-		materials.append(beam_core.material_override)
-	if !beam_outer:
-		beam_outer = $BeamPivot/BeamScalor/BeamOuter
-		materials.append(beam_outer.material_override)
-	if !beam_start:
-		beam_start = $BeamStart
-		materials.append(beam_start.material_override)
-	if !beam_flare1:
-		beam_flare1 = $BeamPivot/BeamFlare1
-		materials.append(beam_flare1.material_override)
-	if !beam_flare2:
-		beam_flare2 = $BeamPivot/BeamFlare2
-		materials.append(beam_flare2.material_override)
-	if !beam_particles:
-		beam_particles = $BeamPivot/BeamParticles
-		materials.append(beam_particles.material_override)
-	if !beam_end:
-		beam_end = $BeamEndPivot/BeamEnd
-		materials.append(beam_end.material_override)
-	if !beam_end_particles:
-		beam_end_particles = $BeamEndPivot/BeamEndParticles
-		materials.append(beam_end_particles.material_override)
+	beam_core = %BeamCore
+	materials.append(beam_core.material_override)
+	beam_outer = %BeamOuter
+	materials.append(beam_outer.material_override)
+	materials.append(beam_start.material_override)
+	materials.append(beam_flare1.material_override)
+	materials.append(beam_flare2.material_override)
+	beam_particles = %BeamParticles
+	materials.append(beam_particles.material_override)
+	materials.append(beam_end.material_override)
+	beam_end_particles = %BeamEndParticles
+	materials.append(beam_end_particles.material_override)
 
 func _reset_pivot() -> void:
 	if beam_pivot and beam_scalor and beam_end_pivot:

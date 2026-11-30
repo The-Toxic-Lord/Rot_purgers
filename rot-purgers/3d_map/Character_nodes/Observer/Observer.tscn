@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ckmkqe73jj58e"]
 
-[ext_resource type="Script" uid="uid://bvdqnf7b8iwop" path="res://3d_map/Character_nodes/Scripts/Observer.gd" id="1_s5d3c"]
+[ext_resource type="Script" uid="uid://bvdqnf7b8iwop" path="res://3d_map/Character_nodes/Observer/Observer.gd" id="1_s5d3c"]
 [ext_resource type="Texture2D" uid="uid://c5f5mptu5chck" path="res://import/Eye.png" id="2_5iv8g"]
 [ext_resource type="Script" uid="uid://b8dhlp104lwd1" path="res://3d_map/Character_nodes/Observer/observer_model.gd" id="3_s5d3c"]
 [ext_resource type="ArrayMesh" uid="uid://dyothhl71cr5v" path="res://import/eye_cube.tres" id="4_3eg47"]

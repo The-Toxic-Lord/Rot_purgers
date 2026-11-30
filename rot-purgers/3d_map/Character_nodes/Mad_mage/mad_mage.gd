@@ -1,5 +1,9 @@
 extends Character_node
 
+class_name Mad_mage
+
+@onready var spell_start: Node3D = %Spell_start
+
 func animate_skill(skill_node : Skill_animation_3d):
 	await skill_node.animation_finished
 	char_animation.play("Spell_back")

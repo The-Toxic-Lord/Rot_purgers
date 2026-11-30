@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bgtd4e1nc1ya1"]
+
+[ext_resource type="Script" uid="uid://crdat8sunwkjo" path="res://3d_map/Animations/rot_ray/rot_ray.gd" id="1_ga1ee"]
+[ext_resource type="PackedScene" uid="uid://ck687ew7wqr4l" path="res://3d_map/Animations/rot_ray/rot_ray_beam.tscn" id="2_4iyq0"]
+
+[node name="Node3D" type="Node3D" unique_id=1332986243]
+script = ExtResource("1_ga1ee")
+
+[node name="BaseBeamVFX" parent="." unique_id=335639217 instance=ExtResource("2_4iyq0")]
+unique_name_in_owner = true
+visible = true

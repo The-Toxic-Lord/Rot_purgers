@@ -8,19 +8,6 @@
 [ext_resource type="Shader" uid="uid://dq3rqsr21ys4w" path="res://addons/BinbunVFX/beam_vfx/src/shader/beam_flare.gdshader" id="5_3tvn7"]
 [ext_resource type="Shader" uid="uid://jqylukwjbuo" path="res://addons/BinbunVFX/beam_vfx/src/shader/glow_particle.gdshader" id="6_gut48"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_2lygp"]
-render_priority = 0
-shader = ExtResource("2_v1dkf")
-shader_parameter/primary_color = Color(1, 1, 1, 1)
-shader_parameter/tertiary_color = Color(0.25, 0.25, 0.25, 1)
-shader_parameter/emission = 3.0
-shader_parameter/flash_amount = 0.0
-shader_parameter/flash_emission = 5.999999865888
-
-[sub_resource type="SphereMesh" id="SphereMesh_8nl8c"]
-radius = 0.3
-height = 0.6
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_a55gb"]
 render_priority = 0
 shader = ExtResource("3_5cohp")
@@ -32,15 +19,6 @@ shader_parameter/pulse_strength = 0.0
 shader_parameter/pulse_frequency = 30.0
 shader_parameter/open_amount = 1.0
 shader_parameter/speed_scale = 1.0
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_16tsm"]
-top_radius = 0.2
-bottom_radius = 0.2
-height = 1.0
-radial_segments = 32
-rings = 64
-cap_top = false
-cap_bottom = false
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_q6okr"]
 
@@ -62,14 +40,14 @@ shader_parameter/open_amount = 1.0
 shader_parameter/speed_scale = 1.0
 shader_parameter/edge_softness = 0.5
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_2virs"]
-top_radius = 0.25
-bottom_radius = 0.25
-height = 1.0
-radial_segments = 32
-rings = 64
-cap_top = false
-cap_bottom = false
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2lygp"]
+render_priority = 0
+shader = ExtResource("2_v1dkf")
+shader_parameter/primary_color = Color(1, 1, 1, 1)
+shader_parameter/tertiary_color = Color(0.25, 0.25, 0.25, 1)
+shader_parameter/emission = 3.0
+shader_parameter/flash_amount = 0.0
+shader_parameter/flash_emission = 5.999999865888
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1ivtj"]
 render_priority = 0
@@ -86,12 +64,6 @@ shader_parameter/open_amount = 1.0
 shader_parameter/speed_scale = 1.0
 shader_parameter/edge_softness = 0.5
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_vqjau"]
-top_radius = 0.3
-bottom_radius = 0.36
-height = 2.1
-cap_bottom = false
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_resw7"]
 render_priority = 0
 shader = ExtResource("5_3tvn7")
@@ -107,17 +79,54 @@ shader_parameter/open_amount = 1.0
 shader_parameter/speed_scale = 1.0
 shader_parameter/edge_softness = 0.5
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_svpl7"]
-top_radius = 0.3
-bottom_radius = 0.51
-height = 1.1
-cap_bottom = false
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_af72l"]
 render_priority = 0
 shader = ExtResource("6_gut48")
 shader_parameter/tertiary_color = Color(0, 0, 0, 1)
 shader_parameter/emission = 3.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pe1wu"]
+render_priority = 0
+shader = ExtResource("2_v1dkf")
+shader_parameter/primary_color = Color(0, 0, 0, 1)
+shader_parameter/tertiary_color = Color(0, 0, 0, 1)
+shader_parameter/emission = 3.0
+shader_parameter/flash_amount = 0.999999977648
+shader_parameter/flash_emission = 3.999999910592
+
+[sub_resource type="SphereMesh" id="SphereMesh_8nl8c"]
+radius = 0.3
+height = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_16tsm"]
+top_radius = 0.2
+bottom_radius = 0.2
+height = 1.0
+radial_segments = 32
+rings = 64
+cap_top = false
+cap_bottom = false
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2virs"]
+top_radius = 0.25
+bottom_radius = 0.25
+height = 1.0
+radial_segments = 32
+rings = 64
+cap_top = false
+cap_bottom = false
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vqjau"]
+top_radius = 0.3
+bottom_radius = 0.36
+height = 2.1
+cap_bottom = false
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_svpl7"]
+top_radius = 0.3
+bottom_radius = 0.51
+height = 1.1
+cap_bottom = false
 
 [sub_resource type="Curve" id="Curve_xbck7"]
 
@@ -163,15 +172,6 @@ scale_curve = SubResource("CurveTexture_f0cyr")
 radius = 0.03
 height = 0.2
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_pe1wu"]
-render_priority = 0
-shader = ExtResource("2_v1dkf")
-shader_parameter/primary_color = Color(0, 0, 0, 1)
-shader_parameter/tertiary_color = Color(0, 0, 0, 1)
-shader_parameter/emission = 3.0
-shader_parameter/flash_amount = 0.999999977648
-shader_parameter/flash_emission = 3.999999910592
-
 [sub_resource type="SphereMesh" id="SphereMesh_tds3u"]
 radius = 0.4
 height = 0.8
@@ -207,6 +207,7 @@ radius = 0.1
 
 [node name="BaseBeamVFX" type="Node3D" unique_id=335639217 node_paths=PackedStringArray("audio_start", "audio_mid", "audio_end")]
 script = ExtResource("1_q6okr")
+materials = Array[ShaderMaterial]([SubResource("ShaderMaterial_a55gb"), SubResource("ShaderMaterial_anw6r"), SubResource("ShaderMaterial_2lygp"), SubResource("ShaderMaterial_1ivtj"), SubResource("ShaderMaterial_resw7"), SubResource("ShaderMaterial_af72l"), SubResource("ShaderMaterial_pe1wu"), SubResource("ShaderMaterial_pe1wu")])
 audio_start = NodePath("AudioStart")
 audio_mid = NodePath("BeamPivot/BeamScalor/AudioMid")
 audio_end = NodePath("BeamEndPivot/AudioEnd")

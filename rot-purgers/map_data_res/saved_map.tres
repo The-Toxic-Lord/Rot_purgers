@@ -4,12 +4,15 @@
 [ext_resource type="Script" path="res://Skills/skill_base.gd" id="2_j7tpd"]
 [ext_resource type="Script" path="res://Map_editor/map_object.gd" id="2_ys7s5"]
 [ext_resource type="Texture2D" path="res://import/check_button_2.png" id="3_alebe"]
-[ext_resource type="Resource" path="res://Skills/Skill_res/Charge.tres" id="3_fftg7"]
+[ext_resource type="Resource" path="res://Skills/Skill_res/enemy_skills/Rot ray.tres" id="3_e7og5"]
 [ext_resource type="Script" path="res://map_data_res/map_data.gd" id="4_2qeye"]
-[ext_resource type="Texture2D" path="res://aseprite_stuff/Crawler.png" id="4_8vpye"]
+[ext_resource type="Resource" path="res://Skills/Skill_res/enemy_skills/Rot blast.tres" id="4_jyd4h"]
 [ext_resource type="Texture2D" path="res://import/check_button.png" id="4_ys7s5"]
 [ext_resource type="Script" path="res://data/terrain_data.gd" id="5_j7tpd"]
+[ext_resource type="Resource" path="res://Skills/Skill_res/enemy_skills/Rot_rook.tres" id="5_rm0aw"]
 [ext_resource type="Material" path="res://3d_map/map_cell_materials/cave_floor.tres" id="6_3mwm5"]
+[ext_resource type="Resource" path="res://Skills/Skill_res/enemy_skills/Rot_bishop.tres" id="6_5f6kb"]
+[ext_resource type="Texture2D" path="res://dialogue/char_sprites/Neiro.png" id="7_34nle"]
 [ext_resource type="Texture2D" path="res://3d_map/map_cell_materials/material_textures/Stone_11-128x128.png" id="7_kqyk2"]
 [ext_resource type="Texture2D" path="res://3d_map/map_cell_materials/material_textures/Texture_128x128_11.png" id="7_to1fk"]
 [ext_resource type="Resource" path="res://data/Player_chars_data/Alastor.tres" id="8_kqyk2"]
@@ -23,86 +26,15 @@
 
 [sub_resource type="Resource" id="Resource_kqj3p"]
 script = ExtResource("1_bwvuj")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("4_8vpye")
-max_health = 10
-max_magic = 0
-strength = 60
-defence = 30
-accuracy = 90
-speed = 40
-move_speed = 5
-jump_height = 10
-counter = 0
-trigger_distance = 10
-rot_stage = 3
-node_UID = "uid://dunq80ub3v1jk"
-potential_skills = Array[ExtResource("2_j7tpd")]([ExtResource("3_fftg7")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_ut7on"]
-script = ExtResource("1_bwvuj")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("4_8vpye")
-max_health = 10
-max_magic = 0
-strength = 60
-defence = 30
-accuracy = 90
-speed = 40
-move_speed = 5
-jump_height = 10
-counter = 0
-trigger_distance = 10
-rot_stage = 3
-node_UID = "uid://dunq80ub3v1jk"
-potential_skills = Array[ExtResource("2_j7tpd")]([ExtResource("3_fftg7")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_xrcp1"]
-script = ExtResource("1_bwvuj")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("4_8vpye")
-max_health = 10
-max_magic = 0
-strength = 60
-defence = 30
-accuracy = 90
-speed = 40
-move_speed = 5
-jump_height = 10
-counter = 0
-trigger_distance = 10
-rot_stage = 3
-node_UID = "uid://dunq80ub3v1jk"
-potential_skills = Array[ExtResource("2_j7tpd")]([ExtResource("3_fftg7")])
-metadata/_custom_type_script = "uid://by1rq468n504l"
-
-[sub_resource type="Resource" id="Resource_c1rlt"]
-script = ExtResource("1_bwvuj")
-name = "Crawler"
-char_class = "Servant"
-age = 3
-sprite = ExtResource("4_8vpye")
-max_health = 10
-max_magic = 0
-strength = 60
-defence = 30
-accuracy = 90
-speed = 40
-move_speed = 5
-jump_height = 10
-counter = 0
-trigger_distance = 10
-rot_stage = 3
-node_UID = "uid://dunq80ub3v1jk"
-potential_skills = Array[ExtResource("2_j7tpd")]([ExtResource("3_fftg7")])
+name = "Neiro"
+char_class = "Mage"
+age = 4358
+sprite = ExtResource("7_34nle")
+immune_to_rot = true
+node_UID = "uid://dyctrkv6gr2dx"
+AI_type = 7
+skills = Array[ExtResource("2_j7tpd")]([ExtResource("3_e7og5"), ExtResource("4_jyd4h"), ExtResource("5_rm0aw"), ExtResource("6_5f6kb")])
+spawn_node_UUID = "uid://bkwt1lvhkpr71"
 metadata/_custom_type_script = "uid://by1rq468n504l"
 
 [sub_resource type="Resource" id="Resource_ys7s5"]
@@ -754,10 +686,7 @@ Vector2i(16, 14): SubResource("Resource_ba3oo"),
 Vector2i(17, 14): SubResource("Resource_iw8j3")
 })
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_bwvuj")]({
-Vector2i(12, 14): SubResource("Resource_c1rlt"),
-Vector2i(13, 13): SubResource("Resource_kqj3p"),
-Vector2i(13, 15): SubResource("Resource_xrcp1"),
-Vector2i(14, 14): SubResource("Resource_ut7on")
+Vector2i(17, 12): SubResource("Resource_kqj3p")
 })
 magic_cost_adjustment = 1.8
 next_map_path = "res://map_data_res/saved_map.tres"

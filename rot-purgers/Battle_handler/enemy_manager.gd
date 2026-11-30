@@ -771,6 +771,7 @@ func handle_Neiro(enemy : Character_node):
 				var chosen_possibility := find_best_further_possibility(best_possibilities)
 				skill_possibility_to_order(chosen_possibility, move_cells, enemy)
 				enemy_plan_finished.emit()
+				return
 	
 	if !attack_possibilities.is_empty():
 		#ADD hard seek for better hit chance
