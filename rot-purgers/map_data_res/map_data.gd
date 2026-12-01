@@ -11,7 +11,7 @@ class_name Map_data
 
 
 
-@export var music : AudioStream
+@export var music : Array[AudioStream] = []
 enum map_end_conditions { ENEMY, DOOR }
 @export var end_condition : map_end_conditions
 @export var magic_cost_adjustment : float = 1.0

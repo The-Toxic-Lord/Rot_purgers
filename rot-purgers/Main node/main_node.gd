@@ -39,8 +39,8 @@ func _on_load_pressed() -> void:
 
 var temp_save : Game_save
 func load_save(save_name : String):
+	SoundHandler.music_turn_down()
 	await transition_start()
-	SoundHandler.stop_music()
 	if background != null:
 		background.queue_free()
 	if map_generator != null:
@@ -71,8 +71,8 @@ func load_scene_path(path : String, extra_data = null):
 	if working:
 		return
 	working = true
+	SoundHandler.music_turn_down()
 	await transition_start()
-	SoundHandler.stop_music()
 	%Main_menu.hide_menu()
 	if background != null:
 		background.queue_free()
@@ -94,8 +94,6 @@ func load_scene_path(path : String, extra_data = null):
 		map_generator = new_map_gen
 		map_generator.show()
 		await transition_end()
-		if map_data.music != null:
-			SoundHandler.play_music(map_data.music)
 	elif map_data is PackedScene:
 		var new_cutscene : Cutscene = map_data.instantiate()
 		new_cutscene.hide()
@@ -105,6 +103,8 @@ func load_scene_path(path : String, extra_data = null):
 		if cutscene != null:
 			cutscene.queue_free()
 		cutscene = new_cutscene
+		if SoundHandler.check_turn_down():
+			await SoundHandler.turn_complete
 		cutscene.start_cutscene(extra_data)
 		await cutscene.load_finished
 		cutscene.show()

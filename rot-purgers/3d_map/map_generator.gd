@@ -85,7 +85,14 @@ func load_map(map : Map_data):
 	else:
 		activate_controlls()
 	
+	load_music()
 	map_loaded.emit()
+
+func load_music():
+	if map_data.music.size() == 1:
+		SoundHandler.play_music(map_data.music[0])
+	elif map_data.music.size() == 2:
+		SoundHandler.play_music_intro_loop(map_data.music[0], map_data.music[1])
 
 func load_static_stuff(map : Map_data):
 	await calculate_boundary()
@@ -1034,6 +1041,8 @@ func load_save(game_save : Game_save):
 	BattleHandler.order_array = game_save.orders
 	%Camera_position.set_process(true)
 	active = true
+	
+	load_music()
 	map_loaded.emit()
 
 func load_chars(game_save : Game_save):

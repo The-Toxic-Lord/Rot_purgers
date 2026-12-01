@@ -35,7 +35,6 @@ func start_cutscene(_extra_data = null):
 	await get_tree().process_frame
 	bind_objects()
 	load_finished.emit()
-	SoundHandler.stop_music()
 	if !music.is_empty():
 		SoundHandler.play_music(music[0])
 	if player != null:
@@ -70,7 +69,6 @@ func load_save(game_save : Game_save):
 	await get_tree().process_frame
 	DialogueBalloon.load_str(game_save.line_id)
 	DialogueBalloon.show()
-	SoundHandler.stop_music()
 	if music != null:
 		play_music(game_save.music_id)
 

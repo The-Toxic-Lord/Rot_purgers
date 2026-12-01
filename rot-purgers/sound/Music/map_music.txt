@@ -30,7 +30,7 @@ order:
 	M : Tower									Aaron Krogh - 1-10 162-A - Pre-Boss Battle Tension (Loop)
 	C : Final push								alkakrab - Dark Ambient 4
 	C : Mad mage 								Eric the funny barron - Dark Lord first part
-	M : Mad mage								Eric the funny barron - Dark Lord make transition
+	M : Mad mage								alkakrab - 2 Shadowforge Convergence
 	C : Victory									alkakrab - 1 - Whispers of the Eldertree
 	
 	C : Defeat									alkakrab - Dark Ambient 4
@@ -43,7 +43,9 @@ order:
 	C : Aftermatch								alkakrab - Dark Ambient 4
 
 
-
+tutorial										koichi miruta - [5kAL_Dc-KqA]
+defeat sfx										alkakrab - Fx 3
+victory sfx										
 
 
 
