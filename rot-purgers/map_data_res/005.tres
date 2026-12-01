@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="5_jvmv2"]
 [ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="5_uq42d"]
 [ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="6_64l44"]
+[ext_resource type="AudioStream" uid="uid://bhw232e4ayqvu" path="res://sound/Music/koichi miruta/[8B2ICq791OI]【魔王魂公式】フリーBGM素材 廃墟を探索 サイバー19.ogg" id="6_mhfee"]
 [ext_resource type="Material" uid="uid://c27l174y6lnwi" path="res://3d_map/map_cell_materials/tile_floor.tres" id="7_122r7"]
 [ext_resource type="Texture2D" uid="uid://cykqggsfoqhqp" path="res://3d_map/map_cell_materials/material_textures/Tile_25-128x128.png" id="8_3ebdj"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="8_7qrh5"]
@@ -2752,6 +2753,7 @@ Vector2i(28, 8): SubResource("Resource_noin2"),
 Vector2i(28, 9): SubResource("Resource_yih0h"),
 Vector2i(28, 14): SubResource("Resource_qu1ty")
 })
+music = Array[AudioStream]([ExtResource("6_mhfee")])
 magic_cost_adjustment = 1.6
 text_data = ExtResource("17_7qrh5")
 text_cue = "map_005"

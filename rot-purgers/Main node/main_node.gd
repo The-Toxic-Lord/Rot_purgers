@@ -43,11 +43,8 @@ func load_save(save_name : String):
 	await transition_start()
 	if background != null:
 		background.queue_free()
-	if map_generator != null:
-		map_generator.queue_free()
-	if cutscene != null:
-		cutscene.queue_free()
-		DialogueBalloon.hide()
+	clear_scene()
+	DialogueBalloon.hide()
 	var save = ResourceLoader.load("user://saves/" + save_name + ".tres", "", ResourceLoader.CACHE_MODE_IGNORE_DEEP)
 	await GlobalData.load_save(save)
 	match save.save_type:
@@ -73,6 +70,7 @@ func load_scene_path(path : String, extra_data = null):
 	working = true
 	SoundHandler.music_turn_down()
 	await transition_start()
+	clear_scene()
 	%Main_menu.hide_menu()
 	if background != null:
 		background.queue_free()
@@ -87,10 +85,6 @@ func load_scene_path(path : String, extra_data = null):
 		add_child(new_map_gen)
 		new_map_gen.load_map(map_data)
 		await new_map_gen.map_loaded
-		if map_generator != null:
-			map_generator.queue_free()
-		if cutscene != null:
-			cutscene.queue_free()
 		map_generator = new_map_gen
 		map_generator.show()
 		await transition_end()
@@ -98,10 +92,6 @@ func load_scene_path(path : String, extra_data = null):
 		var new_cutscene : Cutscene = map_data.instantiate()
 		new_cutscene.hide()
 		add_child(new_cutscene)
-		if map_generator != null:
-			map_generator.queue_free()
-		if cutscene != null:
-			cutscene.queue_free()
 		cutscene = new_cutscene
 		if SoundHandler.check_turn_down():
 			await SoundHandler.turn_complete
@@ -110,6 +100,12 @@ func load_scene_path(path : String, extra_data = null):
 		cutscene.show()
 		await transition_end()
 	working = false
+
+func clear_scene():
+	if map_generator != null:
+		map_generator.queue_free()
+	if cutscene != null:
+		cutscene.queue_free()
 
 func load_background():
 	background = load("uid://cc2fywiyu0mah").instantiate()

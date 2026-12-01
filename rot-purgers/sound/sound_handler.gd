@@ -16,7 +16,7 @@ func _ready() -> void:
 func play_damage():
 	damage_player.play()
 
-func play_music(music : AudioStream, sound_db := 0):
+func play_music(music : AudioStream, sound_db := 0, time := 0.5):
 	if music_player.stream == music:
 			return
 	music_player.stream = music
@@ -25,9 +25,9 @@ func play_music(music : AudioStream, sound_db := 0):
 		turn_down_tween.kill()
 	await get_tree().process_frame
 	if music_to_db.has(path) and sound_db == 0:
-		music_turn_up(music_to_db[path])
+		music_turn_up(music_to_db[path], time)
 	else:
-		music_turn_up(sound_db)
+		music_turn_up(sound_db, time)
 	music_player.play()
 	last_stream = music
 
@@ -37,7 +37,7 @@ func stop_music(stream := last_stream):
 
 var turn_down_tween : Tween
 signal turn_complete
-func music_turn_down(time := 2.5):
+func music_turn_down(time := 1.5):
 	turn_down_tween = create_tween()
 	turn_down_tween.tween_property(music_player, "volume_db", -60, time)
 	turn_down_tween.tween_callback(stop_music.bind(last_stream))

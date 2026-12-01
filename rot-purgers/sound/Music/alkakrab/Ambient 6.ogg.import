@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/Ambient 6.ogg-34054a7a83b54e99d977a533c954631
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4

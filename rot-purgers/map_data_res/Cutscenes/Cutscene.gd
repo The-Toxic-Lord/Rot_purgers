@@ -88,9 +88,12 @@ func make_camera_current(id : int):
 func play_sfx(sfx : AudioStream, sound_db := 0):
 	SoundHandler.play_sfx(sfx, sound_db)
 
-func play_music(music_id : int, sound_db := 0):
+func play_music(music_id : int, sound_db := 0, time := 1.0):
 	current_music_id = music_id
-	SoundHandler.play_music(music[music_id], sound_db)
+	SoundHandler.play_music(music[music_id], sound_db, time)
+
+func Sh_TMD(time := 1.0):
+	SoundHandler.music_turn_down(time)
 
 func play_animation(anim_name : String):
 	player.play(anim_name)

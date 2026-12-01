@@ -11,6 +11,7 @@
 [ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="6_vjpvs"]
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="6_xw8wd"]
 [ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="7_bkgsn"]
+[ext_resource type="AudioStream" uid="uid://dc516g15tuvgw" path="res://sound/Music/Spellbound MP3.mp3" id="7_d0qoo"]
 [ext_resource type="Material" uid="uid://c27l174y6lnwi" path="res://3d_map/map_cell_materials/tile_floor.tres" id="8_3usr4"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="9_3usr4"]
 [ext_resource type="Texture2D" uid="uid://cykqggsfoqhqp" path="res://3d_map/map_cell_materials/material_textures/Tile_25-128x128.png" id="9_fnpjt"]
@@ -844,6 +845,7 @@ Vector2i(7, 10): SubResource("Resource_7r72f"),
 Vector2i(11, 6): SubResource("Resource_5prkr"),
 Vector2i(11, 15): SubResource("Resource_d0qoo")
 })
+music = Array[AudioStream]([ExtResource("7_d0qoo")])
 magic_cost_adjustment = 1.8
 text_data = ExtResource("18_fnpjt")
 text_cue = "map_006"

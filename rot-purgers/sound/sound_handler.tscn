@@ -7,7 +7,10 @@
 [node name="Sound_handler" type="Node" unique_id=1527645248]
 script = ExtResource("1_dbx84")
 music_to_db = Dictionary[String, int]({
+"res://sound/Music/Aaron Krogh/09 309 - Desert Battle.mp3": -6,
 "res://sound/Music/Dark Procession OGG.ogg": -18,
+"res://sound/Music/Eric the Funny Baron/Dark Lord part_1.ogg": -6,
+"res://sound/Music/Eric the Funny Baron/Dark Lord part_2.ogg": -12,
 "res://sound/Music/Eric the Funny Baron/Dark Lord.ogg": -18,
 "res://sound/Music/Eric the Funny Baron/Echoes of the Past.ogg": -6,
 "res://sound/Music/Eric the Funny Baron/Neculai's Shadows.ogg": -12,

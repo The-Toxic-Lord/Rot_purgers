@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_djnl5"]
 [ext_resource type="Resource" uid="uid://dsbe0eog177ex" path="res://dialogue/texts/custcenes_small.dialogue" id="2_djnl5"]
+[ext_resource type="AudioStream" uid="uid://bfmng7yschtqw" path="res://sound/Music/alkakrab/Dark 2.ogg" id="3_gef82"]
 [ext_resource type="PackedScene" uid="uid://b57jse1cfeshi" path="res://3d_map/map_cell.tscn" id="3_ryep6"]
 [ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="3_vdr65"]
 [ext_resource type="Texture2D" uid="uid://cas4qsfild2do" path="res://3d_map/map_cell_materials/material_textures/Horror_Stone_02-128x128.png" id="4_gef82"]
@@ -931,6 +932,7 @@ script = ExtResource("1_djnl5")
 text_data = ExtResource("2_djnl5")
 player = NodePath("AnimationPlayer")
 next_map_path = "uid://cn0yh7eofq5xa"
+music = Array[AudioStream]([ExtResource("3_gef82")])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2141279964]
 environment = ExtResource("3_vdr65")

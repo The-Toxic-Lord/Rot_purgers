@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/Dark 2.ogg-c9ef9616cf6ffc9e1075e83f7cdd1b23.o
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4

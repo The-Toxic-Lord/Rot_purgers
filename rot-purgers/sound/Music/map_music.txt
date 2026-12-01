@@ -1,50 +1,50 @@
 
 order:
-	C : Elliot and Alastor meet					alkakrab - Ambience 2
-	C : E and AL talk about magic				alkakrab - Ambience 2
-	M : Crawlers - pre_01						Darren Curtis - Inside The Tomb
-	M : Rot crawlers - pre_02					Darren Curtis - Inside The Tomb
-	M : Crystal dude - pre_03					FarBeyond Studio - Of Far Different Nature - Windfish (CC-BY 4.0)
-	C : AL and E decide to go back				alkakrab - Dark Ambient 1
-	C : AL and E meet with AV and Z				alkakrab - Ambient 6
-	C : team near fissure						alkakrab - Ambience 2
-	M : Rot crawlers - 001						Aaron Krogh - 2-06 29 - Anticipation
-	M : lieutenant - 002						Aaron Krogh - 3-17 55-A - Darkness
-	C : camp_1									alkakrab - Dark Ambient 1
-	lesson AL 1									alkakrab - Ambience 5
-	M : Crystal dudes - 003						FarBeyond Studio - Of Far Different Nature - Windfish (CC-BY 4.0)
-	C : repulsion resistance					alkakrab - Dark 2
-	lesson AL 2									alkakrab - Ambience 5
-	M : crystal dudes + shapes - 004			FarBeyond Studio - Of Far Different Nature - Windfish (CC-BY 4.0)
-	C : Why are we even here?					alkakrab - Dark Ambient 1
-	lesson EL 1									alkakrab - Ambience 3
-	M : floating platforms - 005				koichi miruta - [8B2ICq791OI]
-	C : What is Rot								alkakrab - Dark Ambient 1
-	lesson EL 2									alkakrab - Ambience 3
-	M : Observers - 006							Darren Curtis - Spellbound
-	C : Z is tired								alkakrab - Dark Ambient 1
-	lesson AV 1									alkakrab - Ambience 4
-	M : ALL enemies - 007						Aaron Krogh - 09 309 - Desert Battle
-	C : Duty									alkakrab - Dark Ambient 1
-	lesson AV 2									alkakrab - Ambience 4
-	M : Tower									Aaron Krogh - 1-10 162-A - Pre-Boss Battle Tension (Loop)
-	C : Final push								alkakrab - Dark Ambient 4
-	C : Mad mage 								Eric the funny barron - Dark Lord first part
-	M : Mad mage								alkakrab - 2 Shadowforge Convergence
-	C : Victory									alkakrab - 1 - Whispers of the Eldertree
+	C : Elliot and Alastor meet					alkakrab - Ambience 2+
+	C : E and AL talk about magic				alkakrab - Ambience 2+
+	M : Crawlers - pre_01						Darren Curtis - Inside The Tomb+
+	M : Rot crawlers - pre_02					Darren Curtis - Inside The Tomb+
+	M : Crystal dude - pre_03					FarBeyond Studio - Windfish (CC-BY 4.0)+
+	C : AL and E decide to go back				alkakrab - Dark Ambient 1+
+	C : AL and E meet with AV and Z				alkakrab - Ambient 6+
+	C : team near fissure						alkakrab - Ambience 2+
+	M : Rot crawlers - 001						Aaron Krogh - 2-06 29 - Anticipation+
+	M : lieutenant - 002						Aaron Krogh - 3-17 55-A - Darkness+
+	C : camp_1									alkakrab - Dark Ambient 1+
+	lesson AL 1									alkakrab - Ambience 5+
+	M : Crystal dudes - 003						FarBeyond Studio - Windfish (CC-BY 4.0)+
+	C : repulsion resistance					alkakrab - Dark 2+
+	lesson AL 2									alkakrab - Ambience 5+
+	M : crystal dudes + shapes - 004			FarBeyond Studio - Windfish (CC-BY 4.0)+
+	C : Why are we even here? The Sleeper		alkakrab - Dark Ambient 1+
+	lesson EL 1									alkakrab - Ambience 3+
+	M : floating platforms - 005				koichi miruta - [8B2ICq791OI]+
+	C : What is Rot								alkakrab - Dark Ambient 1+
+	lesson EL 2									alkakrab - Ambience 3+
+	M : Observers - 006							Darren Curtis - Spellbound+
+	C : Z is tired								alkakrab - Dark Ambient 1+
+	lesson AV 1									alkakrab - Ambience 4+
+	M : ALL enemies - 007						Aaron Krogh - 09 309 - Desert Battle+
+	C : Duty									alkakrab - Dark Ambient 1+
+	lesson AV 2									alkakrab - Ambience 4+
+	M : Tower									Aaron Krogh - 1-10 162-A - Pre-Boss Battle Tension (Loop)+
+	C : Final push								alkakrab - Dark Ambient 4+
+	C : Mad mage 								Eric the funny barron - Dark Lord first part+
+	M : Mad mage								alkakrab - 2 Shadowforge Convergence+
+	C : Victory									alkakrab - 1 - Whispers of the Eldertree+
 	
-	C : Defeat									alkakrab - Dark Ambient 4
-	C : Evelyn wakes up							alkakrab - Dark Ambient 4
-	C : Evelyn finds fissure					alkakrab - Ambience 2
-	M : Rot crawlers							Eric the funny barron - Neculai's Shadows
-	M : Crystal dudes and shapes				Eric the funny barron - Neculai's Shadows
-	M : Tower									Eric the funny barron - Neculai's Shadows
-	C : Evelyn kills Mad mage					
-	C : Aftermatch								alkakrab - Dark Ambient 4
+	C : Defeat									alkakrab - Dark Ambient 4+
+	C : Evelyn wakes up							alkakrab - Dark Ambient 4+
+	C : Evelyn finds fissure					alkakrab - Ambience 2+
+	M : Rot crawlers							Eric the funny barron - Neculai's Shadows+
+	M : Crystal dudes and shapes				Eric the funny barron - Neculai's Shadows+
+	M : Tower									Eric the funny barron - Neculai's Shadows+
+	C : Evelyn kills Mad mage					Eric the Funny Baron - Dark Lord | split+
+	C : Aftermatch								alkakrab - Dark Ambient 4+
 
 
-tutorial										koichi miruta - [5kAL_Dc-KqA]
-defeat sfx										alkakrab - Fx 3
+tutorial										koichi miruta - [5kAL_Dc-KqA]+
+defeat sfx										alkakrab - Fx 3+
 victory sfx										
 
 

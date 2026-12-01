@@ -4,9 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://b57jse1cfeshi" path="res://3d_map/map_cell.tscn" id="2_41mlh"]
 [ext_resource type="Resource" uid="uid://be4c3d3vnci72" path="res://dialogue/texts/mad_mage.dialogue" id="2_gnan7"]
 [ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="3_3iggx"]
+[ext_resource type="AudioStream" uid="uid://ddyyxkysd323q" path="res://sound/Music/alkakrab/Dark Ambient 4.ogg" id="3_e3f3j"]
 [ext_resource type="Texture2D" uid="uid://cykqggsfoqhqp" path="res://3d_map/map_cell_materials/material_textures/Tile_25-128x128.png" id="3_gnan7"]
 [ext_resource type="Material" uid="uid://c27l174y6lnwi" path="res://3d_map/map_cell_materials/tile_floor.tres" id="4_3iggx"]
+[ext_resource type="AudioStream" uid="uid://djn1st6s4o0vv" path="res://sound/Music/alkakrab/1 - Whispers of the Eldertree.ogg" id="4_mbw6q"]
 [ext_resource type="ArrayMesh" uid="uid://yobxpbt374w4" path="res://Workshop/floor_mesh.tres" id="5_0p6e6"]
+[ext_resource type="AudioStream" uid="uid://d28m8samir1a4" path="res://sound/Music/Eric the Funny Baron/Dark Lord part_1.ogg" id="5_uvyb4"]
+[ext_resource type="AudioStream" uid="uid://gg82gv8mq75h" path="res://sound/Music/Eric the Funny Baron/Dark Lord part_2.ogg" id="6_ern5q"]
 [ext_resource type="PackedScene" uid="uid://c7amneiqfibus" path="res://import/spawner_node.tscn" id="6_fd1x0"]
 [ext_resource type="PackedScene" uid="uid://5wbdacpqkmuy" path="res://blender_models/Chars/Alastor.glb" id="7_d4314"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="8_r54y2"]
@@ -587,9 +591,15 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(5),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 1.1, 5),
+"transitions": PackedFloat32Array(1, 1, 1),
 "values": [{
+"args": [1.0],
+"method": &"Sh_TMD"
+}, {
+"args": [2, 0, 1.0],
+"method": &"play_music"
+}, {
 "args": ["evelyn_and_mad_mage"],
 "method": &"start_dialogue"
 }]
@@ -855,9 +865,12 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(2),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [0, 0, 1.0],
+"method": &"play_music"
+}, {
 "args": ["evelyn_and_group"],
 "method": &"start_dialogue"
 }]
@@ -2126,7 +2139,7 @@ tracks/23/keys = {
 
 [sub_resource type="Animation" id="Animation_ern5q"]
 resource_name = "evelyn_kill"
-length = 1.75
+length = 2.0
 tracks/0/type = "method"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -2134,9 +2147,12 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(1.75),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(1, 2),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [1.0],
+"method": &"Sh_TMD"
+}, {
 "args": ["evelyn_group"],
 "method": &"play_animation"
 }]
@@ -2421,9 +2437,12 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(5),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [3, 0, 1.0],
+"method": &"play_music"
+}, {
 "args": ["evelyn_knife_in"],
 "method": &"start_dialogue"
 }]
@@ -3265,9 +3284,12 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(3),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(2, 3),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [1, 0, 1.0],
+"method": &"play_music"
+}, {
 "args": ["mad_mage_loss_2"],
 "method": &"start_dialogue"
 }]
@@ -3713,9 +3735,12 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(3),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [2, 0, 1.0],
+"method": &"play_music"
+}, {
 "args": ["mad_mage_001"],
 "method": &"start_dialogue"
 }]
@@ -5878,6 +5903,7 @@ text_data = ExtResource("2_gnan7")
 player = NodePath("AnimationPlayer")
 chars = [NodePath("Alastor"), NodePath("Aven"), NodePath("Elliot"), NodePath("Mad_mage"), NodePath("Zaar"), NodePath("Evelyn")]
 cameras = [NodePath("Camera3D")]
+music = Array[AudioStream]([ExtResource("3_e3f3j"), ExtResource("4_mbw6q"), ExtResource("5_uvyb4"), ExtResource("6_ern5q")])
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1945350222]
 libraries/ = SubResource("AnimationLibrary_ee0fi")
@@ -6784,7 +6810,7 @@ bones/1/rotation = Quaternion(-0.5057127, -0.49422136, 0.49422136, 0.5057126)
 bones/2/position = Vector3(1.5132383e-25, -0.02698463, -1.3462672)
 bones/2/rotation = Quaternion(0.0165193, 0, -2.3447903e-18, 0.9998636)
 bones/3/rotation = Quaternion(7.2561456e-08, -1.4041031e-08, 0.0026454756, 0.9999965)
-bones/5/rotation = Quaternion(-0.04085292, -0.00027601665, 0.0071258955, 0.9991397)
+bones/5/rotation = Quaternion(-0.040852927, -0.00027601677, 0.007125895, 0.9991398)
 bones/6/rotation = Quaternion(-0.058466054, 0.056646377, -0.98525095, 0.15051088)
 bones/7/rotation = Quaternion(0.00034512999, -0.13313557, 0.0029348757, 0.99109346)
 bones/8/rotation = Quaternion(-0.12771748, 0.16634135, -0.0690781, 0.97531897)
@@ -6881,7 +6907,7 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/stand_up/blend_amount = 0.0
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=936282732]
-transform = Transform3D(0.99996185, 0.0007226859, -0.008697201, 0, 0.9965654, 0.08280857, 0.00872718, -0.08280548, 0.9965267, 12.0852785, 4.7405396, 27.798355)
+transform = Transform3D(0.99996185, 0.0007226859, -0.0086972, 0, 0.9965654, 0.08280857, 0.00872718, -0.08280548, 0.99652666, 12.0852785, 4.7405396, 27.798355)
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=708150231]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, -2.9802322e-08, 5.9604645e-08, 1, 0.03564155, -0.08756387, -0.1681788)

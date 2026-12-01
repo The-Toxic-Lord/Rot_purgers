@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_h5pqc"]
 [ext_resource type="Resource" uid="uid://dsbe0eog177ex" path="res://dialogue/texts/custcenes_small.dialogue" id="2_fc6b5"]
+[ext_resource type="AudioStream" uid="uid://damert7mx08pn" path="res://sound/Music/alkakrab/Ambience 2.ogg" id="3_m50sy"]
 [ext_resource type="Environment" uid="uid://rvsb56j2quva" path="res://Workshop/Enviroments/cervise.tres" id="3_vgckq"]
 [ext_resource type="PackedScene" uid="uid://cab586b27pb30" path="res://blender_models/Chars/Evelyn.glb" id="3_yft80"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="4_sdwdv"]
@@ -209,6 +210,7 @@ script = ExtResource("1_h5pqc")
 text_data = ExtResource("2_fc6b5")
 player = NodePath("AnimationPlayer")
 next_map_path = "uid://qpan22uix2tj"
+music = Array[AudioStream]([ExtResource("3_m50sy")])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=749763083]
 environment = ExtResource("3_vgckq")

@@ -19,6 +19,7 @@
 [ext_resource type="Resource" uid="uid://bdy6yy4aten05" path="res://Skills/Skill_res/enemy_skills/Push.tres" id="9_7djmx"]
 [ext_resource type="Texture2D" uid="uid://cas0frcomecel" path="res://aseprite_stuff/Crawler_cap.png" id="10_onvuo"]
 [ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="11_6ha1x"]
+[ext_resource type="AudioStream" uid="uid://ddrqbeqjj4tj3" path="res://sound/Music/Aaron Krogh/1-10 162-A - Pre-Boss Battle Tension (Loop).mp3" id="12_2yjfi"]
 [ext_resource type="Texture2D" uid="uid://dvwbobehs3rei" path="res://aseprite_stuff/rot_tile_sprite.png" id="12_473e2"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="12_nclqm"]
 [ext_resource type="Resource" uid="uid://c8uo7wqbb15qk" path="res://data/Player_chars_data/Aven.tres" id="13_473e2"]
@@ -10719,6 +10720,7 @@ Vector2i(33, 20): SubResource("Resource_tvflf"),
 Vector2i(33, 21): SubResource("Resource_0tkm7"),
 Vector2i(34, 19): SubResource("Resource_d0kmi")
 })
+music = Array[AudioStream]([ExtResource("12_2yjfi")])
 magic_cost_adjustment = 2.0
 text_data = ExtResource("24_onvuo")
 text_cue = "tower"

@@ -8,6 +8,7 @@
 [ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="5_caths"]
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="5_ishe6"]
 [ext_resource type="Texture2D" uid="uid://dr71juhuy77tu" path="res://import/check_button_2.png" id="6_1fplb"]
+[ext_resource type="AudioStream" uid="uid://disxvjp2bh0p5" path="res://sound/Music/Of Far Different Nature - Windfish (CC-BY 4.0).ogg" id="6_m2nv2"]
 [ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="6_nesw8"]
 [ext_resource type="Material" uid="uid://cfvfk3hl011jv" path="res://3d_map/map_cell_materials/cave_floor.tres" id="7_3pt6j"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="7_rukkg"]
@@ -553,6 +554,7 @@ Vector2i(10, 10): SubResource("Resource_l8wfv")
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_d1v7g")]({
 Vector2i(7, 7): SubResource("Resource_1fplb")
 })
+music = Array[AudioStream]([ExtResource("6_m2nv2")])
 magic_cost_adjustment = 1.2
 text_data = ExtResource("13_hfnye")
 text_cue = "pre_03"

@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b57jse1cfeshi" path="res://3d_map/map_cell.tscn" id="2_s3kgn"]
 [ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="3_04b02"]
 [ext_resource type="Material" uid="uid://cfvfk3hl011jv" path="res://3d_map/map_cell_materials/cave_floor.tres" id="3_ph5yb"]
+[ext_resource type="AudioStream" uid="uid://6ly4tp0svp25" path="res://sound/Music/alkakrab/Dark Ambient 1.ogg" id="3_s32qa"]
 [ext_resource type="PackedScene" uid="uid://5wbdacpqkmuy" path="res://blender_models/Chars/Alastor.glb" id="5_s3kgn"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="6_04b02"]
 [ext_resource type="Texture2D" uid="uid://c6oqat6ko8geo" path="res://3d_map/map_cell_materials/material_textures/Stone_11-128x128.png" id="6_eaadu"]
@@ -1226,6 +1227,7 @@ script = ExtResource("1_ob4x1")
 text_data = ExtResource("2_ph5yb")
 player = NodePath("AnimationPlayer")
 next_map_path = "uid://dukkiwirhtt4m"
+music = Array[AudioStream]([ExtResource("3_s32qa")])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2141279964]
 environment = ExtResource("3_04b02")

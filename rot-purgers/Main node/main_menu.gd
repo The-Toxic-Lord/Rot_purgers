@@ -66,6 +66,7 @@ func game_end(line : String):
 			%Victory_lb.text = "Victory!" + "\n" + "Ending A"
 		"game_over":
 			%Victory_lb.text = "Game Over"
+			SoundHandler.play_sfx(preload("uid://61akgc0y3rbs"))
 	%Victory.show()
 	await get_tree().create_timer(0.5).timeout
 	animation_player.play("show_victory_lb")

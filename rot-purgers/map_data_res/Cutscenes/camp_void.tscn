@@ -2,10 +2,15 @@
 
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_00jhr"]
 [ext_resource type="Resource" uid="uid://34aejkmspc04" path="res://dialogue/texts/camp.dialogue" id="2_hu135"]
+[ext_resource type="AudioStream" uid="uid://6ly4tp0svp25" path="res://sound/Music/alkakrab/Dark Ambient 1.ogg" id="3_5agcj"]
 [ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="3_hu135"]
 [ext_resource type="PackedScene" uid="uid://db62brkwigfba" path="res://Workshop/campfire.tscn" id="4_0rggq"]
+[ext_resource type="AudioStream" uid="uid://d3e7741foc6um" path="res://sound/Music/alkakrab/Ambience 5.ogg" id="4_k2mna"]
 [ext_resource type="Script" uid="uid://dud0dpynr11sk" path="res://map_data_res/Cutscenes/cutscene_player.gd" id="5_g44oi"]
+[ext_resource type="AudioStream" uid="uid://5hs80jx6wht2" path="res://sound/Music/alkakrab/Ambience 3.ogg" id="5_xhuor"]
 [ext_resource type="PackedScene" uid="uid://dr70ea2o3swse" path="res://blender_models/Objects/rocks.glb" id="6_dgfti"]
+[ext_resource type="AudioStream" uid="uid://tqqrw3byy4iy" path="res://sound/Music/alkakrab/Ambience 4.ogg" id="6_ibrph"]
+[ext_resource type="AudioStream" uid="uid://ddyyxkysd323q" path="res://sound/Music/alkakrab/Dark Ambient 4.ogg" id="7_k2mna"]
 [ext_resource type="PackedScene" uid="uid://dr4fjc8045gap" path="res://blender_models/Chars/Zaar.glb" id="7_nufhj"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="8_qm37w"]
 [ext_resource type="PackedScene" uid="uid://bi5tqlawmk7io" path="res://blender_models/Objects/rocks2.glb" id="9_5agcj"]
@@ -977,11 +982,14 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
 "args": ["final_push"],
 "method": &"start_dialogue"
+}, {
+"args": [4, 0, 1.0],
+"method": &"play_music"
 }]
 }
 tracks/1/type = "value"
@@ -1120,6 +1128,23 @@ tracks/2/keys = {
 "update": 1,
 "values": [true, false]
 }
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [1.0],
+"method": &"Sh_TMD"
+}, {
+"args": [1, 0, 1.0],
+"method": &"play_music"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_8dvci"]
 resource_name = "lesson_Aven"
@@ -1184,6 +1209,23 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector3(0, 3.0907452, 0), Vector3(0, 3.0907452, 0), Vector3(0, 1.5847363, 0)]
 }
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [1.0],
+"method": &"Sh_TMD"
+}, {
+"args": [3, 0, 1.0],
+"method": &"play_music"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_5u0sb"]
 resource_name = "lesson_Elliot"
@@ -1247,6 +1289,23 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Vector3(0, -1.5545382, 0), Vector3(0, -1.5545382, 0), Vector3(0, 1.5870545, 0)]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [1.0],
+"method": &"Sh_TMD"
+}, {
+"args": [2, 0, 1.0],
+"method": &"play_music"
+}]
 }
 
 [sub_resource type="Animation" id="Animation_lbvty"]
@@ -1727,6 +1786,7 @@ text_data = ExtResource("2_hu135")
 player = NodePath("AnimationPlayer")
 chars = [NodePath("Zaar5"), NodePath("Alastor1"), NodePath("Aven"), NodePath("Ellio3")]
 cameras = [NodePath("Camera3D")]
+music = Array[AudioStream]([ExtResource("3_5agcj"), ExtResource("4_k2mna"), ExtResource("5_xhuor"), ExtResource("6_ibrph"), ExtResource("7_k2mna")])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1517063395]
 environment = ExtResource("3_hu135")
@@ -1756,7 +1816,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_fvbci")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1804703121]
 stream = ExtResource("15_0kwj6")
-volume_db = -24.0
+volume_db = -30.0
 autoplay = true
 bus = &"Sfx"
 
@@ -2016,7 +2076,7 @@ visible = false
 transform = Transform3D(-0.49396092, 0, 0.07747509, 0, 0.5, 0, -0.07747509, 0, -0.49396092, -0.13876675, 0, -0.1805197)
 
 [node name="Alastor1" parent="." unique_id=125655584 instance=ExtResource("10_k2mna")]
-transform = Transform3D(0.0025516266, 0, 0.99999607, 0, 1, 0, -0.99999607, 0, 0.0025516266, -1.847, 0, 0.058)
+transform = Transform3D(0.002551626, 0, 0.9999958, 0, 1, 0, -0.9999958, 0, 0.002551626, -1.847, 0, 0.058)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
@@ -2027,7 +2087,7 @@ visible = false
 transform = Transform3D(0.0012758143, 0, -0.49999842, 0, 0.5, 0, 0.49999842, 0, 0.0012758143, -0.032694675, 0.20292139, -0.5629208)
 
 [node name="Aven" parent="." unique_id=466615560 instance=ExtResource("12_ibrph")]
-transform = Transform3D(-0.99870664, 0, 0.05082549, 0, 1, 0, -0.05082549, 0, -0.99870664, -0.25781405, 0.051544726, 1.9019257)
+transform = Transform3D(-0.9987064, 0, 0.05082548, 0, 1, 0, -0.05082548, 0, -0.9987064, -0.25781405, 0.051544726, 1.9019257)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 

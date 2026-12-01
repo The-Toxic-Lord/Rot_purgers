@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ddm68nmmo8vj1" path="res://aseprite_stuff/Crawler.png" id="4_dr8i6"]
 [ext_resource type="Script" uid="uid://m48jo33kjka0" path="res://Map_editor/map_object.gd" id="5_5j27t"]
 [ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="5_xtksh"]
+[ext_resource type="AudioStream" uid="uid://y4h5pjmu0hpp" path="res://sound/Music/Aaron Krogh/2-06 29 - Anticipation.mp3" id="6_3cdmx"]
 [ext_resource type="Texture2D" uid="uid://dr71juhuy77tu" path="res://import/check_button_2.png" id="6_x2dq3"]
 [ext_resource type="Texture2D" uid="uid://c131pecdedawl" path="res://import/check_button.png" id="7_euyro"]
 [ext_resource type="Resource" uid="uid://d2mat2b43iwxg" path="res://data/Player_chars_data/Alastor.tres" id="8_5j27t"]
@@ -1176,6 +1177,7 @@ Vector2i(19, 9): SubResource("Resource_ck63g"),
 Vector2i(21, 3): SubResource("Resource_lfvgj"),
 Vector2i(22, 11): SubResource("Resource_h0pof")
 })
+music = Array[AudioStream]([ExtResource("6_3cdmx")])
 magic_cost_adjustment = 1.1
 text_data = ExtResource("17_x2dq3")
 text_cue = "map_001"

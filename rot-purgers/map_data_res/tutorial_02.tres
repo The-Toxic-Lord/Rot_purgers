@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c131pecdedawl" path="res://import/check_button.png" id="4_l4gr3"]
 [ext_resource type="Texture2D" uid="uid://ddm68nmmo8vj1" path="res://aseprite_stuff/Crawler.png" id="4_n1yv5"]
 [ext_resource type="Texture2D" uid="uid://dr71juhuy77tu" path="res://import/check_button_2.png" id="5_h4iy3"]
+[ext_resource type="AudioStream" uid="uid://c2hwdrdx5hwti" path="res://sound/Music/koichi miruta/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg" id="5_oxde1"]
 [ext_resource type="Resource" uid="uid://dol5sjrolq23y" path="res://data/Player_chars_data/tutorial_char.tres" id="6_oxde1"]
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="7_n1yv5"]
 [ext_resource type="Texture2D" uid="uid://dvwbobehs3rei" path="res://aseprite_stuff/rot_tile_sprite.png" id="8_5u7i4"]
@@ -612,6 +613,7 @@ Vector2i(2, 1): SubResource("Resource_gcmej"),
 Vector2i(4, 1): SubResource("Resource_uw1jy"),
 Vector2i(6, 1): SubResource("Resource_d0ckl")
 })
+music = Array[AudioStream]([ExtResource("5_oxde1")])
 text_data = ExtResource("10_bgg00")
 text_cue = "t_e_01"
 next_map_path = "res://map_data_res/tower.tres"

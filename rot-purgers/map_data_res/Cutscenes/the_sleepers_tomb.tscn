@@ -4,6 +4,7 @@
 [ext_resource type="Resource" uid="uid://dsbe0eog177ex" path="res://dialogue/texts/custcenes_small.dialogue" id="2_cusr2"]
 [ext_resource type="Texture2D" uid="uid://cmb2kme6vv828" path="res://3d_map/map_cell_materials/material_textures/Horror_Stone_01-128x128.png" id="2_j5tbc"]
 [ext_resource type="Texture2D" uid="uid://cas4qsfild2do" path="res://3d_map/map_cell_materials/material_textures/Horror_Stone_02-128x128.png" id="3_cusr2"]
+[ext_resource type="AudioStream" uid="uid://ddyyxkysd323q" path="res://sound/Music/alkakrab/Dark Ambient 4.ogg" id="3_tq8nf"]
 [ext_resource type="PackedScene" uid="uid://c3hld21tvc28s" path="res://blender_models/Objects/Coffin.glb" id="4_58w2d"]
 [ext_resource type="PackedScene" uid="uid://dra0ivq7stx8c" path="res://assets/BinbunVFX_Vol2/FlameFX/effects/fire/vfx_basic_fire_01.tscn" id="5_63vve"]
 [ext_resource type="Script" uid="uid://cuvfksx8uqkku" path="res://map_data_res/Cutscenes/cutscene_object.gd" id="6_58w2d"]
@@ -356,10 +357,11 @@ albedo_color = Color(0, 0, 0, 0)
 script = ExtResource("1_dpeyx")
 text_data = ExtResource("2_cusr2")
 player = NodePath("AnimationPlayer")
-chars = [NodePath("Evelyn"), NodePath("Cape"), NodePath("Cape2")]
+chars = [NodePath(""), NodePath("Cape"), NodePath("Cape2")]
 objects = [NodePath("Coffin/coffin lid")]
 next_map_path = "uid://cwra5g7pj6npf"
 cameras = [NodePath("Camera3D")]
+music = Array[AudioStream]([ExtResource("3_tq8nf")])
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1869080808]
 visible = false
@@ -426,46 +428,11 @@ lifetime = 0.5
 light_color = Color(0.87143487, 0.71314055, 0.92220396, 1)
 omni_range = 7.0
 
-[node name="Evelyn" parent="." unique_id=1005498321 instance=ExtResource("6_tq8nf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.077, 1, -4)
-script = ExtResource("7_n1j4m")
-start_anim = "Lay"
-
-[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(1005498321, 1985776395) index="0" unique_id=411688116]
-bones/0/position = Vector3(0.04597958, 0.30022246, -0.013543654)
-bones/0/rotation = Quaternion(-0.4574041, 0.5392418, 0.457404, 0.53924155)
-bones/1/rotation = Quaternion(-0.15344198, 3.6414407e-14, -3.6583415e-08, 0.9881577)
-bones/4/rotation = Quaternion(0.06431378, -0.12394605, 0.9664081, -0.21577)
-bones/5/rotation = Quaternion(0.12444476, 0.0058515724, -0.215711, 0.9684772)
-bones/6/rotation = Quaternion(-0.020015787, 0.00015017831, -0.0032896514, 0.99979424)
-bones/9/rotation = Quaternion(-0.065828525, -0.081677176, 0.98695564, 0.122123286)
-bones/10/rotation = Quaternion(0.032726664, -0.006626447, 0.06847905, 0.9970936)
-bones/11/rotation = Quaternion(-0.020015782, -0.00015017387, 0.0032896514, 0.99979424)
-bones/12/rotation = Quaternion(-5.5618123e-08, 3.6033452e-07, 3.6281682e-07, 1)
-bones/14/rotation = Quaternion(-0.0020094155, 0.13128911, 0.99132353, 0.0060616746)
-bones/15/rotation = Quaternion(-0.10950255, -9.713054e-05, 0.0060801036, 0.99396795)
-bones/16/rotation = Quaternion(0.002009135, 0.13128856, 0.9913237, -0.0060615013)
-bones/17/rotation = Quaternion(-0.10950157, 9.712013e-05, -0.006080067, 0.99396807)
-bones/18/position = Vector3(-0.057750463, 0.30022252, -0.25921935)
-bones/18/rotation = Quaternion(-0.9753096, -1.1920929e-07, -0.22084203, -8.940697e-08)
-bones/19/position = Vector3(-0.03747818, 0.3002224, 0.20510201)
-bones/19/rotation = Quaternion(-0.22084191, -5.9604645e-08, -0.9753096, 5.9604645e-08)
-bones/20/position = Vector3(0.7317834, 0.28219587, -0.10833918)
-bones/20/rotation = Quaternion(-0.70712763, 5.2837102e-08, -0.7070859, -2.9802326e-08)
-bones/21/position = Vector3(4.8329703e-08, 3.8806917e-07, 4.8472785e-08)
-bones/24/position = Vector3(0.73178345, 0.28219575, 0.08125208)
-bones/24/rotation = Quaternion(-0.7070858, -1.13675924e-07, -0.70712775, 5.9604645e-08)
-bones/25/position = Vector3(-1.7482117e-08, 4.5335779e-07, 6.462631e-08)
-bones/27/rotation = Quaternion(0.9999814, -5.2925737e-16, 0.006101408, -8.272383e-16)
-
-[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=988346268]
-visible = false
-
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=380411818]
 libraries/ = SubResource("AnimationLibrary_p1b3g")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2115253586]
-transform = Transform3D(0.99991435, -0.0022167158, 0.012900538, 0, 0.9855557, 0.16934942, -0.013089603, -0.16933486, 0.98547167, 0.015071465, 1.712495, 4.775469)
+transform = Transform3D(0.99991435, -0.0022167154, 0.012900538, 0, 0.9855556, 0.16934942, -0.013089603, -0.16933484, 0.98547167, 0.015071465, 1.712495, 4.775469)
 current = true
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=13244495]
@@ -482,6 +449,44 @@ start_anim = "Idle"
 transform = Transform3D(-0.9409195, 0, -0.33863026, 0, 1, 0, 0.33863026, 0, -0.9409195, 1.2224675, -1, 1.7405849)
 script = ExtResource("7_n1j4m")
 start_anim = "Idle"
+
+[node name="Evelyn" parent="." unique_id=125869094 instance=ExtResource("6_tq8nf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.077, 1, -4)
+script = ExtResource("7_n1j4m")
+start_anim = "Lay"
+
+[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(125869094, 1985776395) index="0" unique_id=411688116]
+bones/0/position = Vector3(0.045979585, 0.29616797, 0.099982366)
+bones/0/rotation = Quaternion(0.23472661, 0.0046626185, 0.00038819734, 0.9720502)
+bones/1/rotation = Quaternion(0.027194764, 0.013436207, 0.0016669233, 0.9995385)
+bones/4/rotation = Quaternion(-0.25794837, 0.15738022, 0.9371241, -0.17462142)
+bones/5/rotation = Quaternion(0.7375962, 0.16477276, -0.44946375, 0.47621852)
+bones/6/rotation = Quaternion(-0.076041386, 0.67456883, 0.0067824884, 0.7342538)
+bones/9/rotation = Quaternion(-0.023329193, 0.39657, 0.90396255, 0.15823984)
+bones/10/rotation = Quaternion(-0.04428613, -0.0016281148, 0.2174946, 0.97505504)
+bones/11/rotation = Quaternion(-0.12757437, -0.46054363, -0.12580054, 0.8693668)
+bones/12/rotation = Quaternion(-5.7198806e-09, 3.126408e-07, 0.16729979, 0.9859061)
+bones/13/rotation = Quaternion(0.6976178, 5.4369e-08, 0.09604663, 0.71000314)
+bones/15/rotation = Quaternion(0.5957684, 0.57968444, 0.09348849, -0.5479836)
+bones/16/rotation = Quaternion(-0.48126885, -8.563185e-05, 0.02672235, 0.8761657)
+bones/17/rotation = Quaternion(0.6225929, 0.5911063, 0.37098506, -0.3540362)
+bones/18/rotation = Quaternion(-0.003098576, 9.771093e-05, -0.00017205592, 0.9999952)
+bones/19/position = Vector3(0.029852927, 0.60335284, 0.3732826)
+bones/19/rotation = Quaternion(-0.9753096, -1.1920929e-07, -0.22084203, -8.940697e-08)
+bones/20/position = Vector3(-0.12885368, 0.33619487, 0.5061853)
+bones/20/rotation = Quaternion(-0.14381409, 0.16759682, -0.6351292, -0.740162)
+bones/21/position = Vector3(0.7317834, 0.28219587, -0.10833918)
+bones/21/rotation = Quaternion(-0.70712763, 5.2837102e-08, -0.7070859, -2.9802326e-08)
+bones/22/position = Vector3(-3.6755089e-06, 6.768886e-06, 2.4699299e-05)
+bones/25/position = Vector3(0.73178345, 0.28219575, 0.08125208)
+bones/25/rotation = Quaternion(-0.7070858, -1.13675924e-07, -0.70712775, 5.9604645e-08)
+bones/26/position = Vector3(0.0024534047, -0.0032980717, -0.072780006)
+bones/28/rotation = Quaternion(0.9999814, -5.2925737e-16, 0.006101408, -8.272383e-16)
+bones/29/position = Vector3(-0.17609102, 0.272763, 0.47989732)
+bones/29/rotation = Quaternion(0.43991354, 0.5442827, 0.6223152, -0.3506512)
+
+[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=988346268]
+visible = false
 
 [editable path="Coffin"]
 [editable path="VFXBasicFire_01"]

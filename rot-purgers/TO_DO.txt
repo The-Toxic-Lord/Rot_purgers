@@ -34,7 +34,7 @@ to do:
 - background image
 
 1.0 must:
-	- music
+	+- music
 	+ tutorial
 	+ balance
 	+- skills

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_tdlk6"]
 [ext_resource type="Resource" uid="uid://bunhk0h4hjmp1" path="res://dialogue/texts/Meeting.dialogue" id="2_d4brp"]
+[ext_resource type="AudioStream" uid="uid://damert7mx08pn" path="res://sound/Music/alkakrab/Ambience 2.ogg" id="3_2spcw"]
 [ext_resource type="PackedScene" uid="uid://5wbdacpqkmuy" path="res://blender_models/Chars/Alastor.glb" id="3_tdlk6"]
 [ext_resource type="PackedScene" uid="uid://bugdajyv2i82u" path="res://blender_models/Chars/Aven.glb" id="4_d4brp"]
 [ext_resource type="Script" uid="uid://c70xoioo0qrlj" path="res://blender_models/Cutscene_char.gd" id="4_ejvkc"]
@@ -158,6 +159,7 @@ script = ExtResource("1_tdlk6")
 text_data = ExtResource("2_d4brp")
 player = NodePath("AnimationPlayer")
 next_map_path = "res://map_data_res/001.tres"
+music = Array[AudioStream]([ExtResource("3_2spcw")])
 
 [node name="Backglound" type="MeshInstance3D" parent="." unique_id=961171160]
 mesh = SubResource("ArrayMesh_fneqh")

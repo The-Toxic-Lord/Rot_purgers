@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://by1rq468n504l" path="res://data/Character_stats.gd" id="1_ys7s5"]
 [ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="2_alebe"]
 [ext_resource type="Texture2D" uid="uid://ddm68nmmo8vj1" path="res://aseprite_stuff/Crawler.png" id="3_2qeye"]
+[ext_resource type="AudioStream" uid="uid://c2hwdrdx5hwti" path="res://sound/Music/koichi miruta/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg" id="4_geymr"]
 [ext_resource type="Script" uid="uid://m48jo33kjka0" path="res://Map_editor/map_object.gd" id="4_j7tpd"]
-[ext_resource type="AudioStream" uid="uid://dc516g15tuvgw" path="res://sound/Music/Spellbound MP3.mp3" id="5_0wr32"]
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="5_3mwm5"]
 [ext_resource type="Texture2D" uid="uid://dr71juhuy77tu" path="res://import/check_button_2.png" id="6_iuqqh"]
 [ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="6_kqyk2"]
@@ -526,7 +526,7 @@ Vector2i(2, 2): SubResource("Resource_2qeye"),
 Vector2i(4, 2): SubResource("Resource_alebe"),
 Vector2i(6, 2): SubResource("Resource_ys7s5")
 })
-music = ExtResource("5_0wr32")
+music = Array[AudioStream]([ExtResource("4_geymr")])
 text_data = ExtResource("9_a8ydb")
 text_cue = "t1"
 player_chars = Array[ExtResource("1_ys7s5")]([ExtResource("7_geymr")])
