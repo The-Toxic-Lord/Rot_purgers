@@ -38,6 +38,7 @@ to do:
 	+ tutorial
 	+ balance
 	+- skills
+	- skills sfx
 	+- skills description
 	+ level maps
 	+- cutscenes

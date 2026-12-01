@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Map_object" format=3 uid="uid://cflmtp0sjhrg0"]
+
+[ext_resource type="Script" uid="uid://m48jo33kjka0" path="res://Map_editor/map_object.gd" id="1_w4iyl"]
+[ext_resource type="Texture2D" uid="uid://dvwbobehs3rei" path="res://aseprite_stuff/rot_tile_sprite.png" id="2_e3w4v"]
+
+[resource]
+script = ExtResource("1_w4iyl")
+name = "rot_zone"
+sprite = ExtResource("2_e3w4v")
+node_UID = "uid://demjls6g6q0ro"
+object_type = 3
+rot_chance = 0.5
+metadata/_custom_type_script = "uid://m48jo33kjka0"

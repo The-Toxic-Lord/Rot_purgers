@@ -60,6 +60,7 @@ func _ready() -> void:
 	BattleHandler.map_gen = self
 	ObjectLink.map_gen = self
 	ObjectLink.map_camera = %Camera_position
+	rot_zone_sc = preload("uid://demjls6g6q0ro")
 
 func load_map(map : Map_data):
 	await get_tree().process_frame
@@ -1243,7 +1244,16 @@ func show_defend_zone(skill : Skill_base):
 		if map_cells.has(cell):
 			zone.position.y = map_cells[cell].position.y
 
-
+var rot_zone_sc : PackedScene
+func spawn_rot_zone(target_cell):
+	if map_cells.has(target_cell):
+		if !map_objects.has(target_cell):
+			var zone : Node3D = rot_zone_sc.instantiate()
+			ObjectLink.map_gen.add_child(zone)
+			ObjectLink.map_gen.map_objects[target_cell] = zone
+			zone.global_position = ObjectLink.map_gen.map_cells[target_cell].position
+			var rot_object : Map_object = preload("uid://cflmtp0sjhrg0")
+			ObjectLink.map_gen.object_map[target_cell] = rot_object
 
 
 

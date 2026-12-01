@@ -264,6 +264,5 @@ libraries/ = SubResource("AnimationLibrary_r1jfq")
 light_color = Color(1, 0.37254903, 0, 1)
 light_energy = 5.0
 script = ExtResource("5_r1jfq")
-metadata/_custom_type_script = "uid://bwmucxp58uvvt"
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1099456579]
