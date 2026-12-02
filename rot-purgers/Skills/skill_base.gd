@@ -71,7 +71,7 @@ func _validate_property(property: Dictionary) -> void:
 	if property.name == "max_magic_strenght":
 		if skill_type != skill_types.ANNIHILATION:
 			property.usage = PROPERTY_USAGE_NO_EDITOR
-	if property.name == "line_of_sight_check":
+	if property.name in ["line_of_sight_check", "turn_to_animation_tartet"]:
 		if skill_type != skill_types.ANNIHILATION and skill_type != skill_types.ATTACK \
 		and skill_type != skill_types.ROT:
 			property.usage = PROPERTY_USAGE_NO_EDITOR
@@ -86,7 +86,7 @@ func get_defence_stat_used(st : Character_stats) -> int:
 	return st.get_stat_boosted(defence_stat)
 
 @export var animation_node_UID : String
-
+@export var turn_to_animation_tartet : bool = false
 
 
 

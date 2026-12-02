@@ -16,8 +16,6 @@ var state_to_zone : Dictionary[states, String] = {
 	states.ATTACK : "uid://bnwwdeckahhsa"
 }
 
-@onready var world_environment: WorldEnvironment = %WorldEnvironment
-
 @onready var camera : Camera_controller = %Camera_position
 @onready var map_ui: Map_UI = %Map_UI
 
@@ -113,8 +111,9 @@ func load_static_stuff(map : Map_data):
 	await make_multi_meshes()
 	await BattleHandler.new_battle_start()
 	
-	if map.environment != null:
-		world_environment.environment = map.environment
+	if map.environment_node != "":
+		var node : Node3D = load(map.environment_node).instantiate()
+		add_child(node)
 
 func dialogue_end():
 	await DialogueManager.dialogue_ended

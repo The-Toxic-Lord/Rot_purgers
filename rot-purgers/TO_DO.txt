@@ -35,17 +35,12 @@ to do:
 
 1.0 must:
 	+- music
-	+ tutorial
-	+ balance
 	+- skills
 	- skills sfx
 	+- skills description
-	+ level maps
-	+- cutscenes
-	- fix double hit!
-	- шейдер для фона (rot stage)
-	+- перевод
+	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы
+	- анимации ударов
 
 1.1 hard:
 	- better AI:

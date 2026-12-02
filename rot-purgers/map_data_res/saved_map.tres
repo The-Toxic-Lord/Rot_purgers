@@ -320,6 +320,22 @@ floor_material = ExtResource("6_3mwm5")
 wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
+[sub_resource type="Resource" id="Resource_xrcp1"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_ut7on"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
 [sub_resource type="Resource" id="Resource_mjo53"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
@@ -361,6 +377,22 @@ wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
 [sub_resource type="Resource" id="Resource_dno6c"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_hxig4"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_c1rlt"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
 height = 60
@@ -416,6 +448,22 @@ floor_material = ExtResource("6_3mwm5")
 wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
+[sub_resource type="Resource" id="Resource_crr6y"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_e74qe"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
 [sub_resource type="Resource" id="Resource_20agm"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
@@ -457,6 +505,22 @@ wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
 [sub_resource type="Resource" id="Resource_idsk3"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_j14xn"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_8bqgu"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
 height = 60
@@ -512,6 +576,22 @@ floor_material = ExtResource("6_3mwm5")
 wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
+[sub_resource type="Resource" id="Resource_7j6tm"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_0mcae"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
 [sub_resource type="Resource" id="Resource_k28vi"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
@@ -553,6 +633,14 @@ wall_material = ExtResource("6_3mwm5")
 metadata/_custom_type_script = "uid://cmno6gpgjclkg"
 
 [sub_resource type="Resource" id="Resource_8dwos"]
+script = ExtResource("5_j7tpd")
+sprite = ExtResource("7_kqyk2")
+height = 60
+floor_material = ExtResource("6_3mwm5")
+wall_material = ExtResource("6_3mwm5")
+metadata/_custom_type_script = "uid://cmno6gpgjclkg"
+
+[sub_resource type="Resource" id="Resource_5kjdn"]
 script = ExtResource("5_j7tpd")
 sprite = ExtResource("7_kqyk2")
 height = 60
@@ -641,36 +729,47 @@ Vector2i(15, 12): SubResource("Resource_ni5hn"),
 Vector2i(15, 13): SubResource("Resource_xvbjr"),
 Vector2i(15, 14): SubResource("Resource_04wev"),
 Vector2i(15, 15): SubResource("Resource_46x75"),
+Vector2i(16, 8): SubResource("Resource_xrcp1"),
+Vector2i(16, 9): SubResource("Resource_ut7on"),
 Vector2i(16, 10): SubResource("Resource_mjo53"),
 Vector2i(16, 11): SubResource("Resource_cmmeo"),
 Vector2i(16, 12): SubResource("Resource_bpbwp"),
 Vector2i(16, 13): SubResource("Resource_l12j4"),
 Vector2i(16, 14): SubResource("Resource_7vw2l"),
 Vector2i(16, 15): SubResource("Resource_dno6c"),
+Vector2i(17, 7): SubResource("Resource_hxig4"),
+Vector2i(17, 8): SubResource("Resource_c1rlt"),
 Vector2i(17, 10): SubResource("Resource_provp"),
 Vector2i(17, 11): SubResource("Resource_4i3of"),
 Vector2i(17, 12): SubResource("Resource_atw41"),
 Vector2i(17, 13): SubResource("Resource_04624"),
 Vector2i(17, 14): SubResource("Resource_qdnu8"),
 Vector2i(17, 15): SubResource("Resource_xuijx"),
+Vector2i(18, 6): SubResource("Resource_crr6y"),
+Vector2i(18, 7): SubResource("Resource_e74qe"),
 Vector2i(18, 10): SubResource("Resource_20agm"),
 Vector2i(18, 11): SubResource("Resource_vr422"),
 Vector2i(18, 12): SubResource("Resource_s8cjb"),
 Vector2i(18, 13): SubResource("Resource_egwpl"),
 Vector2i(18, 14): SubResource("Resource_ijdsm"),
 Vector2i(18, 15): SubResource("Resource_idsk3"),
+Vector2i(19, 5): SubResource("Resource_j14xn"),
+Vector2i(19, 6): SubResource("Resource_8bqgu"),
 Vector2i(19, 10): SubResource("Resource_cx7s4"),
 Vector2i(19, 11): SubResource("Resource_2i625"),
 Vector2i(19, 12): SubResource("Resource_sjhb4"),
 Vector2i(19, 13): SubResource("Resource_57dej"),
 Vector2i(19, 14): SubResource("Resource_d5hbw"),
 Vector2i(19, 15): SubResource("Resource_oyqpw"),
+Vector2i(20, 4): SubResource("Resource_7j6tm"),
+Vector2i(20, 5): SubResource("Resource_0mcae"),
 Vector2i(20, 10): SubResource("Resource_k28vi"),
 Vector2i(20, 11): SubResource("Resource_qhyuh"),
 Vector2i(20, 12): SubResource("Resource_brvf0"),
 Vector2i(20, 13): SubResource("Resource_t3mh4"),
 Vector2i(20, 14): SubResource("Resource_8rl3u"),
 Vector2i(20, 15): SubResource("Resource_8dwos"),
+Vector2i(21, 4): SubResource("Resource_5kjdn"),
 Vector2i(21, 10): SubResource("Resource_55ftl"),
 Vector2i(21, 11): SubResource("Resource_l5vmc"),
 Vector2i(21, 12): SubResource("Resource_ahyom"),
@@ -686,7 +785,7 @@ Vector2i(16, 14): SubResource("Resource_ba3oo"),
 Vector2i(17, 14): SubResource("Resource_iw8j3")
 })
 enemy_map_data = Dictionary[Vector2i, ExtResource("1_bwvuj")]({
-Vector2i(17, 12): SubResource("Resource_kqj3p")
+Vector2i(15, 13): SubResource("Resource_kqj3p")
 })
 magic_cost_adjustment = 1.8
 next_map_path = "res://map_data_res/saved_map.tres"

@@ -2761,3 +2761,4 @@ next_map_path = "uid://c65qqtxalpma"
 cutscene_cue = "what_is_rot"
 player_chars = Array[ExtResource("1_rtrpy")]([ExtResource("8_7qrh5"), ExtResource("9_uq42d"), ExtResource("10_mhfee"), ExtResource("11_w33a7")])
 environment = ExtResource("5_uq42d")
+environment_node = "res://map_data_res/envinroments/magic_map.tscn"

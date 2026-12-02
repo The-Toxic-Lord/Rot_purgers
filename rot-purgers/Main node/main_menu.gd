@@ -59,6 +59,9 @@ func hide_menu():
 
 @onready var animation_player: AnimationPlayer = %AnimationPlayer
 func game_end(line : String):
+	SoundHandler.music_turn_down()
+	%Victory.show()
+	await get_tree().create_timer(0.5).timeout
 	match line:
 		"end_b":
 			%Victory_lb.text = "The End" + "\n" + "Ending B"
@@ -67,9 +70,6 @@ func game_end(line : String):
 		"game_over":
 			%Victory_lb.text = "Game Over"
 			SoundHandler.play_sfx(preload("uid://61akgc0y3rbs"))
-	%Victory.show()
-	await get_tree().create_timer(0.5).timeout
-	animation_player.play("show_victory_lb")
 	await animation_player.animation_finished
 	%Victory.hide()
 	main.load_background()

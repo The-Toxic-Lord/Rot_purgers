@@ -13,3 +13,4 @@ damage = 1.0
 max_height_difference = 20
 max_dist = 5
 animation_node_UID = "uid://b5tl4miftxq85"
+turn_to_animation_tartet = true

@@ -898,3 +898,4 @@ next_map_path = "uid://cn0yh7eofq5xa"
 cutscene_cue = "the_sleeper"
 player_chars = Array[ExtResource("1_fqnh8")]([ExtResource("9_7elpe"), ExtResource("10_j17rj"), ExtResource("11_ub6j5"), ExtResource("12_c5a7s")])
 environment = ExtResource("7_ub6j5")
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

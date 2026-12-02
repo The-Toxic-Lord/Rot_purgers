@@ -1,0 +1,375 @@
+[gd_scene format=3 uid="uid://0jqrn7f1m5vy"]
+
+[ext_resource type="Texture2D" uid="uid://focx6r25avn2" path="res://assets/cracks_noise/Cracks_02-512x512.png" id="1_x1rrh"]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_4ngsh"]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_of640"]
+default_input_values = [0, 0.0, 1, -1.0]
+operator = 2
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_hgfr2"]
+source = 5
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_ghgxf"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_qi2ro"]
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_tokaq"]
+parameter_name = "Ground_color_1"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_323td"]
+input_name = "eyedir"
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_5posu"]
+
+[sub_resource type="VisualShaderNodeVectorCompose" id="VisualShaderNodeVectorCompose_50tgm"]
+op_type = 0
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_of640"]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_hgfr2"]
+default_input_values = [0, 0.0, 1, -5.0]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_dcbr6"]
+default_input_values = [0, 0.0, 1, -0.5]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_ylx21"]
+input_name = "eyedir"
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_of640"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_r5scv"]
+parameter_name = "Ground_color_2"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_ylx21"]
+default_input_values = [0, 0.0, 1, 5.0]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_saplr"]
+default_input_values = [0, 0.0, 1, -0.5]
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_ghgxf"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_of640"]
+default_input_values = [0, 0.0, 1, -0.3, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_hgfr2"]
+default_input_values = [0, 0.0, 1, -0.1, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_hgfr2"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_dcbr6"]
+default_input_values = [0, 0.0, 1, 0.3, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_ylx21"]
+default_input_values = [0, 0.0, 1, 0.1, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_saplr"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_tokaq"]
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_hvrab"]
+parameter_name = "Sky_color_2"
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_m55wl"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_ylx21"]
+constant = Color(2.4366193e-07, 0.14341623, 0.008127936, 1)
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_of640"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(-1, -1, -1)]
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_hgfr2"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(-1, -1, -1)]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_dcbr6"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_of640"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_hgfr2"]
+function = 0
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_dcbr6"]
+function = 12
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_ghgxf"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_e8sek"]
+parameter_name = "Sky_color_1"
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_qi2ro"]
+parameter_name = "vein_speed"
+default_value_enabled = true
+default_value = 0.1
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_of640"]
+constant = Color(0.26932672, 0.30930504, 0.013733147, 1)
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_ylx21"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_ghgxf"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_qi2ro"]
+input_name = "eyedir"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_qi2ro"]
+default_input_values = [0, 0.0, 1, 0.02]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_tokaq"]
+default_input_values = [0, 0.0, 1, -0.02]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_saplr"]
+default_input_values = [0, 0.0, 1, 0.5, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_m55wl"]
+default_input_values = [0, 0.0, 1, -1.0]
+operator = 2
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_7thte"]
+input_name = "eyedir"
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_ghgxf"]
+default_input_values = [0, 0.0, 1, 0.5, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_of640"]
+parameter_name = "Texture2DParameter"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_hgfr2"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_ylx21"]
+function = 0
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_saplr"]
+function = 12
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_3vfad"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_50tgm"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_k6dko"]
+input_name = "eyedir"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_fqtn7"]
+default_input_values = [0, 0.0, 1, 0.02]
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_cqd25"]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_r5scv"]
+default_input_values = [0, 0.0, 1, -0.02]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_qi2ro"]
+default_input_values = [0, 0.0, 1, 0.5, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeIf" id="VisualShaderNodeIf_tokaq"]
+default_input_values = [0, 0.0, 1, 0.5, 2, 1e-05, 3, Vector3(0, 0, 0), 4, Vector3(0, 0, 0), 5, Vector3(0, 0, 0)]
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_b7swr"]
+default_input_values = [0, Quaternion(0, 0, 0, 0), 1, Quaternion(1, 1, 1, 1), 2, Quaternion(0.5, 0.5, 0.5, 0.5)]
+op_type = 5
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_8jcwi"]
+default_input_values = [0, Quaternion(0, 0, 0, 0), 1, Quaternion(1, 1, 1, 1), 2, Quaternion(0.5, 0.5, 0.5, 0.5)]
+op_type = 5
+
+[sub_resource type="VisualShader" id="VisualShader_som6x"]
+mode = 3
+flags/use_half_res_pass = false
+flags/use_quarter_res_pass = false
+flags/disable_fog = false
+flags/use_debanding = false
+nodes/sky/0/position = Vector2(940, -1460)
+nodes/sky/2/node = SubResource("VisualShaderNodeColorParameter_tokaq")
+nodes/sky/2/position = Vector2(-2920, -720)
+nodes/sky/3/node = SubResource("VisualShaderNodeColorParameter_r5scv")
+nodes/sky/3/position = Vector2(-2920, -540)
+nodes/sky/4/node = SubResource("VisualShaderNodeColorParameter_hvrab")
+nodes/sky/4/position = Vector2(-3380, -3040)
+nodes/sky/5/node = SubResource("VisualShaderNodeColorParameter_e8sek")
+nodes/sky/5/position = Vector2(-3380, -3220)
+nodes/sky/6/node = SubResource("VisualShaderNodeInput_7thte")
+nodes/sky/6/position = Vector2(-3360, -2800)
+nodes/sky/7/node = SubResource("VisualShaderNodeVectorDecompose_cqd25")
+nodes/sky/7/position = Vector2(-3000, -2820)
+nodes/sky/8/node = SubResource("VisualShaderNodeMix_b7swr")
+nodes/sky/8/position = Vector2(-2680, -3140)
+nodes/sky/9/node = SubResource("VisualShaderNodeMix_8jcwi")
+nodes/sky/9/position = Vector2(-2240, -620)
+nodes/sky/10/node = SubResource("VisualShaderNodeIf_4ngsh")
+nodes/sky/10/position = Vector2(560, -1500)
+nodes/sky/11/node = SubResource("VisualShaderNodeFloatOp_of640")
+nodes/sky/11/position = Vector2(-2500, -320)
+nodes/sky/12/node = SubResource("VisualShaderNodeTexture_hgfr2")
+nodes/sky/12/position = Vector2(-3860, 500)
+nodes/sky/18/node = SubResource("VisualShaderNodeVectorOp_ghgxf")
+nodes/sky/18/position = Vector2(-1940, 400)
+nodes/sky/19/node = SubResource("VisualShaderNodeVectorOp_qi2ro")
+nodes/sky/19/position = Vector2(-1740, 400)
+nodes/sky/22/node = SubResource("VisualShaderNodeInput_323td")
+nodes/sky/22/position = Vector2(-4940, 620)
+nodes/sky/23/node = SubResource("VisualShaderNodeVectorDecompose_5posu")
+nodes/sky/23/position = Vector2(-4520, 580)
+nodes/sky/24/node = SubResource("VisualShaderNodeVectorCompose_50tgm")
+nodes/sky/24/position = Vector2(-4200, 680)
+nodes/sky/25/node = SubResource("VisualShaderNodeVectorDecompose_of640")
+nodes/sky/25/position = Vector2(-3580, -220)
+nodes/sky/26/node = SubResource("VisualShaderNodeFloatOp_hgfr2")
+nodes/sky/26/position = Vector2(-2960, 140)
+nodes/sky/27/node = SubResource("VisualShaderNodeFloatOp_dcbr6")
+nodes/sky/27/position = Vector2(-2720, 140)
+nodes/sky/28/node = SubResource("VisualShaderNodeInput_ylx21")
+nodes/sky/28/position = Vector2(-4000, -180)
+nodes/sky/29/node = SubResource("VisualShaderNodeMix_of640")
+nodes/sky/29/position = Vector2(-2480, 80)
+nodes/sky/30/node = SubResource("VisualShaderNodeFloatOp_ylx21")
+nodes/sky/30/position = Vector2(-3160, -2520)
+nodes/sky/31/node = SubResource("VisualShaderNodeFloatOp_saplr")
+nodes/sky/31/position = Vector2(-2920, -2520)
+nodes/sky/32/node = SubResource("VisualShaderNodeMix_ghgxf")
+nodes/sky/32/position = Vector2(-2560, -2540)
+nodes/sky/33/node = SubResource("VisualShaderNodeIf_of640")
+nodes/sky/33/position = Vector2(-1260, -20)
+nodes/sky/34/node = SubResource("VisualShaderNodeIf_hgfr2")
+nodes/sky/34/position = Vector2(-1060, -300)
+nodes/sky/35/node = SubResource("VisualShaderNodeMix_hgfr2")
+nodes/sky/35/position = Vector2(-1520, 80)
+nodes/sky/36/node = SubResource("VisualShaderNodeIf_dcbr6")
+nodes/sky/36/position = Vector2(-1080, -2700)
+nodes/sky/37/node = SubResource("VisualShaderNodeIf_ylx21")
+nodes/sky/37/position = Vector2(-1280, -2420)
+nodes/sky/38/node = SubResource("VisualShaderNodeVectorOp_saplr")
+nodes/sky/38/position = Vector2(-2020, -2420)
+nodes/sky/39/node = SubResource("VisualShaderNodeVectorOp_tokaq")
+nodes/sky/39/position = Vector2(-1740, -2420)
+nodes/sky/40/node = SubResource("VisualShaderNodeMix_m55wl")
+nodes/sky/40/position = Vector2(-1500, -2640)
+nodes/sky/42/node = SubResource("VisualShaderNodeColorConstant_ylx21")
+nodes/sky/42/position = Vector2(-2520, 1040)
+nodes/sky/43/node = SubResource("VisualShaderNodeVectorOp_of640")
+nodes/sky/43/position = Vector2(-2700, 800)
+nodes/sky/44/node = SubResource("VisualShaderNodeVectorOp_hgfr2")
+nodes/sky/44/position = Vector2(-2480, 800)
+nodes/sky/45/node = SubResource("VisualShaderNodeVectorOp_dcbr6")
+nodes/sky/45/position = Vector2(-2220, 780)
+nodes/sky/46/node = SubResource("VisualShaderNodeInput_of640")
+nodes/sky/46/position = Vector2(-3360, 1400)
+nodes/sky/47/node = SubResource("VisualShaderNodeFloatFunc_hgfr2")
+nodes/sky/47/position = Vector2(-2600, 1400)
+nodes/sky/48/node = SubResource("VisualShaderNodeFloatFunc_dcbr6")
+nodes/sky/48/position = Vector2(-2380, 1400)
+nodes/sky/49/node = SubResource("VisualShaderNodeFloatOp_ghgxf")
+nodes/sky/49/position = Vector2(-2900, 1380)
+nodes/sky/50/node = SubResource("VisualShaderNodeFloatParameter_qi2ro")
+nodes/sky/50/position = Vector2(-4000, -1140)
+nodes/sky/51/node = SubResource("VisualShaderNodeColorConstant_of640")
+nodes/sky/51/position = Vector2(-2520, 1140)
+nodes/sky/52/node = SubResource("VisualShaderNodeVectorOp_ylx21")
+nodes/sky/52/position = Vector2(-2220, 1000)
+nodes/sky/54/node = SubResource("VisualShaderNodeVectorDecompose_ghgxf")
+nodes/sky/54/position = Vector2(-2620, 1700)
+nodes/sky/55/node = SubResource("VisualShaderNodeInput_qi2ro")
+nodes/sky/55/position = Vector2(-2960, 1720)
+nodes/sky/56/node = SubResource("VisualShaderNodeFloatOp_qi2ro")
+nodes/sky/56/position = Vector2(-2180, 1640)
+nodes/sky/57/node = SubResource("VisualShaderNodeFloatOp_tokaq")
+nodes/sky/57/position = Vector2(-2200, 1840)
+nodes/sky/58/node = SubResource("VisualShaderNodeIf_saplr")
+nodes/sky/58/position = Vector2(-1780, 980)
+nodes/sky/59/node = SubResource("VisualShaderNodeFloatOp_m55wl")
+nodes/sky/59/position = Vector2(-2420, 1740)
+nodes/sky/60/node = SubResource("VisualShaderNodeIf_ghgxf")
+nodes/sky/60/position = Vector2(-1520, 1180)
+nodes/sky/61/node = SubResource("VisualShaderNodeTexture2DParameter_of640")
+nodes/sky/61/position = Vector2(-4300, 860)
+nodes/sky/62/node = SubResource("VisualShaderNodeInput_hgfr2")
+nodes/sky/62/position = Vector2(-3240, -1740)
+nodes/sky/63/node = SubResource("VisualShaderNodeFloatFunc_ylx21")
+nodes/sky/63/position = Vector2(-2480, -1740)
+nodes/sky/64/node = SubResource("VisualShaderNodeFloatFunc_saplr")
+nodes/sky/64/position = Vector2(-2260, -1740)
+nodes/sky/65/node = SubResource("VisualShaderNodeFloatOp_3vfad")
+nodes/sky/65/position = Vector2(-2780, -1760)
+nodes/sky/67/node = SubResource("VisualShaderNodeVectorDecompose_50tgm")
+nodes/sky/67/position = Vector2(-2500, -1440)
+nodes/sky/68/node = SubResource("VisualShaderNodeInput_k6dko")
+nodes/sky/68/position = Vector2(-2840, -1420)
+nodes/sky/69/node = SubResource("VisualShaderNodeFloatOp_fqtn7")
+nodes/sky/69/position = Vector2(-2200, -1500)
+nodes/sky/70/node = SubResource("VisualShaderNodeFloatOp_r5scv")
+nodes/sky/70/position = Vector2(-2220, -1300)
+nodes/sky/71/node = SubResource("VisualShaderNodeIf_qi2ro")
+nodes/sky/71/position = Vector2(-1291.0073, -1770.367)
+nodes/sky/72/node = SubResource("VisualShaderNodeIf_tokaq")
+nodes/sky/72/position = Vector2(-1551.0073, -1970.367)
+nodes/sky/connections = PackedInt32Array(6, 0, 7, 0, 5, 0, 8, 0, 4, 0, 8, 1, 7, 1, 8, 2, 2, 0, 9, 0, 3, 0, 9, 1, 7, 1, 10, 0, 22, 0, 23, 0, 23, 0, 24, 0, 23, 2, 24, 1, 24, 0, 12, 0, 11, 0, 9, 2, 25, 1, 26, 0, 26, 0, 27, 0, 28, 0, 25, 0, 27, 0, 29, 2, 30, 0, 31, 0, 25, 1, 30, 0, 31, 0, 32, 2, 25, 1, 11, 0, 25, 1, 33, 0, 25, 1, 34, 0, 9, 0, 34, 4, 34, 0, 10, 5, 18, 0, 19, 0, 10, 0, 0, 0, 9, 0, 18, 0, 33, 0, 34, 5, 19, 0, 33, 5, 35, 0, 33, 4, 29, 0, 35, 2, 9, 0, 35, 0, 19, 0, 35, 1, 37, 0, 36, 5, 36, 0, 10, 4, 38, 0, 39, 0, 8, 0, 37, 5, 8, 0, 38, 0, 12, 0, 38, 1, 39, 0, 36, 4, 7, 1, 36, 0, 7, 1, 37, 0, 32, 0, 40, 2, 8, 0, 40, 0, 40, 0, 37, 4, 39, 0, 40, 1, 43, 0, 44, 0, 44, 0, 45, 0, 42, 0, 45, 1, 47, 0, 48, 0, 46, 0, 49, 0, 49, 0, 47, 0, 50, 0, 49, 1, 44, 0, 52, 0, 51, 0, 52, 1, 55, 0, 54, 0, 45, 0, 58, 4, 52, 0, 58, 5, 48, 0, 58, 0, 54, 1, 59, 0, 59, 0, 56, 0, 59, 0, 57, 0, 56, 0, 58, 1, 57, 0, 60, 1, 48, 0, 60, 0, 45, 0, 60, 5, 58, 0, 60, 4, 60, 0, 19, 1, 61, 0, 12, 2, 12, 0, 43, 0, 12, 0, 18, 1, 63, 0, 64, 0, 65, 0, 63, 0, 68, 0, 67, 0, 67, 1, 69, 0, 67, 1, 70, 0, 72, 0, 71, 4, 64, 0, 72, 0, 64, 0, 71, 0, 69, 0, 72, 1, 70, 0, 71, 1, 45, 0, 72, 4, 45, 0, 71, 5, 52, 0, 72, 5, 71, 0, 39, 1, 62, 0, 65, 0, 50, 0, 65, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ms3uy"]
+shader = SubResource("VisualShader_som6x")
+shader_parameter/Sky_color_1 = Color(0.9254902, 0, 0.08627451, 1)
+shader_parameter/Sky_color_2 = Color(1, 0.59607846, 0.6156863, 1)
+shader_parameter/Texture2DParameter = ExtResource("1_x1rrh")
+shader_parameter/vein_speed = 0.3
+shader_parameter/Ground_color_1 = Color(0.6784314, 0, 0.54509807, 1)
+shader_parameter/Ground_color_2 = Color(0.3529412, 0, 0.22745098, 1)
+
+[sub_resource type="Sky" id="Sky_j1dw1"]
+sky_material = SubResource("ShaderMaterial_ms3uy")
+
+[sub_resource type="Environment" id="Environment_ms3uy"]
+background_mode = 2
+background_color = Color(0.66245234, 0.66245234, 0.6624523, 1)
+sky = SubResource("Sky_j1dw1")
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_exposure = 2.25
+tonemap_agx_white = 16.5
+ssao_enabled = true
+ssao_radius = 1.5
+ssao_intensity = 2.5
+ssil_enabled = true
+ssil_intensity = 1.2
+glow_enabled = true
+
+[node name="cave_env_node" type="Node3D" unique_id=2143671371]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1144965798]
+environment = SubResource("Environment_ms3uy")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1503239706]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.672672, 0)
+light_energy = 0.04
+shadow_enabled = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=2010236640]
+transform = Transform3D(0.82758266, 2.4537119e-08, -0.56134385, 0.56134385, -3.6174786e-08, 0.82758266, 0, -1, -4.3711385e-08, 0, 18.672672, -4.2849894)
+light_energy = 0.04
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="." unique_id=954608635]
+transform = Transform3D(1, 0, 0, 0, 0.55391234, 0.83257496, 0, -0.83257496, 0.55391234, 0, 18.672672, 5.474841)
+light_energy = 0.04
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="." unique_id=817802012]
+transform = Transform3D(0.761658, -2.8324074e-08, 0.64797926, -0.64797926, -3.329313e-08, 0.761658, 0, -1, -4.3711392e-08, 0, 18.672672, -9.896783)
+light_energy = 0.04
+
+[node name="DirectionalLight3D5" type="DirectionalLight3D" parent="." unique_id=1127381620]
+transform = Transform3D(1, 0, 0, 0, -0.5735733, 0.81915426, 0, -0.81915426, -0.5735733, 0, 18.672672, 8.305624)
+light_energy = 0.04

@@ -1044,3 +1044,4 @@ player_chars = Array[ExtResource("1_clc6w")]([ExtResource("8_0fky6"), ExtResourc
 game_over_scene = "uid://rppfsqmhy6x1"
 game_over_scene_cue = "mad_mage_victory"
 environment = ExtResource("8_0ksmt")
+environment_node = "res://map_data_res/envinroments/magic_map.tscn"

@@ -210,7 +210,7 @@ select_zones : Array[Vector2i], map_boundary : Rect2i, map_cells : Dictionary[Ve
 	
 	path.remove_at(0)
 	if path != []:
-		turn(move_to_direction[path[0] - prev_pos], true)
+		turn(move_to_direction[path[0] - prev_pos], true, true)
 		await self.direction_changed
 		current_direction = move_to_direction[path[0] - prev_pos]
 	
@@ -513,7 +513,10 @@ func turn_for_attack(target_cell : Vector2i):
 func skill(target_cell : Vector2i, skill_data : Skill_base, skill_is_jump := false,
 cells : Array[Vector2i] = []):
 	await get_tree().process_frame
-	turn_to_target(target_cell)
+	if skill_data.turn_to_animation_tartet:
+		turn_for_attack(target_cell)
+	else:
+		turn_to_target(target_cell)
 	await self.direction_changed
 	if skill_data.animation_node_UID != "":
 		#load_skill_animation(skill_data)
@@ -539,6 +542,9 @@ cells : Array[Vector2i] = []):
 		animate_skill_jump(target_cell)
 	else:
 		attack_finished.emit()
+	
+	if skill_data.turn_to_animation_tartet:
+		turn_to_target(target_cell, true)
 
 signal skill_loaded
 var skill_animation_node : Skill_animation_3d = null

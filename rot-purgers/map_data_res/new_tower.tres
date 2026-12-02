@@ -10728,3 +10728,4 @@ next_map_path = "uid://c65qqtxalpma"
 cutscene_cue = "final_push"
 player_chars = Array[ExtResource("1_4vewh")]([ExtResource("12_nclqm"), ExtResource("13_473e2"), ExtResource("14_gy2u6"), ExtResource("15_7djmx")])
 environment = ExtResource("11_6ha1x")
+environment_node = "res://map_data_res/envinroments/magic_map_2.tscn"

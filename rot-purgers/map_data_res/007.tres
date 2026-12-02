@@ -3514,3 +3514,4 @@ next_map_path = "uid://c65qqtxalpma"
 cutscene_cue = "duty"
 player_chars = Array[ExtResource("1_cm0e1")]([ExtResource("13_3fr55"), ExtResource("14_n8wmh"), ExtResource("15_6rlev"), ExtResource("16_mbn7s")])
 environment = ExtResource("10_6rlev")
+environment_node = "res://map_data_res/envinroments/magic_map_2.tscn"

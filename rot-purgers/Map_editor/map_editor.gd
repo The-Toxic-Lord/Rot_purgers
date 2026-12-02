@@ -319,8 +319,11 @@ func make_cell_depth(cell : Vector2i, _depth : int = selected_depth):
 	le.text_submitted.connect(change_data_depth.bind(cell))
 	cell_to_height_line[cell].position -= Vector2(0, 16)
 
+var loaded_map_data : Map_data
 func _on_map_editor_ui_generate_map() -> void:
 	var map_data := Map_data.new()
+	if loaded_map_data != null:
+		map_data = loaded_map_data
 	map_data.terrain_map_data = terrain_map_data
 	map_data.object_map_data = object_map_data
 	map_data.enemy_map_data = enemy_map_data
@@ -377,6 +380,7 @@ func load_map_data(file_path : String):
 	cell_to_terrain_node.clear()
 	
 	var save_data : Map_data = ResourceLoader.load(file_path)
+	loaded_map_data = save_data
 	terrain_map_data = save_data.terrain_map_data
 	object_map_data = save_data.object_map_data
 	enemy_map_data = save_data.enemy_map_data

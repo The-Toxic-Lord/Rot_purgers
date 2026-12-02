@@ -14,3 +14,4 @@ max_height_difference = 20
 max_dist = 5
 accuracy_modifier = 0.2
 animation_node_UID = "uid://dklyqy22aiis0"
+turn_to_animation_tartet = true

@@ -24,3 +24,4 @@ enum map_end_conditions { ENEMY, DOOR }
 @export var game_over_scene : String = ""
 @export var game_over_scene_cue : String = ""
 @export var environment : Environment
+@export var environment_node : String = ""

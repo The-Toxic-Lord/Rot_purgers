@@ -1180,3 +1180,4 @@ text_cue = "map_003"
 next_map_path = "uid://du5wjwaa46sn"
 player_chars = Array[ExtResource("1_71xa6")]([ExtResource("7_e4n2n"), ExtResource("8_wm0hp"), ExtResource("9_eeog0"), ExtResource("10_fyjf2")])
 environment = ExtResource("5_fyjf2")
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

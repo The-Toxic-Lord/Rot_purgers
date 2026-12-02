@@ -15,4 +15,5 @@ accuracy_modifier = 0.5
 rot_stage_add = 2
 line_of_sight_check = true
 animation_node_UID = "uid://bgtd4e1nc1ya1"
+turn_to_animation_tartet = true
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"

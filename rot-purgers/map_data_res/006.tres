@@ -853,3 +853,4 @@ next_map_path = "uid://c65qqtxalpma"
 cutscene_cue = "Zaar_tired"
 player_chars = Array[ExtResource("1_7owhy")]([ExtResource("9_3usr4"), ExtResource("10_fnpjt"), ExtResource("11_vjpvs"), ExtResource("12_d0qoo")])
 environment = ExtResource("6_vjpvs")
+environment_node = "res://map_data_res/envinroments/magic_map.tscn"

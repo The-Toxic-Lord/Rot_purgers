@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://cxcsauycqotwk"]
+
+[ext_resource type="Shader" uid="uid://v2xdydhfo824" path="res://map_data_res/envinroments/shaders/cave_cutscene.tres" id="1_w78dh"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ms3uy"]
+shader = ExtResource("1_w78dh")
+shader_parameter/Sky_color_1 = Color(0.24313726, 0.14117648, 0.13725491, 1)
+shader_parameter/Sky_color_2 = Color(0.44678533, 0.28288865, 0.27248046, 1)
+shader_parameter/Ground_color_1 = Color(0.24313726, 0.14117648, 0.13725491, 1)
+shader_parameter/Ground_color_2 = Color(0.16470589, 0.08627451, 0.08627451, 1)
+
+[sub_resource type="Sky" id="Sky_j1dw1"]
+sky_material = SubResource("ShaderMaterial_ms3uy")
+
+[sub_resource type="Environment" id="Environment_ms3uy"]
+background_mode = 2
+background_color = Color(0.66245234, 0.66245234, 0.6624523, 1)
+sky = SubResource("Sky_j1dw1")
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_exposure = 2.25
+tonemap_agx_white = 16.5
+ssao_enabled = true
+ssao_radius = 1.5
+ssao_intensity = 2.5
+ssil_enabled = true
+ssil_radius = 6.0
+glow_enabled = true
+
+[node name="cave_env_node" type="Node3D" unique_id=2143671371]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1144965798]
+environment = SubResource("Environment_ms3uy")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1503239706]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.672672, 0)
+light_color = Color(0.62352943, 0.7058824, 0.8235294, 1)
+light_energy = 0.1
+shadow_enabled = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=2010236640]
+transform = Transform3D(0.82758266, 2.4537119e-08, -0.56134385, 0.56134385, -3.6174786e-08, 0.82758266, 0, -1, -4.3711385e-08, 0, 18.672672, -4.2849894)
+light_color = Color(0.62352943, 0.7058824, 0.8235294, 1)
+light_energy = 0.1
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="." unique_id=954608635]
+transform = Transform3D(1, 0, 0, 0, 0.55391234, 0.83257496, 0, -0.83257496, 0.55391234, 0, 18.672672, 5.474841)
+light_color = Color(0.62352943, 0.7058824, 0.8235294, 1)
+light_energy = 0.1
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="." unique_id=817802012]
+transform = Transform3D(0.761658, -2.8324074e-08, 0.64797926, -0.64797926, -3.329313e-08, 0.761658, 0, -1, -4.3711392e-08, 0, 18.672672, -9.896783)
+light_color = Color(0.62352943, 0.7058824, 0.8235294, 1)
+light_energy = 0.1
+
+[node name="DirectionalLight3D5" type="DirectionalLight3D" parent="." unique_id=1127381620]
+transform = Transform3D(1, 0, 0, 0, -0.5735733, 0.81915426, 0, -0.81915426, -0.5735733, 0, 18.672672, 8.305624)
+light_color = Color(0.62352943, 0.7058824, 0.8235294, 1)
+light_energy = 0.1

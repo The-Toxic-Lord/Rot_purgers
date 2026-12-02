@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_00jhr"]
 [ext_resource type="Resource" uid="uid://34aejkmspc04" path="res://dialogue/texts/camp.dialogue" id="2_hu135"]
 [ext_resource type="AudioStream" uid="uid://6ly4tp0svp25" path="res://sound/Music/alkakrab/Dark Ambient 1.ogg" id="3_5agcj"]
-[ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="3_hu135"]
 [ext_resource type="PackedScene" uid="uid://db62brkwigfba" path="res://Workshop/campfire.tscn" id="4_0rggq"]
 [ext_resource type="AudioStream" uid="uid://d3e7741foc6um" path="res://sound/Music/alkakrab/Ambience 5.ogg" id="4_k2mna"]
 [ext_resource type="Script" uid="uid://dud0dpynr11sk" path="res://map_data_res/Cutscenes/cutscene_player.gd" id="5_g44oi"]
@@ -24,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://cykqggsfoqhqp" path="res://3d_map/map_cell_materials/material_textures/Tile_25-128x128.png" id="18_nufhj"]
 [ext_resource type="Material" uid="uid://c27l174y6lnwi" path="res://3d_map/map_cell_materials/tile_floor.tres" id="19_qm37w"]
 [ext_resource type="ArrayMesh" uid="uid://yobxpbt374w4" path="res://Workshop/floor_mesh.tres" id="20_5agcj"]
+[ext_resource type="PackedScene" uid="uid://nhhjrdvgxoqb" path="res://map_data_res/envinroments/magic_map.tscn" id="24_k2mna"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_5u0sb"]
 size = Vector2(2, 2)
@@ -1788,9 +1788,6 @@ chars = [NodePath("Zaar5"), NodePath("Alastor1"), NodePath("Aven"), NodePath("El
 cameras = [NodePath("Camera3D")]
 music = Array[AudioStream]([ExtResource("3_5agcj"), ExtResource("4_k2mna"), ExtResource("5_xhuor"), ExtResource("6_ibrph"), ExtResource("7_k2mna")])
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1517063395]
-environment = ExtResource("3_hu135")
-
 [node name="Campfire" parent="." unique_id=1718168442 instance=ExtResource("4_0rggq")]
 
 [node name="VFXBasicFire_01" parent="Campfire" index="1" unique_id=2052583828]
@@ -2076,7 +2073,7 @@ visible = false
 transform = Transform3D(-0.49396092, 0, 0.07747509, 0, 0.5, 0, -0.07747509, 0, -0.49396092, -0.13876675, 0, -0.1805197)
 
 [node name="Alastor1" parent="." unique_id=125655584 instance=ExtResource("10_k2mna")]
-transform = Transform3D(0.002551626, 0, 0.9999958, 0, 1, 0, -0.9999958, 0, 0.002551626, -1.847, 0, 0.058)
+transform = Transform3D(0.002551626, 0, 0.99999577, 0, 1, 0, -0.99999577, 0, 0.002551626, -1.847, 0, 0.058)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
@@ -2087,7 +2084,7 @@ visible = false
 transform = Transform3D(0.0012758143, 0, -0.49999842, 0, 0.5, 0, 0.49999842, 0, 0.0012758143, -0.032694675, 0.20292139, -0.5629208)
 
 [node name="Aven" parent="." unique_id=466615560 instance=ExtResource("12_ibrph")]
-transform = Transform3D(-0.9987064, 0, 0.05082548, 0, 1, 0, -0.05082548, 0, -0.9987064, -0.25781405, 0.051544726, 1.9019257)
+transform = Transform3D(-0.99870634, 0, 0.050825477, 0, 1, 0, -0.050825477, 0, -0.99870634, -0.25781405, 0.051544726, 1.9019257)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
@@ -2107,6 +2104,8 @@ visible = false
 
 [node name="rock_elliot" parent="Ellio3" unique_id=1156241977 instance=ExtResource("13_jn71b")]
 transform = Transform3D(-0.034282133, 0, -0.49882334, 0, 0.5, 0, 0.49882334, 0, -0.034282133, -0.10210336, 0.07292658, -0.26450455)
+
+[node name="cave_env_node" parent="." unique_id=2143671371 instance=ExtResource("24_k2mna")]
 
 [editable path="Campfire"]
 [editable path="Zaar5"]

@@ -23,6 +23,8 @@ func start(target : Vector3, cells : Array[Vector2i] = []) -> void:
 	var tween := create_tween()
 	tween.tween_property(self, "global_position", target_pos, 0.5)
 	tween.tween_callback(ObjectLink.map_gen.spawn_rot_zone.bind(target_cell))
+	var sfx : AudioStream = preload("res://sound/SFX/EMP_01_s01.wav")
+	tween.tween_callback(SoundHandler.play_sfx.bind(sfx, -6))
 	tween.tween_callback(animation_finished.emit)
 	projectile_send.emit()
 

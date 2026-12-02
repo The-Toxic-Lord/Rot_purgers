@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://wm3k8l6rkhmg" path="res://map_data_res/Cutscenes/Cutscene.gd" id="1_ee0fi"]
 [ext_resource type="PackedScene" uid="uid://b57jse1cfeshi" path="res://3d_map/map_cell.tscn" id="2_41mlh"]
 [ext_resource type="Resource" uid="uid://be4c3d3vnci72" path="res://dialogue/texts/mad_mage.dialogue" id="2_gnan7"]
-[ext_resource type="Environment" uid="uid://b3qlx6eainf8l" path="res://Workshop/Enviroments/magic_envt.tres" id="3_3iggx"]
 [ext_resource type="AudioStream" uid="uid://ddyyxkysd323q" path="res://sound/Music/alkakrab/Dark Ambient 4.ogg" id="3_e3f3j"]
 [ext_resource type="Texture2D" uid="uid://cykqggsfoqhqp" path="res://3d_map/map_cell_materials/material_textures/Tile_25-128x128.png" id="3_gnan7"]
 [ext_resource type="Material" uid="uid://c27l174y6lnwi" path="res://3d_map/map_cell_materials/tile_floor.tres" id="4_3iggx"]
@@ -19,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://dcwsgdo2lf8e1" path="res://blender_models/Chars/Mad_mage.glb" id="11_ajwbs"]
 [ext_resource type="PackedScene" uid="uid://dr4fjc8045gap" path="res://blender_models/Chars/Zaar.glb" id="12_vq7o0"]
 [ext_resource type="PackedScene" uid="uid://cab586b27pb30" path="res://blender_models/Chars/Evelyn.glb" id="15_yo0s1"]
+[ext_resource type="PackedScene" uid="uid://0jqrn7f1m5vy" path="res://map_data_res/envinroments/magic_map_3.tscn" id="19_ern5q"]
 
 [sub_resource type="Animation" id="Animation_gnan7"]
 length = 0.001
@@ -4028,7 +4028,7 @@ tracks/4/path = NodePath("Mad_mage")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(1.9, 5),
+"times": PackedFloat32Array(0.93333334, 5),
 "transitions": PackedFloat32Array(1, 1),
 "values": [{
 "args": [],
@@ -5908,9 +5908,6 @@ music = Array[AudioStream]([ExtResource("3_e3f3j"), ExtResource("4_mbw6q"), ExtR
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1945350222]
 libraries/ = SubResource("AnimationLibrary_ee0fi")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2141279964]
-environment = ExtResource("3_3iggx")
-
 [node name="Map_cell_holder" type="Node3D" parent="." unique_id=1096133750]
 unique_name_in_owner = true
 
@@ -6907,7 +6904,7 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/stand_up/blend_amount = 0.0
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=936282732]
-transform = Transform3D(0.99996185, 0.0007226859, -0.0086972, 0, 0.9965654, 0.08280857, 0.00872718, -0.08280548, 0.99652666, 12.0852785, 4.7405396, 27.798355)
+transform = Transform3D(0.99996185, 0.0007226859, -0.0086972, 0, 0.9965654, 0.08280856, 0.00872718, -0.08280548, 0.9965266, 12.0852785, 4.7405396, 27.798355)
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=708150231]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, -2.9802322e-08, 5.9604645e-08, 1, 0.03564155, -0.08756387, -0.1681788)
@@ -7011,6 +7008,8 @@ transform = Transform3D(1, 3.5527137e-15, -1.4210855e-14, 8.881784e-16, 1.000000
 light_color = Color(0.42352942, 0.16078432, 0.6509804, 1)
 light_energy = 10.0
 omni_range = 0.05
+
+[node name="cave_env_node" parent="." unique_id=2143671371 instance=ExtResource("19_ern5q")]
 
 [editable path="Mad_mage"]
 [editable path="Zaar"]
