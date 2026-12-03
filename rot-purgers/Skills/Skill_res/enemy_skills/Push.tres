@@ -6,10 +6,10 @@
 [resource]
 script = ExtResource("1_eqlia")
 name = "Push"
-magic_cost = 5
 skill_map = ExtResource("2_7gcut")
 damage = 1.2
 stat_used = 4
 defence_stat = 5
 move_mode = 2
+char_animation_id = null
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"

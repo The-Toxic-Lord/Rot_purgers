@@ -53,6 +53,8 @@ signal attack_finished
 signal animation_ended
 signal skill_animated
 
+@export var spell_start: Node3D
+
 func set_rot(stage : int):
 	if material is ShaderMaterial:
 		material.set_shader_parameter("rot_stage", stage)
@@ -150,7 +152,7 @@ func check_dead(display_mini = false):
 	await get_tree().process_frame
 	if stats.health == 0:
 		await ObjectLink.map_gen.remove_enemy(self)
-		await BattleHandler.char_dies(self)
+		BattleHandler.char_dies(self)
 		is_dead = true
 		data_removed.emit()
 		if display_mini:
@@ -458,7 +460,8 @@ func attack(target_cell : Vector2i):
 	for neib in neighbors_sides:
 		var cell := neib + map_pos
 		if target_cell == cell:
-			await melee_attack()
+			melee_attack()
+			await projectile_hit
 			ranged_checK = false
 			break
 	if ranged_checK:
@@ -476,6 +479,7 @@ func melee_attack():
 			attack_trail.turn_on()
 		char_animation.play("Attack_1")
 		await char_animation.animation_finished
+		projectile_hit.emit()
 		if attack_trail != null:
 			attack_trail.turn_off()
 		char_animation.play("Attack_1_back")
@@ -531,12 +535,16 @@ cells : Array[Vector2i] = []):
 			pos = ObjectLink.map_gen.map_cells[target_cell].position
 		else:
 			pos = Vector3(target_cell.x * 2.0, 0, target_cell.y * 2.0)
-		await skill_windup()
+		await skill_windup(skill_data.char_animation_id)
 		skill_node.show()
 		skill_node.start(pos, cells)
 		await skill_node.projectile_send
 		animate_skill(skill_node)
 		await skill_node.animation_finished
+	elif !skill_is_jump:
+		await skill_windup()
+		animate_skill(null)
+		await projectile_hit
 	
 	if skill_is_jump:
 		animate_skill_jump(target_cell)
@@ -559,12 +567,28 @@ func skill_animation_loaded():
 	skill_animation_node = skill_animation_thread.wait_to_finish()
 	skill_loaded.emit()
 
-func skill_windup():
-	pass
+var current_id : int = 0
+func skill_windup(id := 0):
+	current_id = id
+	if char_animation.has_animation("Spell_1_windup"):
+		char_animation.play("Spell_1_windup")
+		await char_animation.animation_finished
 
 @warning_ignore("unused_parameter")
 func animate_skill(skill_node : Skill_animation_3d):
 	await get_tree().process_frame
+	if char_animation.has_animation("Spell_1") and skill_node == null:
+		char_animation.play("Spell_1")
+		await char_animation.animation_finished
+		projectile_hit.emit()
+		char_animation.play("Spell_1_back")
+		await char_animation.animation_finished
+		char_animation.play("Idle")
+	elif skill_node != null and char_animation.has_animation("Spell_1_back"):
+		await skill_node.animation_finished
+		char_animation.play("Spell_1_back")
+		await char_animation.animation_finished
+		char_animation.play("Idle")
 	skill_animated.emit()
 
 func animate_skill_jump(target_cell):

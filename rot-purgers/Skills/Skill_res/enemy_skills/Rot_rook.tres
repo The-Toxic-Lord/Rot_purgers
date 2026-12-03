@@ -14,4 +14,6 @@ max_dist = 5
 accuracy_modifier = 0.2
 rot_stage_add = 1
 line_of_sight_check = true
+animation_node_UID = "uid://de17bifjndgk0"
+char_animation_id = 1
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"

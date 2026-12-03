@@ -14,5 +14,7 @@ max_height_difference = 50
 max_dist = 6
 accuracy_modifier = 0.2
 line_of_sight_check = true
+animation_node_UID = "uid://ccqarcmi4sr6w"
+char_animation_id = 1
 turn_to_animation_tartet = true
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"

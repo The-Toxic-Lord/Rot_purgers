@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cbug7vxesk4j6"
-path="res://.godot/imported/Crystal_dude2.glb-c1d35bb81e2ffed3197e4f178e65779a.scn"
+uid="uid://dgsotg6f5kyej"
+path="res://.godot/imported/Crystal_dude.glb-e8fac9816046fa035a6ad6700d9d458c.scn"
 
 [deps]
 
-source_file="res://blender_models/Crystal_dude2.glb"
-dest_files=["res://.godot/imported/Crystal_dude2.glb-c1d35bb81e2ffed3197e4f178e65779a.scn"]
+source_file="res://blender_models/Chars/Crystal_dude.glb"
+dest_files=["res://.godot/imported/Crystal_dude.glb-e8fac9816046fa035a6ad6700d9d458c.scn"]
 
 [params]
 
@@ -42,10 +42,10 @@ materials/extract_path=""
 _subresources={
 "animations": {
 "Idle": {
-"save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://blender_models/animations/crystal_dude_Idle.tres",
+"save_to_file/enabled": false,
+"save_to_file/fallback_path": "",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://c4v4gr25mnamw",
+"save_to_file/path": "",
 "settings/loop_mode": 1,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,

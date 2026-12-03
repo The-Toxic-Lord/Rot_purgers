@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://mcx4phaimhpc"]
 
-[ext_resource type="Script" uid="uid://de4ffuqj8v6xm" path="res://3d_map/Character_nodes/character_node.gd" id="1_jo33x"]
+[ext_resource type="Script" uid="uid://q753vkgm8rkg" path="res://3d_map/Character_nodes/Aven/Aven.gd" id="1_5xprj"]
 [ext_resource type="Texture2D" uid="uid://dj1xbfjn7r2fq" path="res://blender_models/Chars/Aven_True_Aven_texture.png" id="2_lxm4k"]
 [ext_resource type="PackedScene" uid="uid://bugdajyv2i82u" path="res://blender_models/Chars/Aven.glb" id="3_lxm4k"]
 
@@ -124,12 +124,13 @@ _data = {
 &"move_step": SubResource("Animation_87fr6")
 }
 
-[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton")]
-script = ExtResource("1_jo33x")
+[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "spell_start")]
+script = ExtResource("1_5xprj")
 texture = ExtResource("2_lxm4k")
 char_animation = NodePath("Aven/AnimationPlayer")
 char_model_node = NodePath("Aven")
 skeleton = NodePath("Aven/Armature/Skeleton3D")
+spell_start = NodePath("Aven/Armature/Skeleton3D/BoneAttachment3D/Spell_start")
 
 [node name="Damage_numbers" type="Label3D" parent="." unique_id=92879057]
 unique_name_in_owner = true
@@ -159,6 +160,14 @@ outline_size = 8
 
 [node name="Aven" parent="." unique_id=91258124 instance=ExtResource("3_lxm4k")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Aven/Armature/Skeleton3D" parent_id_path=PackedInt32Array(91258124, 1899481304) index="11" unique_id=368098447]
+transform = Transform3D(-0.03944294, 0.99922156, -4.128952e-08, -0.99922186, -0.03944302, -1.0994656e-06, -1.1006045e-06, -1.8650868e-09, 0.9999995, 2.1765132, 1.6318891, -1.4096816)
+bone_name = "Fingers.L"
+bone_idx = 9
+
+[node name="Spell_start" type="Node3D" parent="Aven/Armature/Skeleton3D/BoneAttachment3D" unique_id=306161597]
+unique_name_in_owner = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1208074022]
 libraries/Movement_anim = SubResource("AnimationLibrary_ip05d")

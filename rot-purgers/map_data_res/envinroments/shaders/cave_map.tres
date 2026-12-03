@@ -22,7 +22,7 @@ texture = SubResource("NoiseTexture2D_j1dw1")
 default_input_values = [0, 0.7, 1, 0.0]
 
 [sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_7r5jx"]
-constant = Color(0.078591295, 0.0711072, 0.0686124, 1)
+constant = Color(0.023529412, 0.023529412, 0.023529412, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_3kibk"]
 operator = 2
@@ -99,7 +99,7 @@ operator = 2
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_laaek"]
 
 [sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_3kibk"]
-constant = Color(0.1724124, 0.15919015, 0.15257967, 1)
+constant = Color(0.03529412, 0.03529412, 0.03529412, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_gofa5"]
 output_port_for_preview = 0

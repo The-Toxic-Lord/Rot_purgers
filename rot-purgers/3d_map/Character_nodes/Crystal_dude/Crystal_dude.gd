@@ -3,7 +3,14 @@ extends Character_node
 #signal projectile_hit
 
 func ranged_attack(target_cell : Vector2i):
+	char_animation.play("Ranged_1_windup")
+	await char_animation.animation_finished
+	char_animation.play("Ranged_1")
+	await char_animation.animation_finished
 	await spawn_projectile(target_cell)
+	char_animation.play("Ranged_1_back")
+	await char_animation.animation_finished
+	char_animation.play("Idle")
 
 func spawn_projectile(target_cell : Vector2i):
 	var projectile : Projectile_3d = load("uid://dpujirha88ifa").instantiate()
@@ -16,7 +23,8 @@ func spawn_projectile(target_cell : Vector2i):
 		ObjectLink.map_gen.map_cells[target_cell].position.y + 1.5, target_cell.y * 2.0)
 	else:
 		target = Vector3(target_cell.x * 2.0, 0, target_cell.y * 2.0)
-	projectile.start(target)
+	#projectile.start(target)
+	projectile.look_at(target)
 	
 	var tween := create_tween()
 	tween.tween_property(projectile, "global_position", target, 0.5)

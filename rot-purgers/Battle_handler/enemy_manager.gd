@@ -108,6 +108,7 @@ func handle_normal_AI(enemy : Character_node):
 	
 	for cell in occupied_cells:
 		move_cells.erase(cell)
+	move_cells.append(enemy.map_pos)
 	if await AI_can_use_skill(move_cells, enemy):
 		enemy.stats.AI_type = Character_stats.AI_types.CHARGER
 		return

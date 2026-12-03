@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rmf4p254h6px"
-path.s3tc="res://.godot/imported/Crystal_dude2_normals_Crystal_dude_texture-export.png-21a06923f9742e4381ebc9f3b44b0137.s3tc.ctex"
+uid="uid://cbb3oox0ssn4e"
+path.s3tc="res://.godot/imported/crawler_captain_Crawler_captain.png-214848688328d218f4867897066ef68e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "abc8d0c4afdecf1a226a802652ac6a4b"
+"md5": "b33b63a8c0c51f94cd9ed3d5f1e51173"
 }
 
 [deps]
 
-source_file="res://blender_models/Crystal_dude2_normals_Crystal_dude_texture-export.png"
-dest_files=["res://.godot/imported/Crystal_dude2_normals_Crystal_dude_texture-export.png-21a06923f9742e4381ebc9f3b44b0137.s3tc.ctex"]
+source_file="res://blender_models/Chars/crawler_captain_Crawler_captain.png"
+dest_files=["res://.godot/imported/crawler_captain_Crawler_captain.png-214848688328d218f4867897066ef68e.s3tc.ctex"]
 
 [params]
 

@@ -24,7 +24,7 @@ output_port_for_preview = 0
 default_input_values = [0, 0.6, 1, 0.0]
 
 [sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_c4ftv"]
-constant = Color(0.078591295, 0.0711072, 0.0686124, 1)
+constant = Color(0.023529412, 0.023529412, 0.023529412, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_qfhwm"]
 output_port_for_preview = 0
@@ -85,7 +85,7 @@ operator = 2
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_f76ly"]
 
 [sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_jhjvm"]
-constant = Color(0.1724124, 0.15919015, 0.15257967, 1)
+constant = Color(0.04147911, 0.037778236, 0.034263227, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_pgnvm"]
 output_port_for_preview = 0

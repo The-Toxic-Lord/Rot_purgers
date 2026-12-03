@@ -40,6 +40,7 @@ var values : Dictionary[Vector2i, float] = {}
 
 var shader : ShaderMaterial
 
+var prev_update_time : float
 func _ready() -> void:
 	map = noise.get_image()
 	map.decompress()
@@ -75,6 +76,7 @@ func _ready() -> void:
 		%TextureRect2.texture = ImageTexture.create_from_image(test)
 	if !debug:
 		%CanvasLayer.hide()
+	prev_update_time = Time.get_unix_time_from_system()
 
 @onready var texture_rect: TextureRect = %TextureRect
 
@@ -137,7 +139,7 @@ func synapse_update():
 			residing_num += 1
 		else:
 			values[pixel] = value
-			map.set_pixelv(pixel, Color.RED * value)
+			map.set_pixelv(pixel, Color(value,0,0,1))
 	mutex_rise.unlock()
 	mutex_cooldown.lock()
 	copy = residing_pixels.duplicate(true)
@@ -152,10 +154,10 @@ func synapse_update():
 			else:
 				pixels_num += 1
 				pixels.append(pixel)
-			map.set_pixelv(pixel, Color.RED * 0.0)
+			map.set_pixelv(pixel, Color(0,0,0,1))
 		else:
 			values[pixel] = value
-			map.set_pixelv(pixel, Color.RED * value)
+			map.set_pixelv(pixel, Color(value,0,0,1))
 	mutex_res.unlock()
 	mutex_cooldown.unlock()
 	if !use_cooldown:
@@ -195,7 +197,8 @@ func free_pixels():
 	mutex_cooldown.unlock()
 
 func _exit_tree() -> void:
-	thread.wait_to_finish()
+	if thread.is_alive():
+		thread.wait_to_finish()
 
 
 

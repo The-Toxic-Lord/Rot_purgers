@@ -2,16 +2,18 @@ extends Character_node
 
 class_name Mad_mage
 
-@onready var spell_start: Node3D = %Spell_start
-
 func animate_skill(skill_node : Skill_animation_3d):
 	await skill_node.animation_finished
-	char_animation.play("Spell_back")
+	char_animation.play(id_to_name_back[current_id])
 	await char_animation.animation_finished
 	char_animation.play("Idle")
 
-func skill_windup():
-	char_animation.play("Spell_windup")
+var id_to_name_wind : Array[String] = ["Spell_windup", "Spell_windup_02"]
+var id_to_name_back : Array[String] = ["Spell_back", "Spell_back_02"]
+
+func skill_windup(id := 0):
+	current_id = id
+	char_animation.play(id_to_name_wind[id])
 	await char_animation.animation_finished
 
 func make_jump(target_cell : Vector2i):

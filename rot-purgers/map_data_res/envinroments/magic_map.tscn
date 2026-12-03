@@ -300,6 +300,7 @@ process_thread_group = 2
 process_thread_group_order = 1
 process_thread_messages = 2
 script = ExtResource("1_dcbr6")
+debug = false
 noise = ExtResource("1_of640")
 step = 0.9
 invert = true
