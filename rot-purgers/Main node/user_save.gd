@@ -18,6 +18,11 @@ func add_achievement(diff : Global_data.Difficulty, line : String):
 		await check_cue("HARD_all_alive")
 	GlobalData.clear_data()
 	save_self()
+	match diff:
+		Global_data.Difficulty.HARD:
+			add_achievement(Global_data.Difficulty.NORMAL, line)
+		Global_data.Difficulty.EASY:
+			add_achievement(Global_data.Difficulty.HARD, line)
 
 func check_cue(cue : String):
 	if achievements.has(cue):

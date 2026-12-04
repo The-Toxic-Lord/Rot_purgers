@@ -6799,7 +6799,7 @@ transform = Transform3D(-0.99999994, 0, -1.5099579e-07, 0, 0.9999999, 0, 1.50995
 script = ExtResource("8_r54y2")
 start_anim = "Idle"
 
-[node name="Skeleton3D" parent="Mad_mage/Armature" parent_id_path=PackedInt32Array(82481975, 1952651028) index="0" unique_id=758870393]
+[node name="Skeleton3D" parent="Mad_mage/Armature" parent_id_path=PackedInt32Array(82481975, 1209016176) index="0" unique_id=706463005]
 bones/0/position = Vector3(0.99423605, -0.17601645, -1.6584761)
 bones/0/rotation = Quaternion(-0.5194856, 0.4388819, -0.5438441, 0.49168196)
 bones/1/position = Vector3(-0.90778744, 0.051288605, -1.216522)
@@ -6835,7 +6835,7 @@ bones/27/position = Vector3(5.0301987e-05, -2.3190185e-05, 0.00048411495)
 bones/27/rotation = Quaternion(0.9469912, -0.0072120246, -0.007586829, -0.32108903)
 bones/29/rotation = Quaternion(0.99882287, 0, -0.048506252, 0)
 
-[node name="Head" parent="Mad_mage/Armature/Skeleton3D" index="5" unique_id=308828158]
+[node name="Head" parent="Mad_mage/Armature/Skeleton3D" index="5" unique_id=1799871721]
 transform = Transform3D(1.0000002, 0, 0, 0, 1.000001, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="AnimationTree" type="AnimationTree" parent="Mad_mage" unique_id=1032652655]
@@ -6904,7 +6904,7 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/stand_up/blend_amount = 0.0
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=936282732]
-transform = Transform3D(0.99996185, 0.0007226859, -0.0086972, 0, 0.9965654, 0.08280856, 0.00872718, -0.08280548, 0.9965266, 12.0852785, 4.7405396, 27.798355)
+transform = Transform3D(0.99996185, 0.0007226859, -0.008697199, 0, 0.9965654, 0.082808554, 0.00872718, -0.08280548, 0.99652654, 12.0852785, 4.7405396, 27.798355)
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=708150231]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, -2.9802322e-08, 5.9604645e-08, 1, 0.03564155, -0.08756387, -0.1681788)
@@ -7010,6 +7010,7 @@ light_energy = 10.0
 omni_range = 0.05
 
 [node name="cave_env_node" parent="." unique_id=2143671371 instance=ExtResource("19_ern5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.304218, 15.173994, 15.277788)
 
 [editable path="Mad_mage"]
 [editable path="Zaar"]

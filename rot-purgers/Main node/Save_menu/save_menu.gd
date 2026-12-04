@@ -33,11 +33,21 @@ func populate_menu():
 			add_new_save(save)
 
 func delete_save(save_name : String):
+	var temp := %Saves_box.get_children()
+	var id : int = temp.find(save_name_to_slot[save_name])
+	if !%Add_save_bt.visible:
+		id -= 1
 	var file_name : String = save_name + ".tres"
 	save_name_to_slot[save_name].queue_free()
 	save_name_to_slot.erase(save_name)
 	var dir := DirAccess.open(saves_path)
 	dir.remove(file_name)
+	await get_tree().process_frame
+	temp = %Saves_box.get_children()
+	if temp.size() < id + 1:
+		temp[id-1].focus()
+	else:
+		temp[id].focus()
 
 func add_new_save(save : Game_save):
 	var save_slot : Save_slot = preload("uid://baqggypr4tsfn").instantiate()
@@ -46,6 +56,7 @@ func add_new_save(save : Game_save):
 	save_slot.load.connect(load_save.emit)
 	save_slot.delete.connect(delete_save)
 	save_slot.overwrite.connect(overwrite_save)
+	save_slot.focused.connect(make_current.bind(save_slot))
 	saves_box.move_child(save_slot, 1)
 	save_name_to_slot[save.save_name] = save_slot
 
@@ -58,6 +69,10 @@ func _on_add_save_bt_pressed(overwrite : bool = false) -> void:
 		await temp_save.make_dialogue_save()
 	if !overwrite:
 		%Save_name_box.show()
+		var te := Time.get_datetime_string_from_system(false)
+		te = te.replace("T", " ")
+		%Name_edit.text = te
+		%Ok_name_bt.grab_focus()
 
 func name_submited(over_name : String = ""):
 	if over_name == "":
@@ -70,6 +85,7 @@ func name_submited(over_name : String = ""):
 	add_new_save(temp_save)
 	ResourceSaver.save(temp_save, saves_path + temp_save.save_name + ".tres")
 	%Save_name_box.hide()
+	%Add_save_bt.focus()
 
 func _on_back_bt_pressed() -> void:
 	hide()
@@ -98,6 +114,8 @@ func _input(event: InputEvent) -> void:
 			%Add_save_bt.grab_focus()
 		else:
 			_on_back_bt_pressed()
+	if event.is_action_pressed("show_skill_move_zone") and current_focus != null:
+		delete_save(current_focus.save_name)
 
 func hide_new_save():
 	%Add_save_bt.hide()
@@ -124,7 +142,9 @@ func _on_visibility_changed() -> void:
 	else:
 		in_save_menu = false
 
-
+var current_focus : Save_slot = null
+func make_current(save_slot : Save_slot = null):
+	current_focus = save_slot
 
 
 

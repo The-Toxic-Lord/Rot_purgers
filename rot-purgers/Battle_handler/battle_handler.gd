@@ -34,14 +34,14 @@ func new_battle_start():
 	working = false
 
 func add_attack(attacker : Character_node, target : Character_node):
-	print("Order added by " + attacker.stats.name)
+	#print("Order added by " + attacker.stats.name)
 	var order_data := Order_data.new()
 	order_data.make(attacker, target)
 	order_array.append(order_data)
 
 func add_skill(attacker : Character_node, skill : Skill_base, 
 damage_cells : Array[Vector2i], move_cells : Array[Vector2i], selected_cell : Vector2i):
-	print("Order added by " + attacker.stats.name)
+	#print("Order added by " + attacker.stats.name)
 	var order := Order_skill_data.new()
 	order.make_skill(attacker, skill, damage_cells, move_cells, selected_cell)
 	order_array.append(order)
@@ -72,7 +72,7 @@ func execute_orders():
 		if !working:
 			break
 		var attacker : Character_node = get_node(order_data.attacker)
-		print("handling order by " + attacker.name)
+		#print("handling order by " + attacker.name)
 		map_gen.set_camera_target(attacker)
 		map_gen.set_selector(attacker.map_pos)
 		attacker.can_undo_move = false
@@ -87,7 +87,7 @@ func execute_orders():
 		else:
 			handle_attack(order_data)
 		await order_handled
-		print("order handled by " + attacker.name)
+		#print("order handled by " + attacker.name)
 	order_array.clear()
 	state = prev_state
 	if map_gen != null:
@@ -156,7 +156,7 @@ func handle_skill(order : Order_skill_data):
 		if enemies.has(attacker):
 			for cell in order.move_cells:
 				if map_gen.char_positions.has(cell):
-					print("order failed")
+					#print("order failed")
 					en_mng.salwage_failed_order(attacker)
 					order_handled.emit()
 					return
@@ -169,7 +169,7 @@ func handle_skill(order : Order_skill_data):
 			dmg_mng.skill_mass(order)
 		await dmg_mng.order_ended
 	free_char_from_order(order)
-	print("skill handled")
+	#print("skill handled")
 	order_handled.emit()
 
 func handle_heal(order : Order_heal):

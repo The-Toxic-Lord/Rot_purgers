@@ -73,3 +73,5 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
 text = "SAVE_LOAD"
+
+[connection signal="focus_entered" from="Load_bt_big" to="." method="_on_load_bt_big_focus_entered"]

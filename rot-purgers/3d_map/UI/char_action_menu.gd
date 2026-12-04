@@ -30,6 +30,7 @@ func update_disabled(ch_node : Character_node):
 		%Spell.disabled = true
 		%Defend.disabled = true
 		%Stats.disabled = true
+		%Stat_boost.disabled = true
 		return
 	if ch_node.has_order:
 		%Move.disabled = true
@@ -37,9 +38,11 @@ func update_disabled(ch_node : Character_node):
 		%Spell.disabled = true
 		%Defend.disabled = true
 		%Stats.disabled = true
+		%Stat_boost.disabled = true
 		return
 	if ch_node.can_move:
 		%Move.disabled = false
+		%Stat_boost.disabled = true
 	else:
 		%Move.disabled = true
 	if ch_node.can_attack:

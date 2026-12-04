@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rfie800c2sm5"
-path.s3tc="res://.godot/imported/True_Aven_True_Aven_texture.png-a484e22b9a297680ae2f6b00b8e6fc32.s3tc.ctex"
+uid="uid://d0yrgufltkr31"
+path.s3tc="res://.godot/imported/better_crawler_Crawler_texture.png-154dbca692e64e1eca7208da1604dade.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "6a94a87fdd07c0f76aeccc627b2338e2"
+"md5": "9167b0bedb459d441d25001a0cc4d4f1"
 }
 
 [deps]
 
-source_file="res://blender_models/True_Aven_True_Aven_texture.png"
-dest_files=["res://.godot/imported/True_Aven_True_Aven_texture.png-a484e22b9a297680ae2f6b00b8e6fc32.s3tc.ctex"]
+source_file="res://blender_models/Chars/better_crawler_Crawler_texture.png"
+dest_files=["res://.godot/imported/better_crawler_Crawler_texture.png-154dbca692e64e1eca7208da1604dade.s3tc.ctex"]
 
 [params]
 

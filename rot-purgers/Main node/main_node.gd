@@ -43,7 +43,8 @@ func load_save(save_name : String):
 	await transition_start()
 	if background != null:
 		background.queue_free()
-	clear_scene()
+	await clear_scene()
+	await get_tree().process_frame
 	DialogueBalloon.hide()
 	var save = ResourceLoader.load("user://saves/" + save_name + ".tres", "", ResourceLoader.CACHE_MODE_IGNORE_DEEP)
 	await GlobalData.load_save(save)

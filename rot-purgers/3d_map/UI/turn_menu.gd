@@ -32,6 +32,7 @@ func focus(id := 0):
 func _on_save_pressed() -> void:
 	ObjectLink.save_menu.show()
 	ObjectLink.save_menu.show_new_save()
+	ObjectLink.save_menu.focus()
 
 
 func _on_skip_pressed() -> void:

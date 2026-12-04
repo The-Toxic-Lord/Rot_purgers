@@ -14,6 +14,7 @@ enum save_types { BATTLE, DIALOGUE }
 @export_storage var dead_chars : Array[String] = []
 @export_storage var char_mods : Dictionary[String, Char_mods] = {}
 @export_storage var read_dialogues : Array[String] = []
+@export_storage var difficulty := Global_data.Difficulty.NORMAL
 
 func make_save_char_data():
 	char_data.clear()
@@ -32,6 +33,7 @@ func make_save():
 	object_map = BattleHandler.map_gen.object_map
 	orders = BattleHandler.order_array
 	ally_team = GlobalData.ally_team
+	difficulty = GlobalData.difficulty
 	
 	for cell in ObjectLink.map_gen.map_cells:
 		if ObjectLink.map_gen.map_cells[cell].position.y != ObjectLink.map_gen.terrain_map[cell].height * 0.1:

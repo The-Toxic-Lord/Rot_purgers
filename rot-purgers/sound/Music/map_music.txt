@@ -45,8 +45,8 @@ order:
 
 tutorial										koichi miruta - [5kAL_Dc-KqA]+
 defeat sfx										alkakrab - Fx 3+
-victory sfx										
-
+victory a sfx									alkakrab - Fx 2+
+victory b sfx									alkakrab - Fx 1+
 
 
 

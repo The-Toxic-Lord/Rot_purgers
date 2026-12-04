@@ -125,13 +125,32 @@ _data = {
 &"move_step": SubResource("Animation_2aj4y")
 }
 
-[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "attack_trail")]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_plx2c"]
+animation = &"Dead"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1kceq"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_flwlu"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_qrojq"]
+graph_offset = Vector2(-344.72232, 84.2619)
+nodes/dead/node = SubResource("AnimationNodeBlend2_flwlu")
+nodes/dead/position = Vector2(80, 140)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_1kceq")
+nodes/Animation/position = Vector2(-200, 60)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_plx2c")
+"nodes/Animation 2/position" = Vector2(-200, 260)
+node_connections = [&"output", 0, &"dead", &"dead", 0, &"Animation", &"dead", 1, &"Animation 2"]
+
+[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "attack_trail", "dead_tree")]
 script = ExtResource("1_rcbgn")
 texture = ExtResource("2_qrojq")
 char_animation = NodePath("Zaar5/AnimationPlayer")
 char_model_node = NodePath("Zaar5")
 skeleton = NodePath("Zaar5/Armature/Skeleton3D")
 attack_trail = NodePath("Zaar5/Armature/Skeleton3D/BoneAttachment3D/Sword_trail")
+dead_tree = NodePath("AnimationTree")
 
 [node name="Damage_numbers" type="Label3D" parent="." unique_id=92879057]
 unique_name_in_owner = true
@@ -162,7 +181,7 @@ outline_size = 8
 [node name="Zaar5" parent="." unique_id=2032189682 instance=ExtResource("3_2aj4y")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Zaar5/Armature/Skeleton3D" parent_id_path=PackedInt32Array(2032189682, 1861621235) index="11" unique_id=297218186]
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Zaar5/Armature/Skeleton3D" parent_id_path=PackedInt32Array(2032189682, 1803879416) index="11" unique_id=297218186]
 transform = Transform3D(1, 0, -1.1046703e-06, -1.1046703e-06, 0, -1, 0, 1, 0, -1.0744636, 1.3326683, -0.053068116)
 bone_name = "Sword_2"
 bone_idx = 39
@@ -173,6 +192,13 @@ visible = false
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=87160848]
 libraries/Movement_anim = SubResource("AnimationLibrary_tspv0")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=559415950]
+active = false
+root_node = NodePath("../Zaar5")
+tree_root = SubResource("AnimationNodeBlendTree_qrojq")
+anim_player = NodePath("../Zaar5/AnimationPlayer")
+parameters/dead/blend_amount = 0.0
 
 [editable path="Zaar5"]
 [editable path="Zaar5/Armature/Skeleton3D/BoneAttachment3D/Sword_trail"]

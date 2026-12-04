@@ -34,19 +34,21 @@ to do:
 - background image
 
 1.0 must:
-	+- music
 	+- skills
 	- skills sfx
 	+- skills description
 	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы
 	- анимации ударов
+	+- controller support
+	- fix smash
 
 1.1 hard:
 	- better AI:
 		- shapes runs away
 	- char death
 	- dialogue paths
+	- achievements
 
 secret:
 	- destroy saves

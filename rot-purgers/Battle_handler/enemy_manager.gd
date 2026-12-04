@@ -877,7 +877,7 @@ func Neiro_run_away(enemy : Character_node):
 			continue
 		var move_cells : Array[Vector2i] = get_move_cells(enemy, cell)
 		for move_cell in move_cells:
-			var dist : int = get_flow_distance(cell, move_cell)
+			var dist : int = get_flow_distance(enemy.map_pos, move_cell)
 			if dist <= max_dist:
 				continue
 			max_dist = dist

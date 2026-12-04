@@ -54,6 +54,7 @@ signal animation_ended
 signal skill_animated
 
 @export var spell_start: Node3D
+@export var dead_tree : AnimationTree
 
 func set_rot(stage : int):
 	if material is ShaderMaterial:
@@ -145,7 +146,6 @@ func display_damage(display_mini := false, is_heal := false):
 	animation_ended.emit()
 	%Damage_numbers.hide()
 
-
 signal data_removed
 signal battle_can_over
 func check_dead(display_mini = false):
@@ -157,10 +157,17 @@ func check_dead(display_mini = false):
 		data_removed.emit()
 		if display_mini:
 			ObjectLink.mini_char_stats.play_dead()
-		$AnimationPlayer.play("Movement_anim/Death")
-		await $AnimationPlayer.animation_finished
+		if dead_tree:
+			dead_tree.active = true
+			var tween := create_tween()
+			tween.tween_property(dead_tree, "parameters/dead/blend_amount", 1.0, 0.5)
+			await tween.finished
+		else:
+			$AnimationPlayer.play("Movement_anim/Death")
+			await $AnimationPlayer.animation_finished
 		battle_can_over.emit()
-		queue_free()
+		if !dead_tree:
+			queue_free()
 	else:
 		data_removed.emit()
 
@@ -589,6 +596,8 @@ func animate_skill(skill_node : Skill_animation_3d):
 		char_animation.play("Spell_1_back")
 		await char_animation.animation_finished
 		char_animation.play("Idle")
+	else:
+		projectile_hit.emit()
 	skill_animated.emit()
 
 func animate_skill_jump(target_cell):

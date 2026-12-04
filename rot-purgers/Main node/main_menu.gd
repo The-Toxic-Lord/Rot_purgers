@@ -65,11 +65,14 @@ func game_end(line : String):
 	match line:
 		"end_b":
 			%Victory_lb.text = "The End" + "\n" + "Ending B"
+			SoundHandler.play_sfx(preload("uid://b4sd22ubsxj1b"))
 		"end_a":
 			%Victory_lb.text = "Victory!" + "\n" + "Ending A"
+			SoundHandler.play_sfx(preload("uid://dkw7tnv1l5gmp"))
 		"game_over":
 			%Victory_lb.text = "Game Over"
 			SoundHandler.play_sfx(preload("uid://61akgc0y3rbs"))
+	%AnimationPlayer.play("show_victory_lb")
 	await animation_player.animation_finished
 	%Victory.hide()
 	main.load_background()

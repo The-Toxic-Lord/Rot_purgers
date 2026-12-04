@@ -331,10 +331,6 @@ light_energy = 0.04
 transform = Transform3D(1, 0, 0, 0, -0.5735733, 0.81915426, 0, -0.81915426, -0.5735733, 0, 18.672672, 8.305624)
 light_energy = 0.04
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1584123963]
-transform = Transform3D(0.99999046, -0.0036153267, 0.00244276, 0, 0.55985296, 0.828592, -0.004363217, -0.8285841, 0.5598476, -1.0086223, 9.849121, 7.455433)
-fov = 119.0
-
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1554082777]
 unique_name_in_owner = true
 

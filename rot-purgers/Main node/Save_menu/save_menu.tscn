@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://p8xk7obnrcmy"]
 
 [ext_resource type="Script" uid="uid://bhx6mocac0eav" path="res://Main node/Save_menu/save_menu.gd" id="1_14sge"]
+[ext_resource type="Script" uid="uid://dl6n8su8rp7e6" path="res://Main node/Save_menu/add_save_bt.gd" id="2_vrxt8"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i7eh4"]
 
@@ -125,6 +126,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_pupks")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rboup")
 theme_override_styles/hover = SubResource("StyleBoxFlat_8a32s")
 text = "ADD_NEW_SAVE"
+script = ExtResource("2_vrxt8")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=1731508060]
 layout_mode = 2
@@ -167,10 +169,10 @@ horizontal_alignment = 1
 
 [node name="Name_edit" type="LineEdit" parent="MarginContainer/Save_name_box/MarginContainer2/MarginContainer/VBoxContainer" unique_id=354551095]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(200, 0)
+custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-alignment = 2
+alignment = 1
 context_menu_enabled = false
 emoji_menu_enabled = false
 middle_mouse_paste_enabled = false
@@ -186,12 +188,14 @@ theme_override_font_sizes/font_size = 30
 text = "Back"
 
 [node name="Ok_name_bt" type="Button" parent="MarginContainer/Save_name_box/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1193480126]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 30
 text = "Ok"
 
 [connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
+[connection signal="focus_entered" from="MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/Saves_box/Add_save_bt" to="." method="make_current"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/ScrollContainer/Saves_box/Add_save_bt" to="." method="_on_add_save_bt_pressed"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Back_bt" to="." method="_on_back_bt_pressed"]
 [connection signal="text_submitted" from="MarginContainer/Save_name_box/MarginContainer2/MarginContainer/VBoxContainer/Name_edit" to="." method="name_submited"]

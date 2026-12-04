@@ -84,6 +84,7 @@ func load_map(map : Map_data):
 		activate_controlls()
 	
 	load_music()
+	name = "Map_generator"
 	map_loaded.emit()
 
 func load_music():

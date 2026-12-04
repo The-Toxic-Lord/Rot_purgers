@@ -84,7 +84,7 @@ func has_dialogue(dial_arr : Array[String]) -> bool:
 	return false
 
 enum Difficulty { EASY, NORMAL, HARD }
-var difficulty : Difficulty = Difficulty.HARD
+var difficulty : Difficulty = Difficulty.NORMAL
 
 @export var rot_penalties : Dictionary[Character_stats.stats, int] = {}
 @export var neiro_possible_stats : Array[Character_stats] = []

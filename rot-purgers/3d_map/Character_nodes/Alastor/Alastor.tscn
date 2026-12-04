@@ -3,15 +3,36 @@
 [ext_resource type="Script" uid="uid://cv56jqwo230gp" path="res://3d_map/Character_nodes/Alastor/alastor.gd" id="1_hd1s2"]
 [ext_resource type="Texture2D" uid="uid://bxryalgtocu3t" path="res://blender_models/Chars/Alastor_Aven_texture.png" id="2_hd1s2"]
 [ext_resource type="PackedScene" uid="uid://5wbdacpqkmuy" path="res://blender_models/Chars/Alastor.glb" id="3_lmefn"]
+[ext_resource type="PackedScene" uid="uid://bpyqyjtas8bac" path="res://3d_map/Character_nodes/Alastor/fire_trail.tscn" id="4_plx2c"]
 [ext_resource type="AnimationLibrary" uid="uid://dx483sxwdiow" path="res://3d_map/Character_nodes/animations/Movement_anim.res" id="4_vkd76"]
 
-[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "spell_start")]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_plx2c"]
+animation = &"Fallen"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1kceq"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_flwlu"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_2aj4y"]
+graph_offset = Vector2(-495.5184, 42.744537)
+nodes/dead/node = SubResource("AnimationNodeBlend2_flwlu")
+nodes/dead/position = Vector2(80, 140)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_1kceq")
+nodes/Animation/position = Vector2(-240, 80)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_plx2c")
+"nodes/Animation 2/position" = Vector2(-220, 280)
+node_connections = [&"output", 0, &"dead", &"dead", 0, &"Animation", &"dead", 1, &"Animation 2"]
+
+[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "attack_trail", "spell_start", "dead_tree")]
 script = ExtResource("1_hd1s2")
 texture = ExtResource("2_hd1s2")
 char_animation = NodePath("Alastor1/AnimationPlayer")
 char_model_node = NodePath("Alastor1")
 skeleton = NodePath("Alastor1/Armature/Skeleton3D")
+attack_trail = NodePath("Alastor1/Armature/Skeleton3D/BoneAttachment3D/Spell_start/Sword_trail")
 spell_start = NodePath("Alastor1/Armature/Skeleton3D/BoneAttachment3D/Spell_start")
+dead_tree = NodePath("AnimationTree")
 
 [node name="Damage_numbers" type="Label3D" parent="." unique_id=92879057]
 unique_name_in_owner = true
@@ -42,8 +63,45 @@ outline_size = 8
 [node name="Alastor1" parent="." unique_id=1803624731 instance=ExtResource("3_lmefn")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Alastor1/Armature/Skeleton3D" parent_id_path=PackedInt32Array(1803624731, 234950201) index="10" unique_id=327369641]
-transform = Transform3D(1, 0, 0, 0, 0.043421865, -0.99905777, 0, 0.9990568, 0.043421905, -2.323361, 1.5691926, -1.604948)
+[node name="Skeleton3D" parent="Alastor1/Armature" parent_id_path=PackedInt32Array(1803624731, 1010537229) index="0" unique_id=724334109]
+bones/0/position = Vector3(0.91971064, 0.18335426, -1.696197)
+bones/0/rotation = Quaternion(-0.5057127, 0.49422136, -0.49422136, 0.5057126)
+bones/1/position = Vector3(0.106523514, 0.27433085, -0.1663431)
+bones/1/rotation = Quaternion(-0.46787906, -0.043847423, 0.703982, 0.53251857)
+bones/2/position = Vector3(-3.83037e-17, -0.17250453, -1.2853832)
+bones/2/rotation = Quaternion(0.112157956, -4.1621647e-25, -2.4904066e-17, 0.99369043)
+bones/3/rotation = Quaternion(0.06280563, -0.00016616525, 0.002640252, 0.9980223)
+bones/5/rotation = Quaternion(-0.08408093, 3.2818385e-05, 0.007131166, 0.9964335)
+bones/6/rotation = Quaternion(-0.08993315, 0.08989655, -0.9771466, 0.17033826)
+bones/7/rotation = Quaternion(-0.0006526102, 0.00022252291, -0.002986349, 0.9999953)
+bones/8/rotation = Quaternion(-0.0022871336, -5.4438104e-05, -0.024341933, 0.9997011)
+bones/11/rotation = Quaternion(0.6394984, 0.39373443, 0.6230399, 0.21871519)
+bones/12/rotation = Quaternion(0.12401304, -0.46353337, -0.06161807, 0.87519187)
+bones/13/rotation = Quaternion(-0.041692004, 0.30695593, 0.102354005, 0.94528496)
+bones/15/position = Vector3(-0.0297004, 0.41332078, 1.4196196)
+bones/17/rotation = Quaternion(0.94110835, 0.015603358, 0.007504428, 0.33766174)
+bones/17/scale = Vector3(1.0000334, 1.0000043, 1.000039)
+bones/18/rotation = Quaternion(0.420365, 0.0062906058, -0.040263224, 0.90643954)
+bones/18/scale = Vector3(1.0000002, 0.99999154, 1.0000014)
+bones/19/rotation = Quaternion(0.94110835, -0.015603369, -0.0075044157, 0.33766174)
+bones/19/scale = Vector3(1.0000334, 1.0000043, 1.000039)
+bones/20/rotation = Quaternion(0.420365, -0.0062906058, 0.040263217, 0.90643954)
+bones/20/scale = Vector3(1.0000002, 0.99999154, 1.0000014)
+bones/21/position = Vector3(0.37081864, -1.901628, -1.4728117)
+bones/21/rotation = Quaternion(-0.70702475, 0.010771897, -0.010771897, 0.7070247)
+bones/22/position = Vector3(-3.491756e-06, -7.328708e-06, -2.7386197e-05)
+bones/22/rotation = Quaternion(0.9469912, 0.0072120246, 0.007586829, -0.32108903)
+bones/24/position = Vector3(-0.37081864, -1.901628, -1.4728117)
+bones/24/rotation = Quaternion(-0.70702475, -0.010771897, 0.010771897, 0.7070247)
+bones/25/position = Vector3(3.491756e-06, -7.328708e-06, -2.7386197e-05)
+bones/25/rotation = Quaternion(0.9469912, -0.0072120246, -0.007586829, -0.32108903)
+bones/27/position = Vector3(0.26896888, -0.73601276, 0.67840004)
+bones/28/position = Vector3(-0.26896888, -0.73601276, 0.67840004)
+bones/29/position = Vector3(1.5146723, 0.12011802, -0.5910361)
+bones/29/rotation = Quaternion(0.57460576, 0.7629037, -0.2890677, 0.06516236)
+
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Alastor1/Armature/Skeleton3D" index="10" unique_id=327369641]
+transform = Transform3D(-0.33116424, 0.91441035, -0.23277491, 0.8390651, 0.17253613, -0.51594746, -0.43162513, -0.36617628, -0.8243883, 1.5146723, 0.12011802, -0.5910361)
 bone_name = "Alastor_Staff"
 bone_idx = 29
 
@@ -51,7 +109,17 @@ bone_idx = 29
 unique_name_in_owner = true
 transform = Transform3D(0.99999976, -1.4901161e-08, 0, 2.2351742e-08, 0.99999976, -3.7252903e-09, -2.9802322e-08, 3.7252903e-09, 1, -0.06478214, 2.4251652, 0.07796347)
 
+[node name="Sword_trail" parent="Alastor1/Armature/Skeleton3D/BoneAttachment3D/Spell_start" unique_id=1366018007 instance=ExtResource("4_plx2c")]
+visible = false
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1041511946]
 libraries/Movement_anim = ExtResource("4_vkd76")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=896236817]
+active = false
+root_node = NodePath("../Alastor1")
+tree_root = SubResource("AnimationNodeBlendTree_2aj4y")
+anim_player = NodePath("../Alastor1/AnimationPlayer")
+parameters/dead/blend_amount = 0.0
 
 [editable path="Alastor1"]
