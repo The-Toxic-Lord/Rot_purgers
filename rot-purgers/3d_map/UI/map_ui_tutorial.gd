@@ -33,3 +33,7 @@ func _on_rearange_menu_confirm() -> void:
 func _on_char_action_menu_boost() -> void:
 	super()
 	rearrange_used = true
+
+func move_grab_focus():
+	var char_action_menu: Char_action_menu = %Char_action_menu
+	char_action_menu.focus(0)

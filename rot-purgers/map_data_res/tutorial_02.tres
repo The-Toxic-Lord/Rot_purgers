@@ -616,5 +616,5 @@ Vector2i(6, 1): SubResource("Resource_d0ckl")
 music = Array[AudioStream]([ExtResource("5_oxde1")])
 text_data = ExtResource("10_bgg00")
 text_cue = "t_e_01"
-next_map_path = "res://map_data_res/tower.tres"
 player_chars = Array[ExtResource("1_bgg00")]([ExtResource("6_oxde1")])
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

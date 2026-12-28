@@ -21,6 +21,8 @@ func start(target : Vector3, cells : Array[Vector2i] = []) -> void:
 	look_at(target_pos)
 	
 	var tween := create_tween()
+	tween.set_trans(Tween.TRANS_CUBIC)
+	tween.set_ease(Tween.EASE_IN)
 	tween.tween_property(self, "global_position", target_pos, 0.5)
 	tween.tween_callback(ObjectLink.map_gen.spawn_rot_zone.bind(target_cell))
 	var sfx : AudioStream = preload("res://sound/SFX/EMP_01_s01.wav")

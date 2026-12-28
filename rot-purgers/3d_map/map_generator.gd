@@ -765,7 +765,7 @@ func display_skill(skill : Skill_base):
 		#make_projectile_skill(skill)
 		#return
 	
-	if skill.skill_map.bound_to_char:
+	if skill.skill_map and skill.skill_map.bound_to_char:
 		selected_char.previous_map_pos = selected_char.map_pos
 		make_bound_skill(skill)
 	else:

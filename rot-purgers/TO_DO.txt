@@ -34,14 +34,27 @@ to do:
 - background image
 
 1.0 must:
-	+- skills
-	- skills sfx
+	
+	перевод врагов
+	
+	add settings to the map menu
+	проверить кнопки на PS4 геймпаде
+	
+	+- skills:
+		smash
+		heal
+		presice cut
+		slash
+		defend
+		aura smash
+		dissolve
+	- skills sfx:
+		modify terrain
+		blade wave
 	+- skills description
 	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы
-	- анимации ударов
 	+- controller support
-	- fix smash
 
 1.1 hard:
 	- better AI:

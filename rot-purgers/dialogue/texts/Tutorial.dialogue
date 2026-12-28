@@ -21,6 +21,7 @@ The green zone is the entrance to the map. Click it, then select the character t
 
 ~ t6
 Click on the move button to see available moves. [ID:bv1vqvpte3jit_05d706]
+do ObjectLink.map_ui.move_grab_focus()
 => END
 
 ~ t7

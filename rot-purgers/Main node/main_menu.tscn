@@ -440,6 +440,7 @@ theme_override_constants/separation = 10
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
+disabled = true
 text = "MAIN_EASY"
 
 [node name="normal_bt" type="Button" parent="Difficuly_menu" unique_id=894200571]
@@ -452,6 +453,7 @@ text = "MAIN_NORMAL"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
+disabled = true
 text = "MAIN_HARD"
 
 [node name="Lang_choose" type="OptionButton" parent="." unique_id=1661495675]

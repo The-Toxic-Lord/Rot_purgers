@@ -335,3 +335,4 @@ end_condition = 1
 text_data = ExtResource("13_uibjn")
 text_cue = "t_c_01"
 player_chars = Array[ExtResource("1_wont6")]([ExtResource("7_c6n6o")])
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

@@ -1,5 +1,7 @@
 extends Control
 
+class_name Settings
+
 @onready var main_menu : Main_menu_UI = get_parent()
 
 @onready var music_bus := AudioServer.get_bus_index("Music")

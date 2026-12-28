@@ -530,3 +530,4 @@ music = Array[AudioStream]([ExtResource("4_geymr")])
 text_data = ExtResource("9_a8ydb")
 text_cue = "t1"
 player_chars = Array[ExtResource("1_ys7s5")]([ExtResource("7_geymr")])
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

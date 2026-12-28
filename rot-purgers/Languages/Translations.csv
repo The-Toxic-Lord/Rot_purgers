@@ -1,46 +1,47 @@
 keys,en,ru
-bv1vqvpte3jit_fe3c41,YO! LUNACY!,
-bv1vqvpte3jit_350655,You can move the camera with WASD buttons.,
-bv1vqvpte3jit_75294d,You can rotate it with Q and R buttons or by holding the middle mouse button.,
-bv1vqvpte3jit_19362c,Try zooming with the mouse wheel.,
-bv1vqvpte3jit_55629f,"The green zone is the entrance to the map. Click it, then select the character that you want to enter.",
-bv1vqvpte3jit_05d706,Click on the move button to see available moves.,
-bv1vqvpte3jit_438c32,Blue zones represent where this character can go. Select one near an enemy.,
-bv1vqvpte3jit_87f832,Now select character again and choose attack.,
-bv1vqvpte3jit_283dd8,"Red zones under enemies show who you can target with a basic attack. Press ESC to cancel the attack, open the skill menu, and choose [b]Slash[/b].",
-bv1vqvpte3jit_724cbb,This skill is bound to character and will rotate with him.,
-bv1vqvpte3jit_92848a,"Red zones show where the damage will occure, yellow where character will move. Cancel it and choose [b]Blast[/b].",
-bv1vqvpte3jit_e6514f,This one is unbound. Purple zones show where it can be cast. You can rotate unbound spells by pressing R. Now choose where to cast it.,
-bv1vqvpte3jit_7f5cf4,Now press ESC to open the turn menu and press the execute button.,
-bv1vqvpte3jit_d5f9a3,"With this, every action you chose is sealed. Open the turn menu and end the turn.",
-bv1vqvpte3jit_4e0280,"If a character did not move, you can select a bound skill, press [b]F[/b], and move them to a new position. Select [b]Slash[/b] skill and try to do so.",
-bv1vqvpte3jit_2e15e6,"If you made a wrong move or want to cancel an attack or skill before execution, move the selector over character and press [b]Z[/b].",
-bv1vqvpte3jit_6d52fb,With this basic tutorial is concluded. Good luck!,
-bv1vqvpte3jit_eaa35e,In this tutorial I shall explain various environment interactions.,
-bv1vqvpte3jit_eede12,"Here you can see some Rot tiles. If a character ends their move on one of these, they have a chance to gain some rot.",
-bv1vqvpte3jit_559f60,In this tutorial all Rot tiles have a 100% chance to give character rot.,
-bv1vqvpte3jit_bb7db3,Try stepping on one.,
-bv1vqvpte3jit_bd2be8,"Characters affected by Rot have a penalty applied to their stats. The maximum amount of rot is 3. If you are interested, you can look at those 3 crawlers to check out the penalties.",
-bv1vqvpte3jit_3fb1d4,"If you undo your move, the rot will also reverse. Do so.",
-bv1vqvpte3jit_c1254e,The next topic is the terrain modification spell. Please cast it.,
-bv1vqvpte3jit_6dc943,"First you need to select one cell or more, and then you can adjust their individual height in the menu at the bottom right corner. If you are using a controller, press [b]Y[/b] to switch to it. Now adjust the terrain so that you can reach that circle tile.",
-bv1vqvpte3jit_d1d047,"Adjusting terrain is very useful. One can use it to block enemies, reach high places, or block projectiles.",
-bv1vqvpte3jit_966bfc,"Now, about that circle. It represents the map exit. When any of your characters reaches it, the map is complete, and you move on to the next. If you don't see any such exit on a map, then in order to progress you need to get rid of all the enemies.",
-bv1vqvpte3jit_d19169,Now you move to the exit and complete this tutorial.,
-bv1vqvpte3jit_074964,This tutorial will cover various things concerning characters.,
-bv1vqvpte3jit_9338cc,During your expedition you will face many threats. So let's start with damage mitigation.,
-bv1vqvpte3jit_a77443,Select a character and use [b]Protection[/b].,
-bv1vqvpte3jit_88562f,The yellow zone represents tiles that are protected from enemy attacks. Not from skills. Although some skills can be neutralized this way. Now confirm its use and end the turn.,
-bv1vqvpte3jit_d6e4f7,Good. But let's say for the sake of an argument that you took damage. Like this.,
-bv1vqvpte3jit_551c00,"In order to restore health, use the [b]Heal[/b] spell.",
-bv1vqvpte3jit_a96dda,"Unfortunately, a character can only heal himself. Press Execute in turn menu.",
-bv1vqvpte3jit_baddb1,Please keep an eye on the current magic that character has and end the turn.,
-bv1vqvpte3jit_50f2ec,At the beginning of a turn characters recover 5% of their magic.,
-bv1vqvpte3jit_7c8306,Now let's move to a more interesting topic. Character stats can be rearranged! Select a character and press the [b]Rearrange[/b] button.,
-bv1vqvpte3jit_c76804,"Move the sliders around to get the feel for how it works. When you are finished, press confirm.",
-bv1vqvpte3jit_fb58f9,"You can only rearrange stats once per turn, but it's free. Now let's see how [b]Boost[/b] works.",
-bv1vqvpte3jit_6e25a8,"Boost can be applied at the start of a turn before any action is taken. The cost will be applied at the start of the next turn, after magic recovery. If the cost was greater than the remaining magic, there will be a penalty, and the boost will be gone.",
-bv1vqvpte3jit_554b92,This covers this section.,
+bv1vqvpte3jit_fe3c41,YO! LUNACY!,YO! LUNACY!
+bv1vqvpte3jit_350655,"You can move the camera with WASD buttons on your keyboard, the left stick or D-pad buttons on a controller.
+","Вы можете двигать камеру клавишами WASD на клавиатуре, левым стиком или кнопками крестовины на контроллере."
+bv1vqvpte3jit_75294d,"You can rotate the camera with the Q and R buttons, by holding the middle mouse button or the L1 and R1 buttons on a controller.","Вы можете вращать камеру кнопками Q и R, удерживая среднюю кнопку мыши или кнопки L1 и R1 на контроллере."
+bv1vqvpte3jit_19362c,Try zooming with the mouse wheel or R2 and L2 buttons on a controller.,Попробуйте изменить масштаб колесом мыши или кнопками R2 и L2 на контроллере.
+bv1vqvpte3jit_55629f,The green zone is the entrance to the map. Click it with a left mouse button or press the Enter on a keyboard or the A button on a controller when the selector is on it. Then select the character that you want to enter.,"Зелёная зона — это вход на карту. Кликните по ней левой кнопкой мыши или нажмите Enter на клавиатуре либо кнопку A на контроллере, когда на ней окажется курсор выбора. Затем выберите персонажа, которого хотите призвать."
+bv1vqvpte3jit_05d706,Press on the move button to see available moves.,"Нажмите на кнопку Ход, чтобы увидеть доступные клетки для перемещения."
+bv1vqvpte3jit_438c32,Blue zones represent where this character can go. Select one near an enemy.,"Синие зоны показывают, куда может пойти этот персонаж. Выберите зону рядом с врагом."
+bv1vqvpte3jit_87f832,Now select character again and choose Attack.,Теперь выберите персонажа и выберите Атака.
+bv1vqvpte3jit_283dd8,"Red zones under enemies show who you can target with a basic attack. Press the ESC on a keyboard or the B button on a controller to cancel the attack, press the Spell button, and choose [b]Slash[/b].","Красные зоны под врагами показывают, кого можно атаковать обычной атакой. Нажмите ESC на клавиатуре или кнопку B на контроллере, чтобы отменить атаку, нажмите кнопку Заклинание и выберите [b]Разрез[/b]."
+bv1vqvpte3jit_724cbb,This skill is bound to character and will rotate with him.,Это умение привязано к персонажу и будет вращаться вместе с ним.
+bv1vqvpte3jit_92848a,"Red zones show where the damage will occure, yellow where character will move. Cancel it and choose [b]Blast[/b].","Красные зоны показывают, где будет нанесён урон, жёлтые - куда переместится персонаж. Отмените это заклинание и выберите [b]Взрыв[/b]."
+bv1vqvpte3jit_e6514f,This one is unbound. Purple zones show where it can be cast. You can rotate unbound spells by pressing the R on a keyboard or the Y button on a controller. Now choose where to cast it.,"Это умение не привязано. Фиолетовые зоны показывают, куда его можно применить. Непривязанные заклинания можно вращать, нажимая R на клавиатуре или кнопку Y на контроллере. Выберите, куда его применить."
+bv1vqvpte3jit_7f5cf4,Now press the ESC button or the Y on a controller to open the turn menu and press the execute button.,"Теперь нажмите ESC или Y на контроллере, чтобы открыть меню хода, и нажмите Выполнить."
+bv1vqvpte3jit_d5f9a3,"With this, every action you chose is sealed. Open the turn menu and end the turn.",Этим вы закрепляете все выбранные действия. Откройте меню хода и завершите ход.
+bv1vqvpte3jit_4e0280,"If a character did not move, you can select a bound skill, press the F button on a keyboard or the X button on a controller, and move them to a new position. Select [b]Slash[/b] skill and try to do so.","Если персонаж не двигался, вы можете выбрать привязанное умение, нажать F на клавиатуре или X на контроллере и переместить его на новую позицию. Выберите умение [b]Разрез[/b] и попробуйте."
+bv1vqvpte3jit_2e15e6,"If you made a wrong move or want to cancel an attack or skill before execution, move the selector over a character and press the Z button on a keyboard or the B button on a controller.","Если вы хотите отменить ход, атаку или заклинание до того, как оно было исполнено, наведите курсор выбора на персонажа и нажмите кнопку Z или B на контроллере."
+bv1vqvpte3jit_6d52fb,With this basic tutorial is concluded. Good luck!,На этом урок базового управления окончен. Удачи!
+bv1vqvpte3jit_eaa35e,In this tutorial I shall explain various environment interactions.,Этот урок разъясняет различные взаимодействия с окружением.
+bv1vqvpte3jit_eede12,"Here you can see some Rot tiles. If a character ends their move on one of these, they have a chance to gain some rot.","Здесь есть несколько клеток, зараженных Разложением. Если персонаж оканчивает перемещение на одной из них, у него есть шанс получить гниль."
+bv1vqvpte3jit_559f60,In this tutorial all Rot tiles have a 100% chance to give character rot.,В этом уроке у всех клеток с Разложением есть 100% шанс передать его персонажу.
+bv1vqvpte3jit_bb7db3,Try stepping on one.,Попробуйте наступить на одну из них.
+bv1vqvpte3jit_bd2be8,"Characters affected by Rot have a penalty applied to their stats. The maximum amount of rot is 3. If you are interested, you can look at those 3 crawlers to check out the penalties.","У персонажей, находящихся под влиянием Разложения, характеристики снижаются. Максимальное количество Разложения - 3. Если вам интересно, вы можете взглянуть на этих трёх ползунов, чтобы увидеть штрафы."
+bv1vqvpte3jit_3fb1d4,"If you undo your move, the rot will also reverse. Do so.","Если вы отмените своё перемещение, Разложение тоже исчезнет. Попробуйте."
+bv1vqvpte3jit_c1254e,The next topic is the terrain modification spell. Please cast it.,"Следующая тема - заклинание Модификация высоты. Пожалуйста, примените его."
+bv1vqvpte3jit_6dc943,"First you need to select one cell or more, and then you can adjust their individual height in the menu at the bottom right corner. If you are using a controller, press the Y button to switch to it. Now adjust the terrain so that you can reach that circle tile.","Сначала вам нужно выделить одну или несколько клеток, а затем вы можете настроить их высоту в меню в правом нижнем углу. Если вы используете контроллер, нажмите кнопку Y, чтобы переключиться на него. Измените высоту клеток так, чтобы вы смогли добраться до того круга."
+bv1vqvpte3jit_d1d047,"Adjusting terrain is very useful. One can use it to block enemies, reach high places, or block projectiles.","Изменение высоты крайне полезно. С его помощью можно перекрывать врагам путь, добираться до высоких мест или блокировать снаряды."
+bv1vqvpte3jit_966bfc,"Now, about that circle. It represents the map exit. When any of your characters reaches it, the map is complete, and you move on to the next. If you don't see any such exit on a map, then in order to progress you need to get rid of all the enemies.","Теперь об этом круге. Он обозначает выход с карты. Когда любой из ваших персонажей достигает его, карта ститается завершенной, и вы переходите на следующую. Если на карте нет такого выхода, то для её завершения необходимо уничтожить всех врагов."
+bv1vqvpte3jit_d19169,Now you move to the exit and complete this tutorial.,Теперь идите к выходу и завершите этот урок.
+bv1vqvpte3jit_074964,This tutorial will cover various things concerning characters.,"Этот урок посвящён различным вещам, касающимся персонажей."
+bv1vqvpte3jit_9338cc,During your expedition you will face many threats. So let's start with damage mitigation.,Во время экспедиции вас будет подстерегать множество угроз. Так что начнём со снижения урона.
+bv1vqvpte3jit_a77443,Select a character and use [b]Protection[/b].,Выберите персонажа и используйте заклинание [b]Защита[/b].
+bv1vqvpte3jit_88562f,The yellow zone represents tiles that are protected from enemy attacks. Not from skills. Although some skills can be neutralized this way. Now confirm its use and end the turn.,"Жёлтые зоны показывают клетки, защищённые от атак врагов. Не от умений. Хотя некоторые умения также блокируются этим заклинанием. Завершите ход."
+bv1vqvpte3jit_d6e4f7,Good. But let's say for the sake of an argument that you took damage. Like this.,"Хорошо. Но допустим, что вы получили урон. Например, вот так."
+bv1vqvpte3jit_551c00,"In order to restore health, use the [b]Heal[/b] spell.","Чтобы восстановить здоровье, используйте заклинание [b]Лечение[/b]."
+bv1vqvpte3jit_a96dda,"Unfortunately, a character can only heal himself. Press Execute in turn menu.","К сожалению, персонаж может лечить только себя. Нажмите Выполнить в меню хода."
+bv1vqvpte3jit_baddb1,Please keep an eye on the current magic that character has and end the turn.,"Пожалуйста, проследите за текущим запасом маны у персонажа и завершите ход."
+bv1vqvpte3jit_50f2ec,At the beginning of a turn characters recover 5% of their magic.,В начале хода персонажи восстанавливают 5% маны.
+bv1vqvpte3jit_7c8306,Now let's move to a more interesting topic. Character stats can be rearranged! Select a character and press the [b]Rearrange[/b] button.,Теперь перейдём к более интересной теме. Характеристики персонажа можно перераспределять! Выберите персонажа и нажмите кнопку [b]Перераспределить[/b].
+bv1vqvpte3jit_c76804,"Move the sliders around to get the feel for how it works. When you are finished, press confirm.","Подвигайте ползунки, чтобы понять, как это работает. Когда закончите, нажмите Подтвердить."
+bv1vqvpte3jit_fb58f9,"You can only rearrange stats once per turn, but it's free. Now let's see how [b]Boost[/b] works.","Перераспределять характеристики можно только раз в ход, но это бесплатно. Теперь посмотрим, как работает [b]Усиление[/b]."
+bv1vqvpte3jit_6e25a8,"Boost can be applied at the start of a turn before any action is taken. The cost will be applied at the start of the next turn, after magic recovery. If the cost was greater than the remaining magic, there will be a penalty, and the boost will be gone.","Усиление можно использовать в начале хода, перед тем как будет совершено какое-либо действие. Стоимость усиления будет списана в начале следующего хода, после восстановления маны. Если она оказалась больше оставшейся маны, будет наложен штраф, а усиление исчезнет."
+bv1vqvpte3jit_554b92,This covers this section.,На этом урок окончен.
 Elliot,Elliot,Эллиот
 Zaar,Zaar,Заар
 Alastor,Alastor,Аластор
@@ -151,7 +152,9 @@ bljae404ietm2_907f28,"I wonder, what would you do? Heh. [i]Do not choose a path 
 bljae404ietm2_bea276,I think that spot will do. Time to make a new path.,"Хм, думаю, это место подойдёт. Пора проложить новый путь."
 bljae404ietm2_18bd2a,"To pass through here, you need to meet these requirements : 
 Easy difficulty
-Full party",
+Full party","Чтобы пройти здесь, нужно выполнить следующие условия: 
+Простой уровень сложности
+Полная команда"
 34aejkmspc04_f56799,Who should Zaar take lesson from?,У кого Заару следует взять урок?
 34aejkmspc04_21b6df,Elliot,Эллиот
 34aejkmspc04_189971,Alastor,Аластор
@@ -362,8 +365,8 @@ be4c3d3vnci72_4926a3,"Farewell, old friend.","Прощай, старый дру�
 be4c3d3vnci72_f0f1d8,Should we do something about this?,Стоит ли нам что-то делать с этим?
 be4c3d3vnci72_a91915,No. It will heal on its own.,"Нет. Уверен, оно очистится само."
 be4c3d3vnci72_ae9948,Then let's leave. I am sick of this place.,Тогда пора сваливать. Это место мне уже осточертело.
-be4c3d3vnci72_55b0fc,"I didn't want to do this to you, Aven. IF YOU WOULD ONLY SEE REASON! But alas, it's time to end this.",
-be4c3d3vnci72_78cece,YOU!,
+be4c3d3vnci72_55b0fc,"I didn't want to do this to you, Aven. IF YOU WOULD ONLY SEE REASON! But alas, it's time to end this.","Я не хотел делать это, Авен, но ты не оставил мне выбора. ЕСЛИ БЫ ТЫ ПОПЫТАЛСЯ МЕНЯ ПОНЯТЬ... Но теперь, к сожалению, твоё время подошло к концу."
+be4c3d3vnci72_78cece,YOU!,ТЫ!
 be4c3d3vnci72_699d8c,So you are the one who is responsible for this mess. Hmm... I think I know you. What was your name again?,"Так ты и есть тот, кто ответственен за этот бардак. Гм… Я знаю тебя? Как там тебя звали?"
 be4c3d3vnci72_0723e1,"It's Neiro, Evelyn.","Неиро: Меня зовут Неиро, Эвелин."
 be4c3d3vnci72_c9fa0b,"I don't remember allowing you this level of familiarity, pest.","Не помню, чтобы Я позволяла тебе такую фамильярность, червь."

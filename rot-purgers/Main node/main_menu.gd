@@ -88,8 +88,8 @@ func load_user_save():
 		user_save = User_save.new()
 
 @onready var tutorial_btsns : Dictionary[BaseButton, String] = {
-	%Tutorial_01 : "uid://b7t1sx6ug0nmh",
-	%Tutorial_02 : "uid://cfeal5nlxu50a",
+	%Tutorial_01 : "res://map_data_res/tutorial.tres",
+	%Tutorial_02 : "res://map_data_res/tutorial_02.tres",
 	%Tutorial_03 : "res://map_data_res/tutorial_03.tres"
 }
 
