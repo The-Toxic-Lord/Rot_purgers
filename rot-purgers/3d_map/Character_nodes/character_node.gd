@@ -10,6 +10,7 @@ class_name Character_node
 @export var char_model_node : Node3D
 @export var skeleton : Node3D
 @export var attack_trail : Weapon_trail
+var heal_material : ShaderMaterial
 
 var can_move := true
 var can_attack := true
@@ -73,6 +74,7 @@ func set_stats(char_stat : Character_stats):
 func ready() -> void:
 	material = load("uid://djueu0s6ee3mk").duplicate(true)
 	material.set_shader_parameter("texture_albedo", texture)
+	heal_material = load("uid://vtf56w5imft0").duplicate()
 	if char_animation.has_animation("Idle"):
 		char_animation.play("Idle")
 	if skeleton == null:
@@ -83,6 +85,7 @@ func ready() -> void:
 		for child in skeleton.get_children():
 			if child is MeshInstance3D:
 				child.set_surface_override_material(0, material)
+				child.material_overlay = heal_material
 	if material is ShaderMaterial:
 		var noise_texture : NoiseTexture2D = NoiseTexture2D.new()
 		noise_texture.seamless = true
@@ -459,6 +462,13 @@ func heal(value : float):
 	%Damage_numbers.text = str(heal_val)
 	%Damage_numbers.modulate = Color("39ad00ff")
 	display_damage(true, true)
+	heal_material.set_shader_parameter("Model_y_pos", global_position.y)
+	heal_material.set_shader_parameter("line_pos", 2.0)
+	heal_material.set_shader_parameter("active", true)
+	var tween := create_tween()
+	tween.tween_property(heal_material, "shader_parameter/line_pos", -0.1, 0.5)
+	await tween.finished
+	heal_material.set_shader_parameter("active", false)
 
 func attack(target_cell : Vector2i):
 	turn_for_attack(target_cell)

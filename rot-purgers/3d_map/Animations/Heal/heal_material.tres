@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://vtf56w5imft0"]
+
+[ext_resource type="Shader" uid="uid://dgjw77l0gqu32" path="res://3d_map/Animations/Heal/heal_shader.tres" id="1_nf4wl"]
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_nf4wl")
+shader_parameter/active = false
+shader_parameter/Model_y_pos = 0.0
+shader_parameter/line_pos = 0.0
+shader_parameter/Line_width = 0.1

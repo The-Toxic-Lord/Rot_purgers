@@ -36,13 +36,12 @@ to do:
 1.0 must:
 	
 	перевод врагов
+	перевод классов
 	
 	add settings to the map menu
-	проверить кнопки на PS4 геймпаде
 	
 	+- skills:
 		smash
-		heal
 		presice cut
 		slash
 		defend
@@ -51,6 +50,7 @@ to do:
 	- skills sfx:
 		modify terrain
 		blade wave
+		heal
 	+- skills description
 	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы
