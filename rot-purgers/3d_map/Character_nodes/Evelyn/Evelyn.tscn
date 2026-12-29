@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ohun5ybdo2ak" path="res://3d_map/Character_nodes/Evelyn/Evelyn.gd" id="1_o6ryx"]
 [ext_resource type="Texture2D" uid="uid://cgptl18ixmaud" path="res://blender_models/Chars/Evelyn_Evelyn_texture.png" id="2_26cmt"]
+[ext_resource type="AudioStream" uid="uid://cuwl7k8naqwy5" path="res://sound/SFX/finger_click.wav" id="4_o6ryx"]
 [ext_resource type="PackedScene" uid="uid://cab586b27pb30" path="res://blender_models/Chars/Evelyn.glb" id="4_sotvy"]
 
 [sub_resource type="Animation" id="Animation_2jqbt"]
@@ -127,20 +128,45 @@ _data = {
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ei1fh"]
 animation = &"Walk"
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_26cmt"]
+animation = &"Spell_01"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_iicy7"]
+animation = &"Spell_02"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_o6ryx"]
 animation = &"Idle"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_iicy7"]
+filter_enabled = true
+filters = ["Armature/Skeleton3D:Arm.L", "Armature/Skeleton3D:Fingers.L", "Armature/Skeleton3D:Hand.L", "Armature/Skeleton3D:Thumb.L", "Armature/Skeleton3D:Upper_Arm.L"]
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_sotvy"]
+filter_enabled = true
+filters = ["Armature/Skeleton3D:Arm.L", "Armature/Skeleton3D:Fingers.L", "Armature/Skeleton3D:Hand.L", "Armature/Skeleton3D:Thumb.L", "Armature/Skeleton3D:Upper_Arm.L"]
 
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_26cmt"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vwy4y"]
-graph_offset = Vector2(-609.38, 94.28903)
+graph_offset = Vector2(-108.02637, 144.69037)
+nodes/output/position = Vector2(1080, 360)
 nodes/walk_blend/node = SubResource("AnimationNodeBlend2_26cmt")
 nodes/walk_blend/position = Vector2(40, 120)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_o6ryx")
 nodes/Animation/position = Vector2(-296.38, 86.28903)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_ei1fh")
 "nodes/Animation 2/position" = Vector2(-280, 320)
-node_connections = [&"output", 0, &"walk_blend", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2"]
+nodes/flick/node = SubResource("AnimationNodeOneShot_iicy7")
+nodes/flick/position = Vector2(360, 240)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_26cmt")
+"nodes/Animation 3/position" = Vector2(120, 440)
+nodes/flick_back/node = SubResource("AnimationNodeOneShot_sotvy")
+nodes/flick_back/position = Vector2(753.4825, 363.29523)
+"nodes/Animation 4/node" = SubResource("AnimationNodeAnimation_iicy7")
+"nodes/Animation 4/position" = Vector2(420, 640)
+node_connections = [&"output", 0, &"flick_back", &"walk_blend", 0, &"Animation", &"walk_blend", 1, &"Animation 2", &"flick", 0, &"walk_blend", &"flick", 1, &"Animation 3", &"flick_back", 0, &"flick", &"flick_back", 1, &"Animation 4"]
+
+[sub_resource type="AnimationNodeObserverOneShot" id="AnimationNodeObserverOneShot_26cmt"]
 
 [node name="Evelyn" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton")]
 script = ExtResource("1_o6ryx")
@@ -181,14 +207,15 @@ libraries/Movement_anim = SubResource("AnimationLibrary_26cmt")
 [node name="Evelyn" parent="." unique_id=517922839 instance=ExtResource("4_sotvy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(517922839, 1985776395) index="0" unique_id=411688116]
-bones/0/position = Vector3(1.04281916e-10, 1.0002668, 1.0710807e-08)
+[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(517922839, 2112682077) index="0" unique_id=480573207]
+bones/0/position = Vector3(2.013124e-09, 0.9511865, -3.4743515e-09)
 bones/0/rotation = Quaternion(0.06324702, 1.1897061e-07, 7.5396365e-09, 0.99799794)
 bones/1/rotation = Quaternion(-0.08490712, 2.1316282e-14, -2.024343e-08, 0.9963889)
 bones/4/rotation = Quaternion(0.057960268, -0.08630214, 0.97715557, -0.18536332)
 bones/5/rotation = Quaternion(0.08268154, 0.006028273, -0.117802575, 0.9895706)
 bones/6/rotation = Quaternion(-0.020015785, 0.00015017121, -0.0032896418, 0.99979424)
-bones/9/rotation = Quaternion(-0.03984889, -0.018016787, 0.98909456, 0.14063974)
+bones/7/rotation = Quaternion(-4.8727795e-08, -3.5899575e-07, -3.496741e-07, 1)
+bones/9/rotation = Quaternion(-0.039765306, -0.01764164, 0.9873037, 0.15277147)
 bones/10/rotation = Quaternion(0.002076426, -0.0062655485, 0.0022623402, 0.99997574)
 bones/11/rotation = Quaternion(-0.020015782, -0.00015016997, 0.0032896511, 0.99979424)
 bones/12/rotation = Quaternion(-5.5152462e-08, 3.5692938e-07, 3.6242392e-07, 1)
@@ -197,21 +224,21 @@ bones/15/rotation = Quaternion(-0.0003420969, 0.052830096, 0.9986032, -0.0007290
 bones/16/rotation = Quaternion(-0.0030561076, -9.7722455e-05, 0.0001696952, 0.99999535)
 bones/17/rotation = Quaternion(-0.088539675, 0.20650536, 0.9744312, 0.00029161756)
 bones/18/rotation = Quaternion(-0.3587612, 9.120034e-05, -0.019920185, 0.9332168)
-bones/19/position = Vector3(0.26128548, 1.1030496, -0.013750626)
+bones/19/position = Vector3(0.26128542, 1.0539694, -0.013750626)
 bones/19/rotation = Quaternion(-0.38419953, 0.5868244, -0.60911936, 0.37013707)
 bones/20/position = Vector3(-0.284315, 1.0443356, 0.017209113)
 bones/20/rotation = Quaternion(0.38419953, 0.5868244, -0.60911936, -0.37013707)
-bones/21/position = Vector3(0.09966216, 0.30964872, -0.018197648)
+bones/21/position = Vector3(0.09966216, 0.26056853, -0.018197648)
 bones/21/rotation = Quaternion(-1.2135018e-05, 0.91160154, -0.41107515, 2.6910653e-05)
 bones/22/position = Vector3(9.2237894e-07, 0.00035974645, -0.00042780428)
-bones/25/position = Vector3(-0.08907897, 0.36231893, -0.08697508)
+bones/25/position = Vector3(-0.08907897, 0.31323874, -0.08697508)
 bones/25/rotation = Quaternion(0.089816265, 0.87267005, -0.47746068, 0.049107023)
 bones/26/position = Vector3(-1.0908652e-06, -3.5969626e-06, 1.1182445e-05)
 bones/28/rotation = Quaternion(0.9999814, 2.7939158e-09, 0.0061014076, 1.7047247e-11)
-bones/29/position = Vector3(-0.2703625, 1.029936, -0.029760977)
-bones/29/rotation = Quaternion(0.06375361, 0.68375236, 0.7264383, 0.026562933)
+bones/29/position = Vector3(-0.28477058, 0.98467815, -0.029884705)
+bones/29/rotation = Quaternion(0.072316766, 0.6829211, 0.72601193, 0.035998583)
 
-[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=988346268]
+[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=1239882972]
 visible = false
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=212120219]
@@ -219,5 +246,19 @@ root_node = NodePath("../Evelyn")
 tree_root = SubResource("AnimationNodeBlendTree_vwy4y")
 anim_player = NodePath("../Evelyn/AnimationPlayer")
 parameters/walk_blend/blend_amount = 0.0
+parameters/flick/active = false
+parameters/flick/internal_active = false
+parameters/flick/request = 0
+parameters/flick/observer = SubResource("AnimationNodeObserverOneShot_26cmt")
+parameters/flick_back/active = false
+parameters/flick_back/internal_active = false
+parameters/flick_back/request = 0
+parameters/flick_back/observer = null
+
+[node name="flick" type="AudioStreamPlayer" parent="." unique_id=2019765961]
+unique_name_in_owner = true
+stream = ExtResource("4_o6ryx")
+volume_db = -12.0
+bus = &"Evelyn_flick"
 
 [editable path="Evelyn"]

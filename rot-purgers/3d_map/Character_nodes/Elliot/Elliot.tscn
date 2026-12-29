@@ -10,20 +10,30 @@
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_plx2c"]
 animation = &"Fallen"
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_pp0gv"]
+animation = &"Attack_1"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1kceq"]
 animation = &"Idle"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_vf36c"]
 
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_flwlu"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_pp0gv"]
-graph_offset = Vector2(-510.43195, 26.495316)
+graph_offset = Vector2(-237.00128, 218.80133)
+nodes/output/position = Vector2(660, 280)
 nodes/dead/node = SubResource("AnimationNodeBlend2_flwlu")
 nodes/dead/position = Vector2(80, 140)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_1kceq")
 nodes/Animation/position = Vector2(-200, 60)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_plx2c")
 "nodes/Animation 2/position" = Vector2(-200, 260)
-node_connections = [&"output", 0, &"dead", &"dead", 0, &"Animation", &"dead", 1, &"Animation 2"]
+nodes/OneShot/node = SubResource("AnimationNodeOneShot_vf36c")
+nodes/OneShot/position = Vector2(387.71213, 316.17862)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_pp0gv")
+"nodes/Animation 3/position" = Vector2(140, 440)
+node_connections = [&"output", 0, &"OneShot", &"dead", 0, &"Animation", &"dead", 1, &"Animation 2", &"OneShot", 0, &"dead", &"OneShot", 1, &"Animation 3"]
 
 [node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton", "attack_trail", "dead_tree")]
 script = ExtResource("1_hljk3")
@@ -66,42 +76,71 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0
 [node name="Skeleton3D" parent="Ellio/Armature" parent_id_path=PackedInt32Array(711042152, 946809930) index="0" unique_id=581849768]
 bones/0/position = Vector3(0.9074389, -0.029124856, -0.97715145)
 bones/0/rotation = Quaternion(-0.5057127, 0.49422133, -0.49422133, 0.5057126)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/position = Vector3(-0.7230947, 0.5884687, -0.25722253)
 bones/1/rotation = Quaternion(-0.00776425, -0.0075878357, 0.69889337, 0.7151435)
-bones/2/position = Vector3(0, -0.316229, -0.913737)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/position = Vector3(0, -0.2818569, -0.913737)
+bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/rotation = Quaternion(7.2561456e-08, -1.4041031e-08, 0.0026454756, 0.9999965)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
 bones/5/rotation = Quaternion(-0.04085292, -0.00027601665, 0.0071258955, 0.9991397)
-bones/6/rotation = Quaternion(-0.0012299346, 0.0040419167, -0.9564022, 0.29202247)
-bones/7/rotation = Quaternion(0.008703672, 0.0017059018, -0.2542388, 0.96710086)
+bones/5/skin_scale = Vector3(1, 1, 1)
+bones/6/rotation = Quaternion(-0.0008791013, 0.002232396, -0.97175246, 0.2359905)
+bones/6/skin_scale = Vector3(1, 1, 1)
+bones/7/rotation = Quaternion(0.0049091447, 0.0017410934, -0.1472173, 0.9890905)
+bones/7/skin_scale = Vector3(1, 1, 1)
 bones/8/rotation = Quaternion(-0.002287107, -5.4439548e-05, -0.024341907, 0.9997011)
-bones/11/rotation = Quaternion(0.15788487, -0.014293721, 0.9819214, 0.10343394)
-bones/12/rotation = Quaternion(0.40976873, -0.2961252, -0.55820346, 0.65788186)
+bones/8/skin_scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
+bones/11/rotation = Quaternion(0.15506545, -0.011452802, 0.9829797, 0.09784995)
+bones/11/skin_scale = Vector3(1, 1, 1)
+bones/12/rotation = Quaternion(0.3980639, -0.3053932, -0.5455693, 0.671293)
+bones/12/skin_scale = Vector3(1, 1, 1)
 bones/13/rotation = Quaternion(0.20663653, 0.6720035, -0.24532788, 0.667478)
-bones/17/rotation = Quaternion(0.9927335, 0.0256847, 0.006388438, 0.11738721)
+bones/13/skin_scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
+bones/16/skin_scale = Vector3(1, 1, 1)
+bones/17/rotation = Quaternion(0.9983543, 0.032539915, 0.004088555, 0.04704621)
 bones/17/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/18/rotation = Quaternion(0.2235528, 0.00676247, -0.02141219, 0.9744331)
+bones/17/skin_scale = Vector3(1, 1, 1)
+bones/18/rotation = Quaternion(0.111510895, 0.00689607, -0.010680683, 0.99368185)
 bones/18/scale = Vector3(1.0000012, 1.000001, 0.99999905)
-bones/19/rotation = Quaternion(0.9927335, -0.025684712, -0.0063884268, 0.11738721)
+bones/18/skin_scale = Vector3(1, 1, 1)
+bones/19/rotation = Quaternion(0.9983543, -0.032539923, -0.004088542, 0.047046203)
 bones/19/scale = Vector3(1.0000345, 0.99999905, 1.0000421)
-bones/20/rotation = Quaternion(0.2235528, -0.006762469, 0.021412194, 0.9744331)
+bones/19/skin_scale = Vector3(1, 1, 1)
+bones/20/rotation = Quaternion(0.111510895, -0.00689607, 0.010680682, 0.99368185)
 bones/20/scale = Vector3(1.0000012, 1.000001, 0.99999905)
+bones/20/skin_scale = Vector3(1, 1, 1)
 bones/21/position = Vector3(0.37081864, -2.1805, -1.0402814)
 bones/21/rotation = Quaternion(-0.70702475, 0.010771897, -0.010771897, 0.7070247)
+bones/21/skin_scale = Vector3(1, 1, 1)
 bones/22/position = Vector3(3.112307e-06, 3.423561e-06, 2.7541904e-07)
 bones/22/rotation = Quaternion(0.9469912, 0.0072120237, 0.0075868363, -0.32108903)
+bones/22/skin_scale = Vector3(1, 1, 1)
+bones/23/skin_scale = Vector3(1, 1, 1)
 bones/24/position = Vector3(-0.13731177, -2.1512117, 1.1619716)
 bones/24/rotation = Quaternion(0.99882287, 0, 0.048506252, 0)
+bones/24/skin_scale = Vector3(1, 1, 1)
 bones/25/position = Vector3(-0.37081864, -2.1805, -1.0402814)
 bones/25/rotation = Quaternion(-0.70702475, -0.010771897, 0.010771897, 0.7070247)
+bones/25/skin_scale = Vector3(1, 1, 1)
 bones/26/position = Vector3(-3.1414006e-06, 3.5544188e-06, 3.0154763e-07)
 bones/26/rotation = Quaternion(0.9469912, -0.0072120237, -0.0075868363, -0.32108903)
+bones/26/skin_scale = Vector3(1, 1, 1)
+bones/27/skin_scale = Vector3(1, 1, 1)
 bones/28/position = Vector3(0.13731177, -2.1512117, 1.1619716)
 bones/28/rotation = Quaternion(0.99882287, 0, -0.048506252, 0)
-bones/29/position = Vector3(-0.7811532, 0.69219005, 0.19661176)
-bones/29/rotation = Quaternion(-0.22919196, 0.57252324, -0.22835435, 0.75335425)
+bones/28/skin_scale = Vector3(1, 1, 1)
+bones/29/position = Vector3(-0.78897166, 0.67211694, 0.19967592)
+bones/29/rotation = Quaternion(-0.21628354, 0.5700942, -0.21189585, 0.7637501)
+bones/29/skin_scale = Vector3(1, 1, 1)
 
 [node name="BoneAttachment3D" type="BoneAttachment3D" parent="Ellio/Armature/Skeleton3D" index="12" unique_id=1149740795]
-transform = Transform3D(0.240143, 0.081627995, 0.96730036, -0.60649884, 0.7906507, 0.083849214, -0.7579516, -0.60680175, 0.23937671, -0.7811532, 0.69219005, 0.19661176)
 bone_name = "Staff"
 bone_idx = 29
 
@@ -125,5 +164,9 @@ root_node = NodePath("../Ellio")
 tree_root = SubResource("AnimationNodeBlendTree_pp0gv")
 anim_player = NodePath("../Ellio/AnimationPlayer")
 parameters/dead/blend_amount = 0.0
+parameters/OneShot/active = false
+parameters/OneShot/internal_active = false
+parameters/OneShot/request = 0
+parameters/OneShot/observer = null
 
 [editable path="Ellio"]

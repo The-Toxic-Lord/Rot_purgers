@@ -44,13 +44,14 @@ to do:
 		smash
 		presice cut
 		slash
-		defend
-		aura smash
 		dissolve
+		wave slice
 	- skills sfx:
 		modify terrain
 		blade wave
 		heal
+		defend
+		aura smash
 	+- skills description
 	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы

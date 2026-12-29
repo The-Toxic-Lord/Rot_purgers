@@ -12,4 +12,5 @@ skill_map = ExtResource("2_emm08")
 damage = 2.0
 max_height_difference = 50
 accuracy_modifier = 1.0
+animation_node_UID = "uid://ptwg3hj37kf4"
 metadata/_custom_type_script = "uid://ceg7shg67rmfw"
