@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://behk20wpprsgb"]
+
+[ext_resource type="Script" uid="uid://bq5u6wj1flxot" path="res://3d_map/Animations/Slash/slash.gd" id="1_hcuwi"]
+
+[node name="Slash" type="Node3D" unique_id=782687906]
+script = ExtResource("1_hcuwi")
+metadata/_custom_type_script = "uid://bc005qdgi54ld"

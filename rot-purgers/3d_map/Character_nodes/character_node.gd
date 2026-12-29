@@ -552,12 +552,17 @@ cells : Array[Vector2i] = []):
 			pos = ObjectLink.map_gen.map_cells[target_cell].position
 		else:
 			pos = Vector3(target_cell.x * 2.0, 0, target_cell.y * 2.0)
-		await skill_windup(skill_data.char_animation_id)
-		skill_node.show()
-		skill_node.start(pos, cells)
-		await skill_node.projectile_send
-		animate_skill(skill_node)
-		await skill_node.animation_finished
+		if !skill_data.skill_handles_animation:
+			await skill_windup(skill_data.char_animation_id)
+			skill_node.show()
+			skill_node.start(pos, cells)
+			await skill_node.projectile_send
+			animate_skill(skill_node)
+			await skill_node.animation_finished
+		else:
+			skill_node.show()
+			skill_node.start(pos, cells)
+			await skill_node.animation_finished
 	elif !skill_is_jump:
 		await skill_windup()
 		animate_skill(null)

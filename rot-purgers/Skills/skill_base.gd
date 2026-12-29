@@ -85,10 +85,10 @@ func get_attack_stat_used(st : Character_stats) -> int:
 func get_defence_stat_used(st : Character_stats) -> int:
 	return st.get_stat_boosted(defence_stat)
 
-@export var animation_node_UID : String
+@export_file_path() var animation_node_UID : String
 @export var char_animation_id : int = 0
 @export var turn_to_animation_tartet : bool = false
-
+@export var skill_handles_animation := false
 
 
 

@@ -40,10 +40,11 @@ to do:
 	
 	add settings to the map menu
 	
+	Elliot make faster attack animations
+	
 	+- skills:
 		smash
 		presice cut
-		slash
 		dissolve
 		wave slice
 	- skills sfx:
@@ -52,6 +53,7 @@ to do:
 		heal
 		defend
 		aura smash
+		slash
 	+- skills description
 	+- перевод (добавить эффекты)
 	+- добавить Нейро прыжок из ямы
