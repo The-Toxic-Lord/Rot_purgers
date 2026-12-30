@@ -38,8 +38,6 @@ to do:
 	перевод врагов
 	перевод классов
 	
-	add settings to the map menu
-	
 	Elliot make faster attack animations
 	
 	+- skills:

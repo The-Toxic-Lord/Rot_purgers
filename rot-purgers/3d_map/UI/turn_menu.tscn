@@ -23,6 +23,7 @@ layout_mode = 2
 [node name="Execute" type="Button" parent="MarginContainer/VBoxContainer" unique_id=915989331]
 unique_name_in_owner = true
 layout_mode = 2
+focus_neighbor_top = NodePath("../Exit")
 theme_override_font_sizes/font_size = 30
 text = "EXECUTE_BT"
 
@@ -45,9 +46,16 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "SAVE_BT"
 
+[node name="Settings2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=2101855765]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "SETTINGS_BT"
+
 [node name="Exit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1440191490]
 unique_name_in_owner = true
 layout_mode = 2
+focus_neighbor_bottom = NodePath("../Execute")
 theme_override_font_sizes/font_size = 30
 text = "EXIT_BT"
 
@@ -67,6 +75,7 @@ text = "Lose"
 [connection signal="pressed" from="MarginContainer/VBoxContainer/End_turn" to="." method="_on_turn_button_pressed" flags=18]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Settings" to="." method="_on_turn_button_pressed" flags=18]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Save" to="." method="_on_save_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Settings2" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Exit" to="." method="_on_turn_button_pressed" flags=18]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Skip" to="." method="_on_skip_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Skip2" to="." method="_on_skip_2_pressed"]

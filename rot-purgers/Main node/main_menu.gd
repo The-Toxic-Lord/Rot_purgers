@@ -4,6 +4,7 @@ class_name Main_menu_UI
 
 @onready var main : Main_node = get_parent()
 @onready var save_menu: Save_menu = %Save_menu
+@onready var settings: Settings = %Settings
 
 var in_main_menu := true
 var last_bt_pressed : BaseButton

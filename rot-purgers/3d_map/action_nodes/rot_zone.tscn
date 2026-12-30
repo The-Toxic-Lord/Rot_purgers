@@ -2,7 +2,6 @@
 
 [ext_resource type="ArrayMesh" uid="uid://yobxpbt374w4" path="res://Workshop/floor_mesh.tres" id="1_74i16"]
 [ext_resource type="Texture2D" uid="uid://bsx30ktt1bnck" path="res://Workshop/ramka_2.png" id="2_0dbhs"]
-[ext_resource type="Texture2D" uid="uid://ge26qimprirr" path="res://3d_map/map_cell_materials/material_textures/Texture_128x128_13.png" id="2_robd1"]
 [ext_resource type="Texture2D" uid="uid://dghsdxtdtaw65" path="res://Workshop/rot_noise.tres" id="2_xxowm"]
 
 [sub_resource type="Shader" id="Shader_0dbhs"]
@@ -194,14 +193,8 @@ shader_parameter/wave_size = 0.04
 shader_parameter/wave_wave_size = 0.03
 shader_parameter/ramka = ExtResource("2_0dbhs")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pn5p5"]
-transparency = 1
-disable_ambient_light = true
-albedo_texture = ExtResource("2_robd1")
-
 [node name="Spawn_zone" type="Node3D" unique_id=270369021]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1006737940]
 material_override = SubResource("ShaderMaterial_robd1")
 mesh = ExtResource("1_74i16")
-surface_material_override/0 = SubResource("StandardMaterial3D_pn5p5")

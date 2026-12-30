@@ -4,6 +4,7 @@ class_name Map_UI
 
 @onready var map_generator : Map_generator = get_parent()
 @onready var mini_char_stats: Mini_char_stats = %Mini_char_stats
+@onready var turn_menu: Turn_menu = %Turn_menu
 
 signal map_spawn_character
 

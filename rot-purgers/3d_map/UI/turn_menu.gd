@@ -41,3 +41,16 @@ func _on_skip_pressed() -> void:
 
 func _on_skip_2_pressed() -> void:
 	BattleHandler.game_over()
+
+
+func _on_settings_pressed() -> void:
+	hide()
+	ObjectLink.main.main_menu.settings.show()
+	ObjectLink.main.main_menu.settings.grab()
+
+
+
+
+
+
+#

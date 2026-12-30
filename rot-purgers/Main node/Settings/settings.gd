@@ -1,6 +1,6 @@
 extends Control
 
-class_name Settings
+#class_name Settings
 
 @onready var main_menu : Main_menu_UI = get_parent()
 
@@ -21,6 +21,11 @@ func _on_master_value_changed(value: float) -> void:
 
 func _on_back_pressed() -> void:
 	save_data()
+	if ObjectLink.map_ui:
+		hide()
+		ObjectLink.map_ui.turn_menu.show()
+		ObjectLink.map_ui.turn_menu.focus(3)
+		return
 	main_menu.settings_exit()
 
 var _settings := {resolution = 0, fullscreen = false, master = 100.0, sfx = 100.0, music = 100.0}

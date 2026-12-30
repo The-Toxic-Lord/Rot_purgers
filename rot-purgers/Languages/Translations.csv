@@ -1,7 +1,6 @@
 keys,en,ru
 bv1vqvpte3jit_fe3c41,YO! LUNACY!,YO! LUNACY!
-bv1vqvpte3jit_350655,"You can move the camera with WASD buttons on your keyboard, the left stick or D-pad buttons on a controller.
-","Вы можете двигать камеру клавишами WASD на клавиатуре, левым стиком или кнопками крестовины на контроллере."
+bv1vqvpte3jit_350655,"You can move the camera with WASD buttons on your keyboard, the left stick or D-pad buttons on a controller.","Вы можете двигать камеру клавишами WASD на клавиатуре, левым стиком или кнопками крестовины на контроллере."
 bv1vqvpte3jit_75294d,"You can rotate the camera with the Q and R buttons, by holding the middle mouse button or the L1 and R1 buttons on a controller.","Вы можете вращать камеру кнопками Q и R, удерживая среднюю кнопку мыши или кнопки L1 и R1 на контроллере."
 bv1vqvpte3jit_19362c,Try zooming with the mouse wheel or R2 and L2 buttons on a controller.,Попробуйте изменить масштаб колесом мыши или кнопками R2 и L2 на контроллере.
 bv1vqvpte3jit_55629f,The green zone is the entrance to the map. Click it with a left mouse button or press the Enter on a keyboard or the A button on a controller when the selector is on it. Then select the character that you want to enter.,"Зелёная зона — это вход на карту. Кликните по ней левой кнопкой мыши или нажмите Enter на клавиатуре либо кнопку A на контроллере, когда на ней окажется курсор выбора. Затем выберите персонажа, которого хотите призвать."
@@ -534,3 +533,5 @@ SKILL_DESC_DN,Deflect number : ,Число отражений :
 SKILL_DESC_ACC,Accuracy mod : ,Бонус точности : 
 SKILL_DESC_PW,Power mod : ,Бонус мощи : 
 SKILL_DESC_HEAL,Healing strength : ,Сила лечения : 
+SETTINGS_BT,Settings,Настройки
+LOCALE,Language,Язык
