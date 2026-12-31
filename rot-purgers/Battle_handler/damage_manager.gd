@@ -206,6 +206,7 @@ func skill_oneshot(order : Order_skill_data):
 				target.change_rot(order.skill.rot_stage_add)
 		else:
 			target.kill()
+	
 	if !targets.is_empty():
 		await targets[0].animation_ended
 		await get_tree().process_frame

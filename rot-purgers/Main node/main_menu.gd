@@ -33,7 +33,7 @@ func _on_load_pressed() -> void:
 
 func _on_new_game_pressed() -> void:
 	await close_all()
-	%Difficuly_menu.show()
+	$Difficulty_box.show()
 	%normal_bt.grab_focus()
 	last_bt_pressed = %New_game
 
@@ -169,8 +169,8 @@ func _input(event: InputEvent) -> void:
 	if !in_main_menu:
 		return
 	if event.is_action_pressed("menu_back"):
-		if %Difficuly_menu.visible:
-			%Difficuly_menu.hide()
+		if $Difficulty_box.visible:
+			$Difficulty_box.hide()
 			%New_game.grab_focus()
 		elif %Tutorial_menu.visible:
 			%Tutorial_menu.hide()
@@ -178,7 +178,7 @@ func _input(event: InputEvent) -> void:
 
 
 @onready var small_menus : Array[Node] = [
-	%Tutorial_menu, %Difficuly_menu, %Save_menu
+	%Tutorial_menu, $Difficulty_box, %Save_menu
 ]
 func close_all():
 	for menu in small_menus:
@@ -196,7 +196,19 @@ func _on_difficulty_bt_pressed(source: BaseButton) -> void:
 	GlobalData.difficulty = id
 	main.load_scene_path(GlobalData.map_data_path[0])
 	await get_tree().create_timer(1).timeout
-	%Difficuly_menu.hide()
+	$Difficulty_box.hide()
+
+func _on_diff_bt_mouse_entered(source: BaseButton) -> void:
+	source.grab_focus()
+
+@export_multiline() var diff_bt_text: Array[String] = []
+func _on_diff_bt_focus_entered(source: BaseButton) -> void:
+	var difficulty_lb: Label = %Difficulty_lb
+	difficulty_lb.text = tr(diff_bt_text[diff_bts.find(source)])
+
+
+
+
 
 
 

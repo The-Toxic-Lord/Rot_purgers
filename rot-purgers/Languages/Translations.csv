@@ -550,3 +550,12 @@ Chancellor,Chancellor,Канцлер
 Archchancellor,Archchancellor,Архканцлер
 High chancellor,High chancellor,Высший канцлер
 Empress,Empress,Императрица
+EASY_DIFF_TEXT,"Work in progress.
+=)","В разработке.
+=)"
+NORMAL_DIFF_TEXT,"Default difficulty.
+Characters do not die.","Нормальная сложность.
+Персонажи не умирают."
+HARD_DIFF_TEXT,"Work in progress.
+Characters die.","В разработке.
+Персонажи умирают."

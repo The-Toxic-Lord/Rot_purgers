@@ -168,6 +168,7 @@ func check_dead(display_mini = false):
 		else:
 			$AnimationPlayer.play("Movement_anim/Death")
 			await $AnimationPlayer.animation_finished
+		animation_ended.emit()
 		battle_can_over.emit()
 		if !dead_tree:
 			queue_free()
@@ -503,6 +504,9 @@ func melee_attack():
 		char_animation.play("Attack_1_back")
 		await char_animation.animation_finished
 		char_animation.play("Idle")
+	else:
+		await get_tree().process_frame
+		projectile_hit.emit()
 
 func deflect():
 	await get_tree().process_frame

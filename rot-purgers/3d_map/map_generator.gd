@@ -363,6 +363,8 @@ func spawn_objects():
 				spawn_zones[cell] = zone
 			Map_object.types.EXIT:
 				exit_zones[cell] = zone
+				if object_map[cell].dialogue_cue == "secret":
+					zone.hide()
 		map_objects[cell] = zone
 	rot_zone.queue_free()
 

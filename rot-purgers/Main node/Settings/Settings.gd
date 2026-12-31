@@ -50,12 +50,15 @@ func update():
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
 	#DisplayServer.window_set_size(res_dict[_settings.resolution])
 	get_window().set_size(res_dict[_settings.resolution])
+	if maximized:
+		get_window().mode = Window.MODE_MAXIMIZED
 
 func save_data():
 	var settings_save := Settings_save.new()
 	settings_save._settings = _settings
 	settings_save.lang = TranslationServer.get_locale()
 	settings_save.locale_id = locale_choose.selected
+	settings_save.maximized = maximized
 	ResourceSaver.save(settings_save, "user://settings.tres")
 	#menu.save._settings = _settings
 	#menu.save_data()
@@ -71,6 +74,7 @@ func load_settings():
 		%Sfx.value = _settings.sfx
 		locale_choose.select(settings_save.locale_id)
 		TranslationServer.set_locale(settings_save.lang)
+		maximized = settings_save.maximized
 		update()
 	else:
 		var st : String = OS.get_locale_language()
@@ -99,6 +103,27 @@ func _on_locale_choose_item_selected(index: int) -> void:
 			TranslationServer.set_locale("en")
 		1:
 			TranslationServer.set_locale("ru")
+
+
+var maximized := false
+func _physics_process(_delta: float) -> void:
+	# can be used to prevent minimizing
+	#if maximized != (get_window().mode == Window.Mode.MODE_MAXIMIZED):
+	#	maximized = not get_window().mode == Window.Mode.MODE_MAXIMIZED
+	#	save_data()
+	#	update()
+	
+	match get_window().mode:
+		Window.Mode.MODE_MAXIMIZED:
+			if maximized:
+				return
+			maximized = true
+			save_data()
+		Window.Mode.MODE_WINDOWED:
+			if !maximized:
+				return
+			maximized = !true
+			save_data()
 
 
 

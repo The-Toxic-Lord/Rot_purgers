@@ -1791,10 +1791,12 @@ music = Array[AudioStream]([ExtResource("3_5agcj"), ExtResource("4_k2mna"), ExtR
 [node name="Campfire" parent="." unique_id=1718168442 instance=ExtResource("4_0rggq")]
 
 [node name="VFXBasicFire_01" parent="Campfire" index="1" unique_id=2052583828]
+transform = Transform3D(-0.40937388, 0, 0.91236687, 0, 1, 0, -0.91236687, 0, -0.40937388, 0.20400363, 0.16541088, 0.30810988)
 light_energy = 10.0
 
 [node name="OmniLight3D" parent="Campfire/VFXBasicFire_01" index="2" unique_id=1340843048]
 transform = Transform3D(0.9999999, 0, -5.9604645e-08, 0, 1, 0, 2.9802322e-08, 0, 0.9999999, 0, 0.48184526, 0)
+visible = false
 light_energy = 10.0
 omni_range = 5.8
 vfx_light_energy = 10.0
@@ -2066,29 +2068,135 @@ transform = Transform3D(0.9999997, 0, 0, 0, 1, 0, 0, 0, 0.9999997, 0.3528257, 0,
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
-[node name="Sword_2" parent="Zaar5/Armature/Skeleton3D" parent_id_path=PackedInt32Array(2065731855, 1561252215) index="0" unique_id=1327768396]
+[node name="Skeleton3D" parent="Zaar5/Armature" parent_id_path=PackedInt32Array(2065731855, 1710417116) index="0" unique_id=1803879416]
+bones/0/skin_scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
+bones/8/skin_scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
+bones/11/skin_scale = Vector3(1, 1, 1)
+bones/12/skin_scale = Vector3(1, 1, 1)
+bones/13/skin_scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
+bones/16/skin_scale = Vector3(1, 1, 1)
+bones/17/skin_scale = Vector3(1, 1, 1)
+bones/18/skin_scale = Vector3(1, 1, 1)
+bones/19/skin_scale = Vector3(1, 1, 1)
+bones/20/skin_scale = Vector3(1, 1, 1)
+bones/21/skin_scale = Vector3(1, 1, 1)
+bones/22/skin_scale = Vector3(1, 1, 1)
+bones/23/skin_scale = Vector3(1, 1, 1)
+bones/24/skin_scale = Vector3(1, 1, 1)
+bones/25/skin_scale = Vector3(1, 1, 1)
+bones/26/skin_scale = Vector3(1, 1, 1)
+bones/27/skin_scale = Vector3(1, 1, 1)
+bones/28/skin_scale = Vector3(1, 1, 1)
+bones/29/skin_scale = Vector3(1, 1, 1)
+bones/30/skin_scale = Vector3(1, 1, 1)
+bones/31/skin_scale = Vector3(1, 1, 1)
+bones/32/skin_scale = Vector3(1, 1, 1)
+bones/33/skin_scale = Vector3(1, 1, 1)
+bones/34/skin_scale = Vector3(1, 1, 1)
+bones/35/skin_scale = Vector3(1, 1, 1)
+bones/36/skin_scale = Vector3(1, 1, 1)
+bones/37/skin_scale = Vector3(1, 1, 1)
+bones/38/skin_scale = Vector3(1, 1, 1)
+bones/39/skin_scale = Vector3(1, 1, 1)
+
+[node name="Sword_2" parent="Zaar5/Armature/Skeleton3D" index="0" unique_id=1018424326]
 visible = false
 
 [node name="rock_zaar" parent="Zaar5" unique_id=962457118 instance=ExtResource("6_dgfti")]
 transform = Transform3D(-0.49396092, 0, 0.07747509, 0, 0.5, 0, -0.07747509, 0, -0.49396092, -0.13876675, 0, -0.1805197)
 
 [node name="Alastor1" parent="." unique_id=125655584 instance=ExtResource("10_k2mna")]
-transform = Transform3D(0.002551626, 0, 0.99999577, 0, 1, 0, -0.99999577, 0, 0.002551626, -1.847, 0, 0.058)
+transform = Transform3D(0.0025516257, 0, 0.9999957, 0, 1, 0, -0.9999957, 0, 0.0025516257, -1.847, 0, 0.058)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
-[node name="Staff" parent="Alastor1/Armature/Skeleton3D" parent_id_path=PackedInt32Array(125655584, 974080909) index="9" unique_id=1823077067]
+[node name="Skeleton3D" parent="Alastor1/Armature" parent_id_path=PackedInt32Array(125655584, 1010537229) index="0" unique_id=724334109]
+bones/0/skin_scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
+bones/8/skin_scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
+bones/11/skin_scale = Vector3(1, 1, 1)
+bones/12/skin_scale = Vector3(1, 1, 1)
+bones/13/skin_scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
+bones/16/skin_scale = Vector3(1, 1, 1)
+bones/17/skin_scale = Vector3(1, 1, 1)
+bones/18/skin_scale = Vector3(1, 1, 1)
+bones/19/skin_scale = Vector3(1, 1, 1)
+bones/20/skin_scale = Vector3(1, 1, 1)
+bones/21/skin_scale = Vector3(1, 1, 1)
+bones/22/skin_scale = Vector3(1, 1, 1)
+bones/23/skin_scale = Vector3(1, 1, 1)
+bones/24/skin_scale = Vector3(1, 1, 1)
+bones/25/skin_scale = Vector3(1, 1, 1)
+bones/26/skin_scale = Vector3(1, 1, 1)
+bones/27/skin_scale = Vector3(1, 1, 1)
+bones/28/skin_scale = Vector3(1, 1, 1)
+bones/29/skin_scale = Vector3(1, 1, 1)
+
+[node name="Staff" parent="Alastor1/Armature/Skeleton3D" index="9" unique_id=366831359]
 visible = false
 
 [node name="rock_alastor" parent="Alastor1" unique_id=1428445695 instance=ExtResource("9_5agcj")]
 transform = Transform3D(0.0012758143, 0, -0.49999842, 0, 0.5, 0, 0.49999842, 0, 0.0012758143, -0.032694675, 0.20292139, -0.5629208)
 
 [node name="Aven" parent="." unique_id=466615560 instance=ExtResource("12_ibrph")]
-transform = Transform3D(-0.99870634, 0, 0.050825477, 0, 1, 0, -0.050825477, 0, -0.99870634, -0.25781405, 0.051544726, 1.9019257)
+transform = Transform3D(-0.9987063, 0, 0.050825473, 0, 1, 0, -0.050825473, 0, -0.9987063, -0.25781405, 0.051544726, 1.9019257)
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
-[node name="Staff" parent="Aven/Armature/Skeleton3D" parent_id_path=PackedInt32Array(466615560, 1503243318) index="10" unique_id=1578321674]
+[node name="Skeleton3D" parent="Aven/Armature" parent_id_path=PackedInt32Array(466615560, 1887197857) index="0" unique_id=449516504]
+bones/0/skin_scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
+bones/8/skin_scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
+bones/11/skin_scale = Vector3(1, 1, 1)
+bones/12/skin_scale = Vector3(1, 1, 1)
+bones/13/skin_scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
+bones/16/skin_scale = Vector3(1, 1, 1)
+bones/17/skin_scale = Vector3(1, 1, 1)
+bones/18/skin_scale = Vector3(1, 1, 1)
+bones/19/skin_scale = Vector3(1, 1, 1)
+bones/20/skin_scale = Vector3(1, 1, 1)
+bones/21/skin_scale = Vector3(1, 1, 1)
+bones/22/skin_scale = Vector3(1, 1, 1)
+bones/23/skin_scale = Vector3(1, 1, 1)
+bones/24/skin_scale = Vector3(1, 1, 1)
+bones/25/skin_scale = Vector3(1, 1, 1)
+bones/26/skin_scale = Vector3(1, 1, 1)
+bones/27/skin_scale = Vector3(1, 1, 1)
+bones/28/skin_scale = Vector3(1, 1, 1)
+bones/29/skin_scale = Vector3(1, 1, 1)
+
+[node name="Staff" parent="Aven/Armature/Skeleton3D" index="10" unique_id=684860417]
 visible = false
 
 [node name="rock_aven" parent="Aven" unique_id=1549827777 instance=ExtResource("11_xhuor")]
@@ -2099,7 +2207,7 @@ transform = Transform3D(0.016257359, 0, -0.9998678, 0, 1, 0, 0.9998678, 0, 0.016
 script = ExtResource("8_qm37w")
 start_anim = "Sit_rock"
 
-[node name="Cube_001" parent="Ellio3/Armature/Skeleton3D" parent_id_path=PackedInt32Array(1686490743, 581849768) index="3" unique_id=1170554458]
+[node name="Cube_001" parent="Ellio3/Armature/Skeleton3D" parent_id_path=PackedInt32Array(1686490743, 331567401) index="3" unique_id=1914447355]
 visible = false
 
 [node name="rock_elliot" parent="Ellio3" unique_id=1156241977 instance=ExtResource("13_jn71b")]

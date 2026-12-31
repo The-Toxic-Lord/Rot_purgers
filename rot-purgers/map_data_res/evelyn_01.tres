@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://c131pecdedawl" path="res://import/check_button.png" id="4_v88ks"]
 [ext_resource type="Texture2D" uid="uid://ddm68nmmo8vj1" path="res://aseprite_stuff/Crawler.png" id="4_vhdqq"]
 [ext_resource type="Resource" uid="uid://bey6puoeedq1m" path="res://data/Player_chars_data/Evelyn.tres" id="5_3euue"]
-[ext_resource type="Environment" uid="uid://o0bi0r4doiff" path="res://Workshop/Enviroments/cave.tres" id="5_vhdqq"]
 [ext_resource type="AudioStream" uid="uid://bjjatx0cilbbb" path="res://sound/Music/Eric the Funny Baron/Neculai's Shadows.ogg" id="6_ek18e"]
 [ext_resource type="Script" uid="uid://6g4ao2hml6aw" path="res://map_data_res/map_data.gd" id="6_vhdqq"]
 [ext_resource type="Script" uid="uid://cmno6gpgjclkg" path="res://data/terrain_data.gd" id="7_ek18e"]
@@ -1211,4 +1210,4 @@ text_data = ExtResource("10_s1r2t")
 text_cue = "evelyn_01"
 next_map_path = "uid://dnj8j3btud0lf"
 player_chars = Array[ExtResource("1_3euue")]([ExtResource("5_3euue")])
-environment = ExtResource("5_vhdqq")
+environment_node = "res://map_data_res/envinroments/cave_map.tscn"

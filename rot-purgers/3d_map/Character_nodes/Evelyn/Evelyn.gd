@@ -39,6 +39,7 @@ func animate_skill(skill_node : Skill_animation_3d):
 		await skill_node.animation_finished
 	else:
 		projectile_hit.emit()
+	await get_tree().process_frame
 	skill_animated.emit()
 
 

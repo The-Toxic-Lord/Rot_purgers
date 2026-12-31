@@ -357,7 +357,7 @@ albedo_color = Color(0, 0, 0, 0)
 script = ExtResource("1_dpeyx")
 text_data = ExtResource("2_cusr2")
 player = NodePath("AnimationPlayer")
-chars = [NodePath(""), NodePath("Cape"), NodePath("Cape2")]
+chars = [NodePath("Evelyn"), NodePath("Cape"), NodePath("Cape2")]
 objects = [NodePath("Coffin/coffin lid")]
 next_map_path = "uid://cwra5g7pj6npf"
 cameras = [NodePath("Camera3D")]
@@ -432,7 +432,7 @@ omni_range = 7.0
 libraries/ = SubResource("AnimationLibrary_p1b3g")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2115253586]
-transform = Transform3D(0.99991435, -0.0022167154, 0.012900538, 0, 0.9855556, 0.16934942, -0.013089603, -0.16933484, 0.98547167, 0.015071465, 1.712495, 4.775469)
+transform = Transform3D(0.99991435, -0.0022167154, 0.012900538, 0, 0.9855555, 0.16934942, -0.013089603, -0.16933483, 0.98547167, 0.015071465, 1.712495, 4.775469)
 current = true
 
 [node name="Fade_in" type="MeshInstance3D" parent="Camera3D" unique_id=13244495]
@@ -455,7 +455,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.077, 1, -4)
 script = ExtResource("7_n1j4m")
 start_anim = "Lay"
 
-[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(125869094, 1985776395) index="0" unique_id=411688116]
+[node name="Skeleton3D" parent="Evelyn/Armature" parent_id_path=PackedInt32Array(125869094, 2112682077) index="0" unique_id=480573207]
 bones/0/position = Vector3(0.045979585, 0.29616797, 0.099982366)
 bones/0/rotation = Quaternion(0.23472661, 0.0046626185, 0.00038819734, 0.9720502)
 bones/1/rotation = Quaternion(0.027194764, 0.013436207, 0.0016669233, 0.9995385)
@@ -485,7 +485,7 @@ bones/28/rotation = Quaternion(0.9999814, -5.2925737e-16, 0.006101408, -8.272383
 bones/29/position = Vector3(-0.17609102, 0.272763, 0.47989732)
 bones/29/rotation = Quaternion(0.43991354, 0.5442827, 0.6223152, -0.3506512)
 
-[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=988346268]
+[node name="Sword" parent="Evelyn/Armature/Skeleton3D" index="4" unique_id=1239882972]
 visible = false
 
 [editable path="Coffin"]
