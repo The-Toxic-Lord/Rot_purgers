@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://pkaidqoo0sy2"]
+
+[ext_resource type="Script" uid="uid://ucwx1hwt7enb" path="res://3d_map/Animations/Rot_bishop/rot_bishop.gd" id="1_gti2a"]
+
+[node name="Rot_bishop" type="Node3D" unique_id=190728980]
+script = ExtResource("1_gti2a")

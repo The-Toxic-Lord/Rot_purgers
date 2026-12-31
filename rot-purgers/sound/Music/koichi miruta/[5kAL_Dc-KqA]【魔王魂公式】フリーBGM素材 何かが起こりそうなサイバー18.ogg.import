@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c2hwdrdx5hwti"
+path="res://.godot/imported/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg-be3718bda2b881c144f7f323f467b6cb.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/koichi miruta/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg"
+dest_files=["res://.godot/imported/[5kAL_Dc-KqA]【魔王魂公式】フリーBGM素材 何かが起こりそうなサイバー18.ogg-be3718bda2b881c144f7f323f467b6cb.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

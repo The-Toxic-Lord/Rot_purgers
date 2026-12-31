@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b5tl4miftxq85"]
+
+[ext_resource type="Script" uid="uid://mjc7g47q73fn" path="res://3d_map/Animations/Blast/blast.gd" id="1_s2obs"]
+[ext_resource type="AudioStream" uid="uid://n2kvkop547v7" path="res://sound/SFX/Spell Impact 1.ogg" id="2_3k8tu"]
+
+[node name="Blast" type="Node3D" unique_id=938534420]
+script = ExtResource("1_s2obs")
+sfx = ExtResource("2_3k8tu")

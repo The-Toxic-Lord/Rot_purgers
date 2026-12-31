@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ccqarcmi4sr6w"]
+
+[ext_resource type="Script" uid="uid://c0wbjlrvj2t0b" path="res://3d_map/Animations/Energy_ray/energy_ray.gd" id="1_0504x"]
+
+[node name="EnergyRay" type="Node3D" unique_id=471727415]
+script = ExtResource("1_0504x")

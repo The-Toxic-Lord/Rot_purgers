@@ -6,14 +6,13 @@
 [resource]
 script = ExtResource("1_66cyk")
 name = "Slash"
+desctiption = "Slash desc"
 magic_cost = 5
 skill_map = ExtResource("2_cd4m8")
-"Is Attack" = true
-"Is Heal" = false
-Damage = 1.5
-"Maximum height difference" = 10
-"Maximum distance" = 1
-"Accuracy modifier" = 0.1
-"Crit chance" = 0.05
-"Stat used" = 4
-"Defence stat" = 5
+damage = 1.5
+accuracy_modifier = -0.1
+stat_used = 4
+defence_stat = 5
+move_mode = 1
+animation_node_UID = "uid://behk20wpprsgb"
+skill_handles_animation = true

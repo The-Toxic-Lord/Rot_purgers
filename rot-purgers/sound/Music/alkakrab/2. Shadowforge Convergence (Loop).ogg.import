@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bq08ewpx6hany"
+path="res://.godot/imported/2. Shadowforge Convergence (Loop).ogg-87e1bfe81950265f0215fcf0f39970a6.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/alkakrab/2. Shadowforge Convergence (Loop).ogg"
+dest_files=["res://.godot/imported/2. Shadowforge Convergence (Loop).ogg-87e1bfe81950265f0215fcf0f39970a6.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

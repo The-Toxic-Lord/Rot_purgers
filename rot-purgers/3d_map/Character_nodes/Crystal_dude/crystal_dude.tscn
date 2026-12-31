@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://c7bbx7glxoob8"]
+
+[ext_resource type="Script" uid="uid://dl4ey56p41v6l" path="res://3d_map/Character_nodes/Crystal_dude/Crystal_dude.gd" id="1_8fvnt"]
+[ext_resource type="Texture2D" uid="uid://cm00xrhqyjuh0" path="res://blender_models/Chars/Crystal_dude_Crystal_dude_texture-export.png" id="2_s53lr"]
+[ext_resource type="PackedScene" uid="uid://dgsotg6f5kyej" path="res://blender_models/Chars/Crystal_dude.glb" id="3_s53lr"]
+
+[sub_resource type="Animation" id="Animation_2jqbt"]
+resource_name = "Damage"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:char_model_node:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector3(0, 0, 0), Vector3(0, -0.05, 0), Vector3(0, 0.05, 0), Vector3(0, -0.05, 0), Vector3(0, 0.05, 0), Vector3(0, -0.05, 0), Vector3(0, 0.05, 0), Vector3(0, -0.05, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:material:shader_parameter/emission_energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.050177757, 0.10035551, 0.149773, 0.20071103, 0.24936825, 0.29878575, 0.34972376, 0.4006618),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.2, 0.0, 0.2, 0.0, 0.2, 0.0, 0.2, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_7s3t3"]
+resource_name = "Death"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:material:shader_parameter/dissolve")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_3s0yo"]
+resource_name = "Spell_jump_back"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uiu5v"]
+resource_name = "Spell_jump_up"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 10, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_8fvnt"]
+resource_local_to_scene = true
+resource_name = "move_jump"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_utgw5"]
+resource_local_to_scene = true
+resource_name = "move_step"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333333, 0.25, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8r1gc"]
+resource_local_to_scene = true
+_data = {
+&"Damage": SubResource("Animation_2jqbt"),
+&"Death": SubResource("Animation_7s3t3"),
+&"Spell_jump_back": SubResource("Animation_3s0yo"),
+&"Spell_jump_up": SubResource("Animation_uiu5v"),
+&"move_jump": SubResource("Animation_8fvnt"),
+&"move_step": SubResource("Animation_utgw5")
+}
+
+[node name="Character_node" type="Node3D" unique_id=741036927 node_paths=PackedStringArray("char_animation", "char_model_node", "skeleton")]
+script = ExtResource("1_8fvnt")
+texture = ExtResource("2_s53lr")
+char_animation = NodePath("Crystal_dude/AnimationPlayer")
+char_model_node = NodePath("Crystal_dude")
+skeleton = NodePath("Crystal_dude/Armature/Skeleton3D")
+
+[node name="Damage_numbers" type="Label3D" parent="." unique_id=92879057]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0815837, 0)
+visible = false
+pixel_size = 0.0025
+billboard = 1
+fixed_size = true
+alpha_cut = 1
+modulate = Color(0.90814126, 0, 0.15889099, 1)
+text = "9999"
+font_size = 24
+outline_size = 8
+
+[node name="Executed_order" type="Label3D" parent="." unique_id=1303701797]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4014068, 0)
+visible = false
+pixel_size = 0.0025
+billboard = 1
+fixed_size = true
+alpha_cut = 1
+modulate = Color(0.5957073, 0.4703809, 1.92523e-07, 1)
+text = "E"
+font_size = 24
+outline_size = 8
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=430539687]
+libraries/Movement_anim = SubResource("AnimationLibrary_8r1gc")
+
+[node name="Crystal_dude" parent="." unique_id=2070531651 instance=ExtResource("3_s53lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" parent="Crystal_dude/Armature" parent_id_path=PackedInt32Array(2070531651, 559743426) index="1" unique_id=315763832]
+bones/0/position = Vector3(0.03895278, -0.030296598, -4.070616e-09)
+bones/1/position = Vector3(0.6303079, 0.45841202, -7.27672e-08)
+bones/1/rotation = Quaternion(7.467814e-07, -5.7100717e-08, 0.9989979, -0.044756647)
+bones/2/position = Vector3(-0.5769692, 0.7659106, 3.5094338e-08)
+bones/2/rotation = Quaternion(0.34408292, -0.86523783, 0.14041813, 0.33653107)
+bones/3/position = Vector3(0.23839098, 0.69128186, 9.287983e-08)
+bones/4/rotation = Quaternion(-3.4386849e-06, 1.12165296e-07, 0.996375, 0.08506979)
+bones/5/rotation = Quaternion(1.4040482e-06, 1.7359837e-07, 0.9763958, -0.21598913)
+
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Crystal_dude/Armature/Skeleton3D" index="6" unique_id=655753740]
+transform = Transform3D(-0.99599373, 0.08942362, 1.4971773e-06, -0.0894236, -0.995994, -4.7240135e-08, 1.4869548e-06, -1.809339e-07, 1, 0.6303079, 0.45841202, -7.27672e-08)
+bone_name = "Bone.002"
+bone_idx = 1
+
+[node name="Projectile_spawner" type="Node3D" parent="Crystal_dude/Armature/Skeleton3D/BoneAttachment3D" unique_id=1571262134]
+unique_name_in_owner = true
+transform = Transform3D(0.9999998, 1.4900864e-08, 0, 7.4502835e-09, 0.9999998, 4.2632564e-14, 1.1368684e-13, 0, 1, -0.023635864, 0.7216649, 1.7341898e-07)
+
+[editable path="Crystal_dude"]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ptwg3hj37kf4"]
+
+[ext_resource type="Script" uid="uid://kh2qkv5filk4" path="res://3d_map/Animations/Aura_smash/aura_smash.gd" id="1_kgp51"]
+[ext_resource type="AudioStream" uid="uid://ci0q6n334xjb3" path="res://sound/SFX/freesound_community-cinematic-rumble-88617.mp3" id="2_eswox"]
+
+[node name="Aura_smash" type="Node3D" unique_id=1355229696]
+script = ExtResource("1_kgp51")
+max_angle = 2.0
+metadata/_custom_type_script = "uid://bc005qdgi54ld"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1778801410]
+stream = ExtResource("2_eswox")
+bus = &"Evelyn_flick"

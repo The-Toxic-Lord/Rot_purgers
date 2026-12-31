@@ -15,6 +15,7 @@ layout_mode = 2
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2122154082]
 layout_mode = 2
 mouse_filter = 2
+theme_override_constants/separation = 20
 
 [node name="Skill_name" type="Label" parent="HBoxContainer" unique_id=1891589115]
 unique_name_in_owner = true

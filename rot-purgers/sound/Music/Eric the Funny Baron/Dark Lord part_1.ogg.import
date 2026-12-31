@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d28m8samir1a4"
+path="res://.godot/imported/Dark Lord part_1.ogg-e655c13cea4af6820f2999f971ef7e44.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/Eric the Funny Baron/Dark Lord part_1.ogg"
+dest_files=["res://.godot/imported/Dark Lord part_1.ogg-e655c13cea4af6820f2999f971ef7e44.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

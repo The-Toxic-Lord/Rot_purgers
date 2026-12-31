@@ -1,31 +1,76 @@
 
-+- battle system
-+- character animated movement
-+- skills
-+ healing
-+- defence
-+ enemy AI
-+ turn on attack
-+ at turn end await until all enemies are dead (they can attack until animation is over)
+MONITOR:
++ defence
 + undo
-+ tutorial
++ добавить показатель высоты и ассоциированные вещи
++ move with bound skill selected
++ stats rearange
++ terrain mod skills
++ skill move
++ save menu
++ fast camera move button
++ if order failed on enemy turn try salvage
++ change accuracy damage boost
++ char mod (+ save
++ stat boost
++ move selector and camera with controller
++ in-game save
++ fix load char health
++ fix freeze on projectile load
 
-critical:
-	- damage sounds
-	- music
-	+- game over
-	+- player characters models
-	+- in-game save
+to do:
+	+- parry\defend
 	+- settings
 	+- main menu
-	- level maps
-	+- level transition
-	- level textures
-	+- dialogue system
-
+	- silly mode
+	+- battle system
+	+- character animated movement
+	+- enemy AI
+	-? fix char turn on move after attack
+	+- death animation (poses)
+	+- fix save at cutscene (now fix scenes)
+	- harder diff mod - enemy manager check for kill
 
 - background image
-- move selector and camera with keyboard
-- movement when using skill
-- stats rearange
-- animations
+
+1.0 must:
+	
+	+- skills:
+		smash
+		presice cut
+		wave slice
+	- skills sfx:
+		modify terrain
+		blade wave
+		heal
+		defend
+		slash
+	+- skills description
+	+- перевод (добавить эффекты)
+	+- добавить Нейро прыжок из ямы
+	+- controller support
+
+1.1 hard:
+	- better AI:
+		- shapes runs away
+	- char death
+	- dialogue paths
+	- achievements
+
+secret:
+	- destroy saves
+	- do not allow to save(dialogue)
+	- rot immunity flip (set rot to 3 then give immunity, dialogue(explain how it works))
+	- pre map - battle against doppelgangers
+
+rot shader tile:
+	разделить рамку на 4 стороны и выключать те где есть соседи
+
+silly mode:
+	использовать плохой перевод для русской версии
+
+
+
+
+
+#

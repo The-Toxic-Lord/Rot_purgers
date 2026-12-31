@@ -2,6 +2,8 @@ extends Node2D
 
 class_name Map_editor
 
+@onready var map_editor_ui: Map_editor_UI = %Map_Editor_UI
+
 @export var map_size := Vector2i(30, 30):
 	set(value):
 		map_size = value
@@ -32,24 +34,29 @@ var selected_terrain_data : Terrain_data
 var map_rect : Rect2i
 var selected_height := 60
 var selected_depth := 0
+var selected_dir := Map_generator.directions.N
 var cell_to_height_line : Dictionary[Vector2i, LineEdit] = {}
 var cell_to_depth_line : Dictionary[Vector2i, LineEdit] = {}
 var terrain_map_data : Dictionary[Vector2i, Terrain_data] = {}
+var cell_to_terrain_node : Dictionary[Vector2i, Node2D] = {}
 
 @onready var main_node : Main_node = get_parent()
 var selected_object : Map_object
+var object_dir := Map_generator.directions.N
 var object_map_data : Dictionary[Vector2i, Map_object] = {}
+var cell_to_object_node : Dictionary[Vector2i, Node2D] = {}
 
 var enemy_map_data : Dictionary[Vector2i, Character_stats] = {}
-@export var enemy_to_atlas : Dictionary[Character_stats, Vector2i]
+var cell_to_enemy_node : Dictionary[Vector2i, Node2D] = {}
+
+var grid_lines : Array[Node2D] = []
+var environment : Environment
 
 func _ready() -> void:
 	set_process(false)
 	await update_map_size()
 	map_node_size = map_size * 64
 	await limit_camera()
-	for enemy in enemy_to_atlas:
-		enemy.atlas_coords = enemy_to_atlas[enemy]
 
 func update_map_size():
 	map_rect = Rect2i(0, 0, map_size.x, map_size.y)
@@ -66,6 +73,25 @@ func update_map_size():
 			if used_cells.has(cell):
 				continue
 			%Terrain_map.set_cell(cell, 0, Vector2i.ZERO)
+	for line in grid_lines:
+		line.queue_free()
+	grid_lines.clear()
+	for y in map_size.y:
+		if y == 0:
+			continue
+		if y % 9 == 0:
+			var line_h : Node2D = preload("uid://d2untjc3sn8ki").instantiate()
+			add_child(line_h)
+			grid_lines.append(line_h)
+			line_h.position = Vector2(0, y * 64)
+	for x in map_size.x:
+		if x == 0:
+			continue
+		if x % 9 == 0:
+			var line_h : Node2D = preload("uid://mtbs4k10yx0n").instantiate()
+			add_child(line_h)
+			grid_lines.append(line_h)
+			line_h.position = Vector2(x * 64, 0)
 
 func limit_camera():
 	var camera_size : Vector2 = Vector2(1920, 1080) / camera.zoom.x
@@ -116,6 +142,9 @@ func _input(event: InputEvent) -> void:
 		var mouse_pos : Vector2 = event.position
 		for dead_zone : Rect2 in %Map_Editor_UI.mouse_dead_zone:
 			if dead_zone.has_point(mouse_pos):
+				painting = false
+				erasing = false
+				set_process(false)
 				return
 		match event.button_index:
 			MOUSE_BUTTON_LEFT:
@@ -123,6 +152,7 @@ func _input(event: InputEvent) -> void:
 					painting = true
 					set_process(true)
 				if event.is_released():
+					prev_cell = Vector2i(-1, -1)
 					painting = false
 					set_process(false)
 			MOUSE_BUTTON_RIGHT:
@@ -147,6 +177,7 @@ func what_action_is_event(event) -> String:
 			return action
 	return ""
 
+var prev_cell : Vector2i = Vector2i(-1, -1)
 @warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
 	if dragging:
@@ -162,15 +193,14 @@ func _process(delta: float) -> void:
 				if map_rect.has_point(cell):
 					change_terrain(cell)
 			modes.OBJECTS:
-				if selected_object == null:
-					return
 				var cell : Vector2i = %Object_map.local_to_map(%Object_map.get_global_mouse_position())
 				if map_rect.has_point(cell):
 					change_object(cell)
 			modes.ENEMY:
 				var cell : Vector2i = %Enemy_map.local_to_map(%Enemy_map.get_global_mouse_position())
-				if map_rect.has_point(cell):
+				if map_rect.has_point(cell) and prev_cell != cell:
 					change_enemy(cell)
+					prev_cell = cell
 	if erasing:
 		match paint_mode:
 			modes.TERRAIN:
@@ -187,7 +217,20 @@ func _process(delta: float) -> void:
 					remove_enemy(cell)
 
 func change_terrain(cell : Vector2i):
-	%Terrain_map.set_cell(cell, 0, selected_terrain_data.atlas_coord)
+	if get_viewport().gui_get_focus_owner() != null:
+		var obj = get_viewport().gui_get_focus_owner()
+		for le : LineEdit in cell_to_height_line.values():
+			if le == obj:
+				return
+		for le : LineEdit in cell_to_depth_line.values():
+			if le == obj:
+				return
+	#%Terrain_map.set_cell(cell, 0, selected_terrain_data.atlas_coord)
+	if !cell_to_terrain_node.has(cell):
+		spawn_texture_node(selected_terrain_data.sprite, cell, 1)
+	else:
+		cell_to_terrain_node[cell].queue_free()
+		spawn_texture_node(selected_terrain_data.sprite, cell, 1)
 	if !cell_to_height_line.has(cell):
 		make_cell_height(cell)
 	elif !cell_to_height_line[cell].has_focus():
@@ -196,13 +239,16 @@ func change_terrain(cell : Vector2i):
 		terrain_map_data[cell] = selected_terrain_data.duplicate(true)
 		terrain_map_data[cell].height = selected_height
 		terrain_map_data[cell].depth = selected_depth
-	elif terrain_map_data[cell].atlas_coord != selected_terrain_data.atlas_coord:
+		terrain_map_data[cell].shader_dir = selected_dir
+	elif terrain_map_data[cell].sprite != selected_terrain_data.sprite:
 		terrain_map_data[cell] = selected_terrain_data.duplicate(true)
 		terrain_map_data[cell].height = selected_height
 		terrain_map_data[cell].depth = selected_depth
+		terrain_map_data[cell].shader_dir = selected_dir
 	elif !cell_to_height_line[cell].has_focus():
 		terrain_map_data[cell].height = selected_height
 		terrain_map_data[cell].depth = selected_depth
+		terrain_map_data[cell].shader_dir = selected_dir
 	if !cell_to_depth_line.has(cell) and selected_depth != 0:
 		make_cell_depth(cell)
 	elif cell_to_depth_line.has(cell):
@@ -214,16 +260,24 @@ func change_terrain(cell : Vector2i):
 			cell_to_depth_line[cell].text = str(selected_depth)
 
 func change_object(cell : Vector2i):
-	if !terrain_map_data.has(cell):
-		return
-	%Object_map.set_cell(cell, 0, selected_object.atlas_coord)
-	object_map_data[cell] = selected_object.duplicate(true)
+	#if !terrain_map_data.has(cell):
+		#return
+	if !cell_to_object_node.has(cell):
+		if selected_object == null:
+			return
+		object_map_data[cell] = selected_object.duplicate(true)
+		spawn_texture_node(selected_object.sprite, cell, 2)
+	else:
+		selected_object = object_map_data[cell]
+		%Map_Editor_UI.load_seleced_object()
 
 func remove_object(cell : Vector2i):
 	if !object_map_data.has(cell):
 		return
 	object_map_data.erase(cell)
-	%Object_map.erase_cell(cell)
+	#%Object_map.erase_cell(cell)
+	cell_to_object_node[cell].queue_free()
+	cell_to_object_node.erase(cell)
 
 func remove_cell(cell : Vector2i):
 	if !cell_to_height_line.has(cell):
@@ -231,7 +285,9 @@ func remove_cell(cell : Vector2i):
 	cell_to_height_line[cell].queue_free()
 	cell_to_height_line.erase(cell)
 	terrain_map_data.erase(cell)
-	%Terrain_map.set_cell(cell, 0, Vector2i.ZERO)
+	#%Terrain_map.set_cell(cell, 0, Vector2i.ZERO)
+	cell_to_terrain_node[cell].queue_free()
+	cell_to_terrain_node.erase(cell)
 	if cell_to_depth_line.has(cell):
 		cell_to_depth_line[cell].queue_free()
 		cell_to_depth_line.erase(cell)
@@ -263,8 +319,19 @@ func make_cell_depth(cell : Vector2i, _depth : int = selected_depth):
 	le.text_submitted.connect(change_data_depth.bind(cell))
 	cell_to_height_line[cell].position -= Vector2(0, 16)
 
+var loaded_map_data : Map_data
 func _on_map_editor_ui_generate_map() -> void:
-	main_node.generate_map(terrain_map_data, object_map_data, enemy_map_data)
+	var map_data := Map_data.new()
+	if loaded_map_data != null:
+		map_data = loaded_map_data
+	map_data.terrain_map_data = terrain_map_data
+	map_data.object_map_data = object_map_data
+	map_data.enemy_map_data = enemy_map_data
+	map_data.map_size = map_size
+	map_data.magic_cost_adjustment = map_editor_ui.magic_cost
+	map_data.next_map_path = map_editor_ui.next_map_path
+	map_data.player_chars = map_editor_ui.char_add_to_char.values()
+	main_node.generate_map(map_data)
 
 func hide_height():
 	for le : LineEdit in cell_to_height_line.values():
@@ -278,26 +345,50 @@ func show_height():
 	for le : LineEdit in cell_to_depth_line.values():
 		le.show()
 
-func save_map_data():
+func save_map_data(file_path : String):
 	var save_data := Map_data.new()
+	if ResourceLoader.exists(file_path):
+		save_data = ResourceLoader.load(file_path)
 	save_data.terrain_map_data = terrain_map_data
 	save_data.object_map_data = object_map_data
 	save_data.enemy_map_data = enemy_map_data
 	save_data.map_size = map_size
-	ResourceSaver.save(save_data, "res://map_data_res/saved_map.tres")
+	save_data.magic_cost_adjustment = map_editor_ui.magic_cost
+	save_data.next_map_path = map_editor_ui.next_map_path
+	save_data.player_chars = map_editor_ui.char_add_to_char.values()
+	ResourceSaver.save(save_data, file_path)
 
-func load_map_data():
+func load_map_data(file_path : String):
 	%Terrain_map.clear()
 	%Object_map.clear()
 	%Enemy_map.clear()
 	
-	var save_data : Map_data = ResourceLoader.load("res://map_data_res/saved_map.tres")
+	for cell in cell_to_enemy_node:
+		cell_to_enemy_node[cell].queue_free()
+	cell_to_enemy_node.clear()
+	for cell in cell_to_height_line:
+		cell_to_height_line[cell].queue_free()
+	cell_to_height_line.clear()
+	for cell in cell_to_depth_line:
+		cell_to_depth_line[cell].queue_free()
+	cell_to_depth_line.clear()
+	for cell in cell_to_object_node:
+		cell_to_object_node[cell].queue_free()
+	cell_to_object_node.clear()
+	for cell in cell_to_terrain_node:
+		cell_to_terrain_node[cell].queue_free()
+	cell_to_terrain_node.clear()
+	
+	var save_data : Map_data = ResourceLoader.load(file_path)
+	loaded_map_data = save_data
 	terrain_map_data = save_data.terrain_map_data
 	object_map_data = save_data.object_map_data
 	enemy_map_data = save_data.enemy_map_data
 	map_size = save_data.map_size
+	environment = save_data.environment
+	
 	await update_map_size()
-	%Map_Editor_UI.load_data(map_size)
+	%Map_Editor_UI.load_data(save_data)
 	
 	for cell in terrain_map_data:
 		load_terrain(cell, terrain_map_data[cell])
@@ -307,7 +398,8 @@ func load_map_data():
 		load_enemy(cell, enemy_map_data[cell])
 
 func load_terrain(cell : Vector2i, terr_data : Terrain_data):
-	%Terrain_map.set_cell(cell, 0, terr_data.atlas_coord)
+	#%Terrain_map.set_cell(cell, 0, terr_data.atlas_coord)
+	spawn_texture_node(terr_data.sprite, cell, 1)
 	if !cell_to_height_line.has(cell):
 		make_cell_height(cell, terr_data.height)
 	elif !cell_to_height_line[cell].has_focus():
@@ -323,7 +415,7 @@ func load_terrain(cell : Vector2i, terr_data : Terrain_data):
 			cell_to_depth_line[cell].text = str(terr_data.depth)
 
 func load_objects(cell : Vector2i, map_obj : Map_object):
-	%Object_map.set_cell(cell, 0, map_obj.atlas_coord)
+	spawn_texture_node(map_obj.sprite, cell, 2)
 
 func change_data_height(new_text : String, cell : Vector2i):
 	cell_to_height_line[cell].release_focus()
@@ -346,23 +438,39 @@ func change_data_depth(new_text : String, cell : Vector2i):
 		return
 
 func change_enemy(cell : Vector2i):
-	if !terrain_map_data.has(cell):
-		return
 	if enemy_map_data.has(cell):
 		%Map_Editor_UI.load_enemy_data(enemy_map_data[cell])
 	else:
 		var selected_enemy : Character_stats = %Map_Editor_UI.selected_enemy_data
-		%Enemy_map.set_cell(cell, 0, selected_enemy.atlas_coords)
 		enemy_map_data[cell] = selected_enemy.duplicate(true)
+		spawn_texture_node(selected_enemy.sprite, cell, 0)
+
+func spawn_texture_node(sprite : Texture2D, cell : Vector2i, id : int):
+	var enemy_node : Enemy_node = load("uid://crpsmfv7vh63b").instantiate()
+	%Texture_holder.add_child(enemy_node)
+	enemy_node.position = 64 * cell + Vector2i(32, 32)
+	enemy_node.update_sprite(sprite)
+	match id:
+		0:
+			cell_to_enemy_node[cell] = enemy_node
+		1:
+			cell_to_terrain_node[cell] = enemy_node
+		2:
+			cell_to_object_node[cell] = enemy_node
 
 func remove_enemy(cell : Vector2i):
 	if !enemy_map_data.has(cell):
 		return
 	enemy_map_data.erase(cell)
-	%Enemy_map.erase_cell(cell)
+	cell_to_enemy_node[cell].queue_free()
+	cell_to_enemy_node.erase(cell)
 
 func load_enemy(cell : Vector2i, enemy_data : Character_stats):
-	%Enemy_map.set_cell(cell, 0, enemy_data.atlas_coords)
+	var enemy_node : Enemy_node = load("uid://crpsmfv7vh63b").instantiate()
+	add_child(enemy_node)
+	enemy_node.position = 64 * cell + Vector2i(32, 32)
+	enemy_node.update_sprite(enemy_data.sprite)
+	cell_to_enemy_node[cell] = enemy_node
 
 
 

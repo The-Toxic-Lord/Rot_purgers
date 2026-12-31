@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bpyqyjtas8bac"]
+
+[ext_resource type="Script" uid="uid://clth8rmp34mpx" path="res://3d_map/Character_nodes/Elliot/sword_trail.gd" id="1_cc1p5"]
+[ext_resource type="Shader" uid="uid://i7pj0qt6pqjh" path="res://addons/GPUTrail-main/shaders/trail.gdshader" id="2_nwvl6"]
+[ext_resource type="Shader" uid="uid://yx7kpxux4ls3" path="res://addons/GPUTrail-main/shaders/trail_draw_pass.gdshader" id="3_hwjsr"]
+[ext_resource type="Script" uid="uid://dvgdb7v4b8ypk" path="res://addons/GPUTrail-main/GPUTrail3D.gd" id="5_2xusg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sqc08"]
+shader = ExtResource("2_nwvl6")
+
+[sub_resource type="Gradient" id="Gradient_mkmxv"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_q8245"]
+gradient = SubResource("Gradient_mkmxv")
+
+[sub_resource type="Curve" id="Curve_u7cyf"]
+bake_resolution = 16
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_4a3pq"]
+curve = SubResource("Curve_u7cyf")
+
+[sub_resource type="Gradient" id="Gradient_it8yl"]
+offsets = PackedFloat32Array(0, 0.004347801, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.9874534, 0, 0.1263729, 1, 0.6840383, 0, 0.0735826, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_hwjsr"]
+gradient = SubResource("Gradient_it8yl")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_f3s4u"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("3_hwjsr")
+shader_parameter/tex = SubResource("GradientTexture1D_hwjsr")
+shader_parameter/mask_strength = 1.0
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/color_ramp = SubResource("GradientTexture1D_q8245")
+shader_parameter/curve = SubResource("CurveTexture_4a3pq")
+shader_parameter/emmission_transform = Projection(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1)
+shader_parameter/flags = 40
+
+[sub_resource type="QuadMesh" id="QuadMesh_pp40d"]
+material = SubResource("ShaderMaterial_f3s4u")
+
+[node name="Sword_trail" type="Node3D" unique_id=1366018007 node_paths=PackedStringArray("gpu_trail_3d")]
+script = ExtResource("1_cc1p5")
+gpu_trail_3d = NodePath("GPUTrail3D")
+
+[node name="GPUTrail3D" type="GPUParticles3D" parent="." unique_id=1317755278]
+unique_name_in_owner = true
+amount = 1
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ShaderMaterial_sqc08")
+draw_pass_1 = SubResource("QuadMesh_pp40d")
+script = ExtResource("5_2xusg")
+length = 1
+length_seconds = 0.016666666666666666
+texture = SubResource("GradientTexture1D_hwjsr")
+color_ramp = SubResource("GradientTexture1D_q8245")
+curve = SubResource("CurveTexture_4a3pq")
+_defaults_have_been_set = true
+metadata/_custom_type_script = "uid://dvgdb7v4b8ypk"

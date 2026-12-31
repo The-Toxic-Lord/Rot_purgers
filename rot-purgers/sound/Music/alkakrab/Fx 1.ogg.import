@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b4sd22ubsxj1b"
+path="res://.godot/imported/Fx 1.ogg-a64aef49833aa5f5fffdda4a8aec42a2.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound/Music/alkakrab/Fx 1.ogg"
+dest_files=["res://.godot/imported/Fx 1.ogg-a64aef49833aa5f5fffdda4a8aec42a2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

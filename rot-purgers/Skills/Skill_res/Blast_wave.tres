@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Skill_base" format=3 uid="uid://du0t8jnqo84j2"]
+
+[ext_resource type="Script" uid="uid://ceg7shg67rmfw" path="res://Skills/skill_base.gd" id="1_rccaw"]
+[ext_resource type="Resource" uid="uid://1c3ioe1yf6j8" path="res://Skills/skill_map_data_res/blast_wave.tres" id="2_kpnru"]
+
+[resource]
+script = ExtResource("1_rccaw")
+name = "Blast wave"
+desctiption = "Blast wave desc"
+magic_cost = 30
+skill_map = ExtResource("2_kpnru")
+max_dist = 3
+metadata/_custom_type_script = "uid://ceg7shg67rmfw"

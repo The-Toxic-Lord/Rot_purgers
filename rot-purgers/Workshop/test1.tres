@@ -1,0 +1,38 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://u1bglnhbruqh"]
+
+[ext_resource type="Shader" uid="uid://ddo1hdq3amf2n" path="res://assets/BinbunVFX_Vol2/FlameFX/shader/fire_particle.gdshader" id="1_1j8xb"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wbfbh"]
+noise_type = 2
+frequency = 0.006
+fractal_octaves = 3
+domain_warp_type = 1
+domain_warp_amplitude = 60.0
+domain_warp_frequency = 0.01
+domain_warp_fractal_octaves = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_blc7y"]
+noise = SubResource("FastNoiseLite_wbfbh")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1j8xb")
+shader_parameter/primary_color = Color(0.4347487, 0.14816794, 0.6491961, 1)
+shader_parameter/secondary_color = Color(0.96862745, 0.5882353, 0.09019608, 1)
+shader_parameter/emission = 5.0
+shader_parameter/color_curve = 1.0
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_blc7y")
+shader_parameter/noise_scale = Vector2(4, 1)
+shader_parameter/noise_scroll = Vector2(0, 1)
+shader_parameter/flame_density = 0.75
+shader_parameter/flame_direction = Vector3(0, 1, 0)
+shader_parameter/wobble_amount = 0.5
+shader_parameter/wobble_frequency = 12.0
+shader_parameter/wobble_scroll = 4.0
+shader_parameter/edge_hardness = 0.9
+shader_parameter/edge_position = 0.2
+shader_parameter/proximity_fade = true
+shader_parameter/proximity_fade_distance = 1.0
+shader_parameter/effect_amount = 0.999999977648
+shader_parameter/speed_scale = 1.0
