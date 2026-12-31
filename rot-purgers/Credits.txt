@@ -1,5 +1,67 @@
-https://godotshaders.com/shader/cartoon-sky-shader/
-https://opengameart.org/content/medieval-trestle-table
-https://opengameart.org/content/low-poly-medieval-sword
-https://opengameart.org/content/opendungeons-redwood-throne
-https://sigilsvault.itch.io/modular-dungeon-kit-v10
+
+
+
+\\\\\
+
+Most of stuff : The Toxic Lord
+
+
+Code\Addons:
+Dialogue System by Nathan Hoad
+GPUTrail by Celyk
+Godot compositor effect pack by AtSaturn
+
+
+Visuals:
+Binbun - various VFX
+Cartoon sky shader by OdyDev
+
+
+3D Models:
+modular dungeon kit by SigilsVault
+[OpenDungeons] Redwood throne by Eugeneloza
+Low Poly Medieval Sword by Cgruslan
+Medieval Trestle Table Model and textures by Ulf
+Campfire by Steven van Meerveld
+
+
+Textures:
+Terrain and some other by Screaming Brain Studios
+
+
+Music:
+
+by Darren Curtis
+Inside The Tomb
+Dark Procession
+Into Oblivion
+Spellbound
+Windfish
+
+by Aaron Lucas \ Aaron Krogh
+Anticipation
+Desert Battle
+Life and Death
+Darkness
+Pre-Boss Battle Tension
+
+by Alkakrab
+Whispers of the Eldertree
+Shadowforge Convergence
+various ambient music
+
+by Eric the Funny Baron
+Dark Lord
+Echoes of the Past
+Neculai's Shadows
+
+by Koichi Miruta
+フリーBGM素材 何かが起こりそうなサイバー18
+フリーBGM素材 廃墟を探索 サイバー19
+
+
+Fonts:
+False Earthdream by Sysl
+
+
+\\\\\

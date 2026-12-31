@@ -5,7 +5,7 @@ class_name Main_node
 var map_editor : Map_editor
 var map_generator : Map_generator
 @onready var main_menu: Main_menu_UI = %Main_menu
-
+@export var debug := false
 
 var cutscene : Cutscene
 

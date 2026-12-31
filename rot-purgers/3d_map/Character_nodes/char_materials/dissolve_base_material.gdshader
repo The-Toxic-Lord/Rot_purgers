@@ -39,78 +39,18 @@ uniform float wave_wave_size = 0.00999999977648;
 uniform sampler2D ramka;
 
 struct rot_overlay_output {
-    vec3 albedo_out;
-    float alpha_out;
-    vec3 emission_out;
+	vec3 albedo_out;
+	float alpha_out;
+	vec3 emission_out;
 };
 
-
-
-rot_overlay_output rot_overlay(vec2 uv, vec3 node_pos) {
+rot_overlay_output rot_overlay(vec2 uv) {
 	// ColorConstant:42
 	vec4 n_out42p0 = vec4(0.000000, 0.101625, 0.015891, 1.000000);
 
 
 // FloatParameter:7
 	float n_out7p0 = 1.0 - non_rot_array[rot_stage];
-
-
-//// Input:17
-	//vec2 n_out17p0 = uv;
-
-
-//// Vector2Constant:31
-	//vec2 n_out31p0 = vec2(1.000000, 1.000000);
-
-
-//// IntParameter:37
-	//int n_out37p0 = divisions;
-
-
-//// VectorOp:32
-	//vec2 n_out32p0 = n_out31p0 * vec2(float(n_out37p0));
-
-
-//// VectorOp:24
-	//vec2 n_out24p0 = n_out17p0 / n_out32p0;
-
-//
-//// Input:10
-	////vec3 n_out10p0 = NODE_POSITION_WORLD;
-	//vec3 n_out10p0 = node_pos;
-//
-//
-//// VectorDecompose:12
-	//float n_out12p0 = n_out10p0.x;
-	//float n_out12p1 = n_out10p0.y;
-	//float n_out12p2 = n_out10p0.z;
-//
-//
-//// FloatOp:28
-	//float n_in28p1 = 2.00000;
-	//float n_out28p0 = n_out12p0 / n_in28p1;
-//
-//
-//// FloatOp:33
-	//float n_out33p0 = n_out28p0 / float(n_out37p0);
-//
-//
-//// FloatOp:29
-	//float n_in29p1 = 2.00000;
-	//float n_out29p0 = n_out12p2 / n_in29p1;
-//
-//
-//// FloatOp:34
-	//float n_out34p0 = n_out29p0 / float(n_out37p0);
-//
-//
-//// VectorCompose:35
-	//vec2 n_out35p0 = vec2(n_out33p0, n_out34p0);
-//
-//
-//// VectorOp:36
-	//vec2 n_out36p0 = n_out24p0 + n_out35p0;
-
 
 	vec4 n_out11p0;
 // Texture2D:11
@@ -200,12 +140,6 @@ rot_overlay_output rot_overlay(vec2 uv, vec3 node_pos) {
 // VectorOp:65
 	vec3 n_out65p0 = n_out45p0 + n_out64p0;
 
-
-// Output:0
-	//ALBEDO = n_out43p0;
-	//ALPHA = n_out5p0;
-	//EMISSION = n_out65p0;
-	
 	rot_overlay_output output;
 	output.albedo_out = n_out43p0;
 	output.alpha_out = n_out5p0;
@@ -265,7 +199,7 @@ void fragment() {
 	EMISSION = emission.rgb * emission_energy;
 	}
 	
-	rot_overlay_output rot_out = rot_overlay(UV, NODE_POSITION_WORLD);
+	rot_overlay_output rot_out = rot_overlay(UV);
 	if (rot_out.alpha_out == 1.0)
 		ALBEDO = rot_out.albedo_out;
 		EMISSION = EMISSION + rot_out.emission_out;

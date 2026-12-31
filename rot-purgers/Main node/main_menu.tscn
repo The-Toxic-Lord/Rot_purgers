@@ -161,6 +161,7 @@ text = "MAIN_TUTOR"
 
 [node name="Map_editor" type="Button" parent="Menu/VBoxContainer" unique_id=1790007543]
 unique_name_in_owner = true
+visible = false
 custom_minimum_size = Vector2(219, 63)
 layout_mode = 2
 text = "MAIN_MAP_EDITOR"
@@ -284,29 +285,89 @@ theme_override_constants/margin_top = 40
 theme_override_constants/margin_right = 40
 theme_override_constants/margin_bottom = 40
 
-[node name="CenterContainer" type="CenterContainer" parent="Credit_box/MarginContainer" unique_id=159225096]
+[node name="VBoxContainer" type="VBoxContainer" parent="Credit_box/MarginContainer" unique_id=1782657254]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Credit_box/MarginContainer/CenterContainer" unique_id=2128149025]
+[node name="CenterContainer" type="CenterContainer" parent="Credit_box/MarginContainer/VBoxContainer" unique_id=159225096]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Credit_box/MarginContainer/CenterContainer/VBoxContainer" unique_id=1072424883]
+[node name="ScrollContainer" type="ScrollContainer" parent="Credit_box/MarginContainer/VBoxContainer/CenterContainer" unique_id=1978656168]
+custom_minimum_size = Vector2(1000, 600)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Credit_box/MarginContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=2128149025]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="Credit_box/MarginContainer/VBoxContainer/CenterContainer/ScrollContainer/VBoxContainer" unique_id=1072424883]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
-text = "Most of stuff : The Toxic Lord
+text = "
+Most of stuff : The Toxic Lord
+
+
+Code\\Addons:
+Dialogue System by Nathan Hoad
+GPUTrail by Celyk
+Godot compositor effect pack by AtSaturn
+
+
+Visuals:
+Binbun - various VFX
+Cartoon sky shader by OdyDev
+
+
+3D Models:
+modular dungeon kit by SigilsVault
+[OpenDungeons] Redwood throne by Eugeneloza
+Low Poly Medieval Sword by Cgruslan
+Medieval Trestle Table Model and textures by Ulf
+Campfire by Steven van Meerveld
+
+
+Textures:
+Terrain and some other by Screaming Brain Studios
 
 
 Music:
-Inside The Tomb - Darren Curtis
-Dark Procession - Darren Curtis
-Into Oblivion - Darren Curtis
-'Windfish' by Of Far Different Nature
+
+by Darren Curtis
+Inside The Tomb
+Dark Procession
+Into Oblivion
+Spellbound
+Windfish
+
+by Aaron Lucas \\ Aaron Krogh
+Anticipation
+Desert Battle
+Life and Death
+Darkness
+Pre-Boss Battle Tension
+
+by Alkakrab
+Whispers of the Eldertree
+Shadowforge Convergence
+various ambient music
+
+by Eric the Funny Baron
+Dark Lord
+Echoes of the Past
+Neculai's Shadows
+
+by Koichi Miruta
+フリーBGM素材 何かが起こりそうなサイバー18
+フリーBGM素材 廃墟を探索 サイバー19
+
+
+Fonts:
+False Earthdream by Sysl
 
 "
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="credit_back" type="Button" parent="Credit_box/MarginContainer/CenterContainer/VBoxContainer" unique_id=186645751]
+[node name="credit_back" type="Button" parent="Credit_box/MarginContainer/VBoxContainer" unique_id=186645751]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -456,16 +517,6 @@ layout_mode = 2
 disabled = true
 text = "MAIN_HARD"
 
-[node name="Lang_choose" type="OptionButton" parent="." unique_id=1661495675]
-unique_name_in_owner = true
-offset_right = 40.0
-offset_bottom = 20.0
-item_count = 2
-popup/item_0/text = "en"
-popup/item_0/id = 0
-popup/item_1/text = "ru"
-popup/item_1/id = 1
-
 [connection signal="pressed" from="Menu/VBoxContainer/New_game" to="." method="_on_new_game_pressed"]
 [connection signal="pressed" from="Menu/VBoxContainer/Load" to="." method="_on_load_pressed"]
 [connection signal="pressed" from="Menu/VBoxContainer/Tutorial" to="." method="_on_tutorial_pressed"]
@@ -474,7 +525,7 @@ popup/item_1/id = 1
 [connection signal="pressed" from="Menu/VBoxContainer/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="Menu/VBoxContainer/Exit" to="." method="_on_exit_pressed"]
 [connection signal="pressed" from="Demo_victory/MarginContainer/CenterContainer/VBoxContainer/exit_demo" to="." method="_on_exit_demo_pressed"]
-[connection signal="pressed" from="Credit_box/MarginContainer/CenterContainer/VBoxContainer/credit_back" to="." method="_on_credit_back_pressed"]
+[connection signal="pressed" from="Credit_box/MarginContainer/VBoxContainer/credit_back" to="." method="_on_credit_back_pressed"]
 [connection signal="load_save" from="Save_menu" to="." method="_on_save_menu_load_save"]
 [connection signal="pressed" from="Tutorial_menu/Tutorial_01" to="." method="_on_tutorial_bt_pressed" flags=18]
 [connection signal="pressed" from="Tutorial_menu/Tutorial_02" to="." method="_on_tutorial_bt_pressed" flags=18]
@@ -482,4 +533,3 @@ popup/item_1/id = 1
 [connection signal="pressed" from="Difficuly_menu/easy_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
 [connection signal="pressed" from="Difficuly_menu/normal_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
 [connection signal="pressed" from="Difficuly_menu/hard_bt" to="." method="_on_difficulty_bt_pressed" flags=18]
-[connection signal="item_selected" from="Lang_choose" to="." method="_on_lang_choose_item_selected"]

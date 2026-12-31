@@ -35,22 +35,15 @@ to do:
 
 1.0 must:
 	
-	перевод врагов
-	перевод классов
-	
-	Elliot make faster attack animations
-	
 	+- skills:
 		smash
 		presice cut
-		dissolve
 		wave slice
 	- skills sfx:
 		modify terrain
 		blade wave
 		heal
 		defend
-		aura smash
 		slash
 	+- skills description
 	+- перевод (добавить эффекты)

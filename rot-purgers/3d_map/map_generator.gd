@@ -23,6 +23,7 @@ var state_to_zone : Dictionary[states, String] = {
 var map_cells : Dictionary[Vector2i, Map_cell] = {}
 var map_cell_to_data_cell : Dictionary[Map_cell, Vector2i] = {}
 var selector_boundary : Rect2i
+var env_node : Node3D
 
 var terrain_map : Dictionary[Vector2i, Terrain_data]
 var object_map : Dictionary[Vector2i, Map_object]
@@ -113,8 +114,8 @@ func load_static_stuff(map : Map_data):
 	await BattleHandler.new_battle_start()
 	
 	if map.environment_node != "":
-		var node : Node3D = load(map.environment_node).instantiate()
-		add_child(node)
+		env_node = load(map.environment_node).instantiate()
+		add_child(env_node)
 
 func dialogue_end():
 	await DialogueManager.dialogue_ended

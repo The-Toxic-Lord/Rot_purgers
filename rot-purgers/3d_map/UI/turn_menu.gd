@@ -14,6 +14,11 @@ signal end_turn
 signal settings
 signal exit
 
+func _ready() -> void:
+	if ObjectLink.main.debug:
+		%Skip.show()
+		%Skip2.show()
+
 func _on_turn_button_pressed(source: BaseButton) -> void:
 	button_to_signal[source].emit()
 

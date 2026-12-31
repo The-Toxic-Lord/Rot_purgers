@@ -29,5 +29,5 @@ func explode():
 	explosion.global_position = plasma_orb.global_position
 	explosion.play()
 	SoundHandler.play_sfx(preload("uid://cxq4nhsux8vm1"))
-	await explosion.finished
+	await get_tree().create_timer(1.0).timeout
 	animation_finished.emit()

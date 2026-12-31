@@ -462,6 +462,7 @@ func heal(value : float):
 	%Damage_numbers.text = str(heal_val)
 	%Damage_numbers.modulate = Color("39ad00ff")
 	display_damage(true, true)
+	
 	heal_material.set_shader_parameter("Model_y_pos", global_position.y)
 	heal_material.set_shader_parameter("line_pos", 2.0)
 	heal_material.set_shader_parameter("active", true)

@@ -71,6 +71,7 @@ func load_settings():
 		%Sfx.value = _settings.sfx
 		locale_choose.select(settings_save.locale_id)
 		TranslationServer.set_locale(settings_save.lang)
+		update()
 	else:
 		var st : String = OS.get_locale_language()
 		var tr_lang : String = TranslationServer.get_locale_name(st)

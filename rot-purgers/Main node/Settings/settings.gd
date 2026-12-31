@@ -49,6 +49,7 @@ func update():
 	else:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
 	#DisplayServer.window_set_size(res_dict[_settings.resolution])
+	print(res_dict[_settings.resolution])
 	get_window().set_size(res_dict[_settings.resolution])
 
 func save_data():
@@ -68,7 +69,22 @@ func load_settings():
 		%Master.value = _settings.master
 		%Music.value = _settings.music
 		%Sfx.value = _settings.sfx
-		#TranslationServer.set_locale(settings_save.lang)
+		locale_choose.select(settings_save.locale_id)
+		TranslationServer.set_locale(settings_save.lang)
+		update()
+	else:
+		var st : String = OS.get_locale_language()
+		var tr_lang : String = TranslationServer.get_locale_name(st)
+		var id := 0
+		if st in ["en", "ru"]:
+			for item_i in locale_choose.item_count:
+				var item : String = locale_choose.get_item_text(item_i)
+				if item == tr_lang:
+					id = item_i
+		locale_choose.select(id)
+		_on_locale_choose_item_selected(id)
+		await get_tree().process_frame
+		save_data()
 
 func grab():
 	%OptionButton.grab_focus()
@@ -76,5 +92,14 @@ func grab():
 func _ready() -> void:
 	load_settings()
 
+
+
+@onready var locale_choose: OptionButton = %Locale_choose
+func _on_locale_choose_item_selected(index: int) -> void:
+	match index:
+		0:
+			TranslationServer.set_locale("en")
+		1:
+			TranslationServer.set_locale("ru")
 
 #

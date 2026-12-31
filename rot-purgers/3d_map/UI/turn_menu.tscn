@@ -61,12 +61,14 @@ text = "EXIT_BT"
 
 [node name="Skip" type="Button" parent="MarginContainer/VBoxContainer" unique_id=681309140]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Skip"
 
 [node name="Skip2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=377072522]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Lose"

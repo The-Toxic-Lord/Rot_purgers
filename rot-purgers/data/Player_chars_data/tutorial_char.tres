@@ -6,8 +6,8 @@
 
 [resource]
 script = ExtResource("2_b0bbc")
-name = "Aven"
-char_class = "Archchancellor"
+name = "Vessel"
+char_class = "Tutorial dummy"
 age = 4576
 sprite = ExtResource("8_qu11v")
 max_health = 80
@@ -21,7 +21,4 @@ move_speed = 10
 jump_height = 30
 node_UID = "uid://b6cxctwdbk7gr"
 self_path = "uid://c8uo7wqbb15qk"
-can_rearange_stats = false
-can_boost_stats = null
-health_pre_rot = null
 metadata/_custom_type_script = "uid://by1rq468n504l"
